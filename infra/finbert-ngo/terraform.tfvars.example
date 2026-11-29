@@ -1,7 +1,9 @@
-bucket_name    = "finbert.ngo"
-bucket_region  = "ap-northeast-1" # Replace with the actual bucket region.
-domain_name    = "finbert.ngo"
-hosted_zone_id = "Z_REPLACE_WITH_PUBLIC_ROUTE53_ZONE_ID"
+bucket_name   = "finbert.ngo"
+bucket_region = "ap-northeast-1" # Replace with the actual bucket region.
+domain_name   = "finbert.ngo"
 
-# Add only prefixes intentionally published through CloudFront.
-public_object_patterns = ["index.html", "interview/ntq/*"]
+# DNS is managed manually in Cloudflare; no hosted zone ID or API token is needed.
+
+# Every file in dist/ is published beneath this S3 prefix.
+# New public/ folders need only publish.sh; no per-folder Terraform changes.
+website_prefix = "website"

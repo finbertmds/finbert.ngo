@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BentoGrid from '../components/BentoGrid.astro';
+import HeroCard from '../components/cards/HeroCard.astro';
+import LinkCard from '../components/cards/LinkCard.astro';
+import ListCard from '../components/cards/ListCard.astro';
+import { site } from '../lib/portfolio';
+
+// Card order and visibility come from `cards` in src/config/portfolio.ts.
+const hasHero = site.cards.some((card) => card.type === 'hero');
+---
+
+<BaseLayout>
+  {!hasHero && <h1 class="sr-only">{site.profile.name}</h1>}
+  <BentoGrid>
+    {
+      site.cards.map((card) => {
+        switch (card.type) {
+          case 'hero':
+            return <HeroCard card={card} profile={site.profile} mascot={site.mascot} />;
+          case 'link':
+            return <LinkCard card={card} />;
+          case 'list':
+            return <ListCard card={card} />;
+        }
+      })
+    }
+  </BentoGrid>
+</BaseLayout>

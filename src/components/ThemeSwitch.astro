@@ -1,0 +1,104 @@
+---
+/**
+ * Auto / Light / Dark. "Auto" follows the OS and clears the saved choice;
+ * Light and Dark are saved in localStorage("theme") and applied by the inline
+ * script in BaseLayout before the page paints.
+ */
+import Icon from './Icon.astro';
+import type { IconName } from '../config/types';
+
+const options: { value: 'system' | 'light' | 'dark'; label: string; icon: IconName }[] = [
+  { value: 'system', label: 'Match system theme', icon: 'monitor' },
+  { value: 'light', label: 'Light theme', icon: 'sun' },
+  { value: 'dark', label: 'Dark theme', icon: 'moon' },
+];
+---
+
+<fieldset class="theme-switch" data-theme-switch>
+  <legend class="sr-only">Color theme</legend>
+  {
+    options.map((option) => (
+      <label class="theme-switch__option" title={option.label}>
+        <input
+          class="sr-only"
+          type="radio"
+          name="theme"
+          value={option.value}
+          checked={option.value === 'system'}
+        />
+        <Icon name={option.icon} size={18} />
+        <span class="sr-only">{option.label}</span>
+      </label>
+    ))
+  }
+</fieldset>
+
+<script>
+  const STORAGE_KEY = 'theme';
+  const root = document.documentElement;
+  const inputs = document.querySelectorAll<HTMLInputElement>('[data-theme-switch] input[name="theme"]');
+  const current = root.dataset.theme === 'light' || root.dataset.theme === 'dark' ? root.dataset.theme : 'system';
+
+  function apply(value: string) {
+    try {
+      if (value === 'light' || value === 'dark') {
+        root.dataset.theme = value;
+        localStorage.setItem(STORAGE_KEY, value);
+      } else {
+        delete root.dataset.theme;
+        localStorage.removeItem(STORAGE_KEY);
+      }
+    } catch {
+      // Storage can be blocked (private mode); the theme still applies for this visit.
+    }
+  }
+
+  inputs.forEach((input) => {
+    input.checked = input.value === current;
+    input.addEventListener('change', () => apply(input.value));
+  });
+</script>
+
+<style>
+  .theme-switch {
+    display: inline-flex;
+    gap: 2px;
+    margin: 0;
+    padding: 3px;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+  }
+
+  /* Without JavaScript the switch cannot work, so keep it out of sight. */
+  :global(:root:not([data-js])) .theme-switch {
+    visibility: hidden;
+  }
+
+  .theme-switch__option {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: var(--radius-pill);
+    color: var(--color-ink-muted);
+    cursor: pointer;
+    transition:
+      background-color var(--duration) var(--ease-out),
+      color var(--duration) var(--ease-out);
+  }
+
+  .theme-switch__option:hover {
+    color: var(--color-ink);
+  }
+
+  .theme-switch__option:has(input:checked) {
+    background: var(--color-ink);
+    color: var(--color-on-ink);
+  }
+
+  .theme-switch__option:has(input:focus-visible) {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+</style>

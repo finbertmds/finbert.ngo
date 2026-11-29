@@ -16,18 +16,13 @@ variable "domain_name" {
   default     = "finbert.ngo"
 }
 
-variable "hosted_zone_id" {
-  description = "Existing authoritative public Route 53 hosted zone ID for domain_name."
+variable "website_prefix" {
+  description = "S3 prefix containing the entire public build; CloudFront may read only this prefix."
   type        = string
-}
-
-variable "public_object_patterns" {
-  description = "Object key patterns CloudFront may read. Expand explicitly for additional public sections."
-  type        = list(string)
-  default     = ["index.html", "interview/ntq/*"]
+  default     = "website"
 
   validation {
-    condition     = length(var.public_object_patterns) > 0
-    error_message = "At least one public object key pattern is required."
+    condition     = can(regex("^[a-zA-Z0-9][a-zA-Z0-9_-]*$", var.website_prefix))
+    error_message = "Use a non-empty single prefix containing only letters, digits, underscores or hyphens, starting with a letter or digit."
   }
 }

@@ -1,0 +1,223 @@
+---
+import Icon from '../Icon.astro';
+import type { ProfileConfig } from '../../config/types';
+import type { ResolvedHeroCard, ResolvedMascot } from '../../lib/portfolio';
+
+interface Props {
+  card: ResolvedHeroCard;
+  profile: ProfileConfig;
+  mascot?: ResolvedMascot;
+}
+
+const { card, profile, mascot } = Astro.props;
+const { cta, secondary } = card;
+---
+
+<section class:list={['card', 'hero', `size-${card.size}`]} aria-labelledby="hero-name">
+  <div class="hero__text">
+    <h1 id="hero-name" class="hero__name">{profile.name}</h1>
+    <p class="hero__role">{profile.role}</p>
+    <p class="hero__intro">{profile.intro}</p>
+
+    <div class="hero__actions">
+      <a class="button button--primary" href={cta.link.href}>
+        {cta.link.icon && <Icon name={cta.link.icon} size={18} />}
+        {cta.label}
+      </a>
+      {
+        secondary && (
+          <a class="button button--secondary" href={secondary.link.href}>
+            {secondary.link.icon && <Icon name={secondary.link.icon} size={18} />}
+            {secondary.label}
+          </a>
+        )
+      }
+    </div>
+  </div>
+
+  {
+    mascot && (
+      <figure class="hero__mascot">
+        {/* If the image cannot load, drop the figure; the text column takes the full width. */}
+        <img
+          src={mascot.src}
+          alt={mascot.alt}
+          width={mascot.width}
+          height={mascot.height}
+          fetchpriority="high"
+          decoding="async"
+          onerror="this.closest('figure').remove()"
+        />
+      </figure>
+    )
+  }
+</section>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-5);
+    padding: clamp(1.5rem, 1rem + 3vw, 3.5rem);
+    border-radius: var(--radius-hero);
+    border-color: transparent;
+    overflow: hidden;
+    isolation: isolate;
+    /* The glow sits behind the whale: above the text on phones, to the right on wider screens. */
+    --glow: 70% 45% at 50% 15%;
+    background:
+      radial-gradient(var(--glow), var(--hero-glow), transparent 70%),
+      linear-gradient(160deg, var(--hero-top), var(--hero-bottom));
+  }
+
+  /* Two columns only when the mascot is actually on the page. */
+  @media (min-width: 48rem) {
+    .hero {
+      --glow: 55% 75% at 78% 45%;
+    }
+
+    .hero:has(.hero__mascot) {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-6);
+    }
+  }
+
+  .hero__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero__name {
+    font-family: var(--font-display);
+    font-variation-settings: var(--display-axes);
+    font-size: var(--text-hero);
+    font-weight: 650;
+    line-height: var(--leading-tight);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .hero__role {
+    margin-top: var(--space-3);
+    font-size: var(--text-md);
+    font-weight: 600;
+  }
+
+  .hero__intro {
+    max-width: var(--measure);
+    margin-top: var(--space-2);
+    color: var(--hero-ink-muted);
+    font-size: var(--text-md);
+    text-wrap: pretty;
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 2.875rem;
+    padding: var(--space-2) var(--space-5);
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      transform var(--duration) var(--ease-out),
+      background-color var(--duration) var(--ease-out),
+      box-shadow var(--duration) var(--ease-out);
+  }
+
+  .button--primary {
+    background: var(--color-ink);
+    color: var(--color-on-ink);
+    box-shadow: 0 8px 20px -10px var(--shadow-color-strong);
+  }
+
+  .button--secondary {
+    border: 1.5px solid var(--hero-button-line);
+    color: var(--color-ink);
+  }
+
+  @media (hover: hover) {
+    .button:hover {
+      transform: translateY(var(--hover-lift));
+    }
+
+    .button--secondary:hover {
+      background: var(--hero-button-hover);
+    }
+  }
+
+  /* Mascot: phones show it above the name, wider screens on the right. */
+  .hero__mascot {
+    order: -1;
+    position: relative;
+    justify-self: center;
+    width: min(70%, 17rem);
+  }
+
+  @media (min-width: 48rem) {
+    .hero__mascot {
+      order: 0;
+      width: min(100%, 27rem);
+    }
+  }
+
+  .hero__mascot img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    animation: whale-float var(--float-period) ease-in-out infinite;
+  }
+
+  /* Soft contact shadow that tightens as the whale rises. */
+  .hero__mascot::after {
+    content: '';
+    position: absolute;
+    left: 22%;
+    right: 22%;
+    bottom: 4%;
+    height: 9%;
+    border-radius: 50%;
+    background: var(--mascot-shadow);
+    filter: blur(12px);
+    animation: shadow-breathe var(--float-period) ease-in-out infinite;
+  }
+
+  @keyframes whale-float {
+    0%,
+    100% {
+      transform: translateY(0) rotate(-1.5deg);
+    }
+    50% {
+      transform: translateY(var(--float-distance)) rotate(1deg);
+    }
+  }
+
+  @keyframes shadow-breathe {
+    0%,
+    100% {
+      transform: scaleX(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scaleX(0.86);
+      opacity: 0.7;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__mascot img,
+    .hero__mascot::after {
+      animation: none;
+    }
+  }
+</style>

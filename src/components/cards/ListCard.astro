@@ -1,0 +1,135 @@
+---
+import Icon from '../Icon.astro';
+import type { ResolvedListCard } from '../../lib/portfolio';
+
+interface Props {
+  card: ResolvedListCard;
+}
+
+const { card } = Astro.props;
+const headingId = `${card.key}-title`;
+---
+
+<section class:list={['card', 'list-card', `size-${card.size}`]} aria-labelledby={headingId}>
+  <h2 id={headingId} class="list-card__title">{card.title}</h2>
+  {card.description && <p class="list-card__description">{card.description}</p>}
+
+  <ul class="list-card__items">
+    {
+      card.links.map((link) => (
+        <li>
+          <a class="list-card__link" href={link.href}>
+            <span class="list-card__text">
+              <span class="list-card__label">{link.label}</span>
+              {link.description && <span class="list-card__note">{link.description}</span>}
+              <span class="list-card__url">{link.display}</span>
+            </span>
+            <span class="list-card__arrow" aria-hidden="true">
+              <Icon name={link.icon ?? (link.internal ? 'arrow-right' : 'arrow-up-right')} size={18} />
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  .list-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--card-pad);
+  }
+
+  .list-card__title {
+    font-family: var(--font-display);
+    font-variation-settings: var(--display-axes);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: var(--leading-snug);
+    letter-spacing: -0.02em;
+  }
+
+  .list-card__description {
+    max-width: var(--measure);
+    color: var(--color-ink-muted);
+  }
+
+  .list-card__items {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  /* Two columns of links on wide cards. */
+  @media (min-width: 48rem) {
+    .size-lg .list-card__items,
+    .size-full .list-card__items {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .list-card__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    height: 100%;
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-control);
+    text-decoration: none;
+    transition:
+      transform var(--duration) var(--ease-out),
+      background-color var(--duration) var(--ease-out),
+      border-color var(--duration) var(--ease-out);
+  }
+
+  .list-card__text {
+    display: grid;
+    min-width: 0;
+  }
+
+  .list-card__label {
+    font-weight: 600;
+  }
+
+  .list-card__note {
+    color: var(--color-ink-muted);
+    font-size: var(--text-sm);
+  }
+
+  .list-card__url {
+    margin-top: var(--space-1);
+    color: var(--color-ink-muted);
+    font-size: var(--text-xs);
+    overflow-wrap: anywhere;
+  }
+
+  .list-card__arrow {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: var(--radius-pill);
+    color: var(--color-ink-muted);
+    transition:
+      transform var(--duration) var(--ease-out),
+      background-color var(--duration) var(--ease-out),
+      color var(--duration) var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    .list-card__link:hover {
+      transform: translateY(var(--hover-lift));
+      border-color: var(--color-line-strong);
+      background: var(--color-surface-tint);
+    }
+
+    .list-card__link:hover .list-card__arrow {
+      background: var(--color-whale);
+      color: var(--color-on-whale);
+    }
+  }
+</style>

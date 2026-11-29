@@ -1,0 +1,71 @@
+---
+import '@fontsource-variable/fraunces/soft.css';
+import '@fontsource/be-vietnam-pro/400.css';
+import '@fontsource/be-vietnam-pro/500.css';
+import '@fontsource/be-vietnam-pro/600.css';
+import '../styles/theme.css';
+import '../styles/base.css';
+import displayFont from '@fontsource-variable/fraunces/files/fraunces-latin-soft-normal.woff2?url';
+import SiteHeader from '../components/SiteHeader.astro';
+import { site } from '../lib/portfolio';
+
+const { profile, menu } = site;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = profile.ogImage ? new URL(profile.ogImage, Astro.site) : undefined;
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{profile.pageTitle}</title>
+    <meta name="description" content={profile.description} />
+    <link rel="canonical" href={canonical} />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ecf1fa" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1428" />
+
+    <!-- Apply the saved theme before first paint; no saved value means "follow the OS". -->
+    <script is:inline>
+      (function () {
+        var root = document.documentElement;
+        root.setAttribute('data-js', '');
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={profile.pageTitle} />
+    <meta property="og:description" content={profile.description} />
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+  </head>
+  <body>
+    <SiteHeader name={profile.name} menu={menu} />
+    <main class="page">
+      <slot />
+    </main>
+    <footer class="site-footer page">
+      <p>© {year} {profile.name}</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-footer {
+    padding-block: var(--space-5) var(--space-6);
+    color: var(--color-ink-muted);
+    font-size: var(--text-sm);
+  }
+</style>

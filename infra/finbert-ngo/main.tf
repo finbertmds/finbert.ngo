@@ -3,10 +3,6 @@ data "aws_s3_bucket" "website" {
   bucket = var.bucket_name
 }
 
-data "aws_route53_zone" "website" {
-  zone_id = var.hosted_zone_id
-}
-
 data "aws_cloudfront_response_headers_policy" "security" {
   name = "Managed-SecurityHeadersPolicy"
 }
@@ -45,14 +41,27 @@ resource "aws_s3_bucket_versioning" "website" {
   }
 }
 
+locals {
+  # Built from src/pages/404.astro by `npm run build` at the repository root.
+  # The build inlines its styles and images, so this single file is the whole page.
+  error_page_file = abspath("${path.module}/../../dist/404.html")
+}
+
 resource "aws_s3_object" "error_page" {
   bucket                 = data.aws_s3_bucket.website.id
-  key                    = "404.html"
-  source                 = "${path.module}/404.html"
-  source_hash            = filemd5("${path.module}/404.html")
+  key                    = "${var.website_prefix}/404.html"
+  source                 = local.error_page_file
+  source_hash            = fileexists(local.error_page_file) ? filemd5(local.error_page_file) : null
   content_type           = "text/html; charset=utf-8"
   cache_control          = "public,max-age=0,s-maxage=60,must-revalidate"
   server_side_encryption = "AES256"
+
+  lifecycle {
+    precondition {
+      condition     = fileexists(local.error_page_file)
+      error_message = "dist/404.html is missing. Run `npm install && npm run build` in the repository root, then plan/apply again."
+    }
+  }
 
   depends_on = [aws_s3_bucket_ownership_controls.website, aws_s3_bucket_versioning.website]
 }
@@ -68,26 +77,12 @@ resource "aws_acm_certificate" "website" {
   }
 }
 
-resource "aws_route53_record" "certificate" {
-  for_each = {
-    for option in aws_acm_certificate.website.domain_validation_options : option.domain_name => {
-      name  = option.resource_record_name
-      type  = option.resource_record_type
-      value = option.resource_record_value
-    }
-  }
-
-  zone_id = data.aws_route53_zone.website.zone_id
-  name    = each.value.name
-  type    = each.value.type
-  ttl     = 300
-  records = [each.value.value]
-}
-
+# Add the certificate's validation CNAMEs in Cloudflare manually before full apply.
+# Bootstrap only aws_acm_certificate.website to obtain these records (see README).
 resource "aws_acm_certificate_validation" "website" {
   provider                = aws.certificate
   certificate_arn         = aws_acm_certificate.website.arn
-  validation_record_fqdns = [for record in aws_route53_record.certificate : record.fqdn]
+  validation_record_fqdns = [for option in aws_acm_certificate.website.domain_validation_options : option.resource_record_name]
 }
 
 resource "aws_cloudfront_origin_access_control" "website" {
@@ -141,6 +136,7 @@ resource "aws_cloudfront_distribution" "website" {
   origin {
     domain_name              = data.aws_s3_bucket.website.bucket_regional_domain_name
     origin_id                = "s3-website"
+    origin_path              = "/${var.website_prefix}"
     origin_access_control_id = aws_cloudfront_origin_access_control.website.id
   }
 
@@ -190,7 +186,7 @@ data "aws_iam_policy_document" "website" {
   statement {
     sid       = "AllowThisCloudFrontDistribution"
     actions   = ["s3:GetObject"]
-    resources = [for pattern in distinct(concat(var.public_object_patterns, ["404.html"])) : "${data.aws_s3_bucket.website.arn}/${pattern}"]
+    resources = ["${data.aws_s3_bucket.website.arn}/${var.website_prefix}/*"]
 
     principals {
       type        = "Service"
@@ -228,25 +224,4 @@ resource "aws_s3_bucket_policy" "website" {
   policy = data.aws_iam_policy_document.website.json
 
   depends_on = [aws_s3_bucket_public_access_block.website]
-}
-
-resource "aws_route53_record" "website" {
-  for_each = {
-    apex_a    = { name = var.domain_name, type = "A" }
-    apex_aaaa = { name = var.domain_name, type = "AAAA" }
-    www_a     = { name = "www.${var.domain_name}", type = "A" }
-    www_aaaa  = { name = "www.${var.domain_name}", type = "AAAA" }
-  }
-
-  zone_id = data.aws_route53_zone.website.zone_id
-  name    = each.value.name
-  type    = each.value.type
-
-  alias {
-    name                   = aws_cloudfront_distribution.website.domain_name
-    zone_id                = aws_cloudfront_distribution.website.hosted_zone_id
-    evaluate_target_health = false
-  }
-
-  depends_on = [aws_s3_bucket_policy.website]
 }

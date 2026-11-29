@@ -1,0 +1,112 @@
+/*
+ * Design tokens for finbert.ngo.
+ *
+ * Colors use light-dark(): with no choice saved the page follows the OS
+ * (color-scheme: light dark); ThemeSwitch sets data-theme="light" | "dark"
+ * on <html> to pin one. Each color is declared once with both values.
+ *
+ * Palette idea: shallow water by day, deep sea by night, with the mascot's
+ * blue as the single accent.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Color — surfaces */
+  --color-sea: light-dark(#ecf1fa, #0a1428); /* page background */
+  --color-surface: light-dark(#ffffff, #111e38); /* cards */
+  --color-surface-tint: light-dark(#dfeafb, #132c55); /* featured card */
+  --color-line: light-dark(#d6dfee, #22345a);
+  --color-line-strong: light-dark(#a9bcdc, #3a5a8f);
+
+  /* Color — text */
+  --color-ink: light-dark(#1b2240, #e8eefa);
+  --color-ink-muted: light-dark(#4b5677, #a6b5d2);
+  --color-on-ink: light-dark(#ffffff, #0a1428); /* text on an ink-filled button */
+
+  /* Color — accent (the whale) */
+  --color-whale: light-dark(#2d6cc2, #8ec1ff);
+  --color-on-whale: light-dark(#ffffff, #0a1428);
+  --color-focus: light-dark(#1f55a8, #9fcbff); /* ≥3:1 on cards and on the hero */
+
+  /* Color — hero water */
+  --hero-top: light-dark(#86b0dd, #0f2549);
+  --hero-bottom: light-dark(#dcd9f7, #0b1631);
+  --hero-glow: light-dark(rgb(255 255 255 / 0.7), rgb(142 193 255 / 0.2));
+  --hero-ink-muted: light-dark(#2a3355, #bccae4);
+  --hero-button-line: light-dark(rgb(27 34 64 / 0.35), rgb(232 238 250 / 0.4));
+  --hero-button-hover: light-dark(rgb(255 255 255 / 0.4), rgb(232 238 250 / 0.1));
+
+  /* Color — shadows */
+  --shadow-color: light-dark(rgb(45 108 194 / 0.2), rgb(0 0 0 / 0.45));
+  --shadow-color-strong: light-dark(rgb(45 108 194 / 0.3), rgb(0 0 0 / 0.6));
+  --mascot-shadow: light-dark(rgb(27 34 64 / 0.22), rgb(0 0 0 / 0.55));
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px var(--shadow-color), 0 12px 32px -20px var(--shadow-color);
+  --shadow-hover: 0 2px 4px var(--shadow-color), 0 20px 44px -22px var(--shadow-color-strong);
+
+  /* Type */
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --display-axes: 'SOFT' 100, 'WONK' 0; /* rounded, plush terminals */
+
+  --text-xs: 0.8125rem; /* 13 */
+  --text-sm: 0.875rem; /* 14 */
+  --text-base: 1rem; /* 16 */
+  --text-md: 1.125rem; /* 18 */
+  --text-lg: 1.375rem; /* 22 */
+  --text-xl: 1.75rem; /* 28 */
+  --text-2xl: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem); /* 30–36 */
+  --text-hero: clamp(2.75rem, 1.75rem + 4.5vw, 4.75rem); /* 44–76 */
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-body: 1.6;
+  --measure: 34rem; /* ~65 characters of body text */
+
+  /* Space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* Layout */
+  --page-max: 72rem;
+  --page-pad: clamp(1rem, 0.5rem + 2.5vw, 2rem);
+  --gap: clamp(0.75rem, 0.5rem + 1vw, 1.125rem);
+  --row-min: 10.5rem; /* height of one bento row on tablet and up */
+  --card-pad: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+
+  /* Shape: bigger surfaces get rounder corners */
+  --radius-hero: 2rem;
+  --radius-card: 1.5rem;
+  --radius-control: 0.875rem;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration: 220ms;
+  --hover-lift: -3px;
+  --float-distance: -10px;
+  --float-period: 7s;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0ms;
+    --hover-lift: 0px;
+    --float-distance: 0px;
+  }
+}
