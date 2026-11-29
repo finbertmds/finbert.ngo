@@ -77,12 +77,33 @@ resource "aws_acm_certificate" "website" {
   }
 }
 
-# Add the certificate's validation CNAMEs in Cloudflare manually before full apply.
-# Bootstrap only aws_acm_certificate.website to obtain these records (see README).
+# Keys are known before ACM is created, so a full first apply needs no -target.
+resource "cloudflare_dns_record" "certificate" {
+  for_each = toset([var.domain_name, "www.${var.domain_name}"])
+
+  zone_id = var.cloudflare_zone_id
+  name = trimsuffix(one([
+    for option in aws_acm_certificate.website.domain_validation_options :
+    option.resource_record_name if option.domain_name == each.key
+  ]), ".")
+  content = trimsuffix(one([
+    for option in aws_acm_certificate.website.domain_validation_options :
+    option.resource_record_value if option.domain_name == each.key
+  ]), ".")
+  type    = "CNAME"
+  ttl     = 1
+  proxied = false
+  comment = "ACM DNS validation for ${each.key}; retain for certificate renewal."
+
+  settings = {
+    flatten_cname = false
+  }
+}
+
 resource "aws_acm_certificate_validation" "website" {
   provider                = aws.certificate
   certificate_arn         = aws_acm_certificate.website.arn
-  validation_record_fqdns = [for option in aws_acm_certificate.website.domain_validation_options : option.resource_record_name]
+  validation_record_fqdns = [for record in cloudflare_dns_record.certificate : record.name]
 }
 
 resource "aws_cloudfront_origin_access_control" "website" {
@@ -224,4 +245,22 @@ resource "aws_s3_bucket_policy" "website" {
   policy = data.aws_iam_policy_document.website.json
 
   depends_on = [aws_s3_bucket_public_access_block.website]
+}
+
+# Opt in after publishing and testing, so infrastructure setup does not cut over DNS.
+resource "cloudflare_dns_record" "website" {
+  for_each = var.manage_website_dns ? {
+    apex = var.domain_name
+    www  = "www.${var.domain_name}"
+  } : {}
+
+  zone_id = var.cloudflare_zone_id
+  name    = each.value
+  type    = "CNAME"
+  content = aws_cloudfront_distribution.website.domain_name
+  ttl     = 1
+  proxied = false
+  comment = "Website served by CloudFront; managed by Terraform."
+
+  depends_on = [aws_s3_bucket_policy.website]
 }

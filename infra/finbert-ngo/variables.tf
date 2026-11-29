@@ -10,10 +10,26 @@ variable "bucket_region" {
   default     = "ap-northeast-1"
 }
 
+variable "cloudflare_zone_id" {
+  description = "Existing authoritative Cloudflare zone ID; supply via TF_VAR_cloudflare_zone_id or tfvars."
+  type        = string
+
+  validation {
+    condition     = can(regex("^[a-fA-F0-9]{32}$", var.cloudflare_zone_id))
+    error_message = "Cloudflare zone ID must be the 32-character hexadecimal Zone ID, not the account ID or domain name."
+  }
+}
+
 variable "domain_name" {
   description = "Apex domain served by CloudFront."
   type        = string
   default     = "finbert.ngo"
+}
+
+variable "manage_website_dns" {
+  description = "Manage apex/www CNAMEs in Cloudflare. Enable after publishing and testing CloudFront; keep enabled thereafter."
+  type        = bool
+  default     = false
 }
 
 variable "website_prefix" {

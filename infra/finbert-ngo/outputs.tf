@@ -4,7 +4,7 @@ output "acm_certificate_arn" {
 }
 
 output "acm_validation_records" {
-  description = "Add every validation CNAME manually in Cloudflare as DNS only, without CNAME flattening; retain for renewal."
+  description = "ACM validation CNAMEs managed by Terraform in Cloudflare as DNS only; retain for renewal."
   value = {
     for option in aws_acm_certificate.website.domain_validation_options : option.domain_name => {
       name    = option.resource_record_name
@@ -26,7 +26,7 @@ output "bucket_region" {
 }
 
 output "cloudflare_website_records" {
-  description = "Create these CNAMEs manually in Cloudflare after publishing and testing; apex uses Cloudflare's default flattening."
+  description = "Desired website CNAMEs; Terraform manages them when manage_website_dns is true. Apex uses Cloudflare default flattening."
   value = {
     for name in ["@", "www"] : name => {
       name    = name

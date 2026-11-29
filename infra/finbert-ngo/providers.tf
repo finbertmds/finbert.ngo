@@ -13,3 +13,6 @@ provider "aws" {
   alias  = "certificate"
   region = "us-east-1"
 }
+
+# Read the token from CLOUDFLARE_API_TOKEN; never store it in Terraform files.
+provider "cloudflare" {}

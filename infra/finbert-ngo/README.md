@@ -1,6 +1,6 @@
 # Triển khai finbert.ngo bằng Terraform
 
-Bộ cấu hình này dùng bucket **đã có** `s3://finbert.ngo/`, tạo CloudFront/OAC và certificate ACM tại `us-east-1`. Domain và DNS giữ tại **Cloudflare**; bạn thêm CNAME xác thực ACM và CNAME website bằng tay trên Cloudflare Dashboard. Terraform không quản lý DNS, không cần Route 53 hoặc Cloudflare API token. Không tạo lại hoặc di chuyển bucket. Nội dung site (trang chủ Astro và các app trong `public/`) được build rồi upload bằng `publish.sh`.
+Bộ cấu hình này dùng bucket **đã có** `s3://finbert.ngo/`, tạo CloudFront/OAC và certificate ACM tại `us-east-1`. Domain và DNS giữ tại **Cloudflare**; Terraform dùng Cloudflare API token để tự tạo CNAME xác thực ACM. Sau khi publish và kiểm tra CloudFront, bật `manage_website_dns = true` để Terraform tự tạo/cập nhật CNAME website `@`/`www`. Không cần Route 53. Không tạo lại hoặc di chuyển bucket. Nội dung site (trang chủ Astro và các app trong `public/`) được build rồi upload bằng `publish.sh`.
 
 ```text
 Người xem → HTTPS finbert.ngo → CloudFront → HTTPS + OAC → S3 finbert.ngo
@@ -60,12 +60,46 @@ Trong Cloudflare Dashboard, mở zone **finbert.ngo** và kiểm tra zone đã *
 
 Xuất bản sao DNS hiện tại trong **DNS → Records → Import and Export**. Ghi lại record đang phục vụ apex (`@`) và `www` để rollback. Giữ các record MX, TXT/SPF/DKIM/DMARC và subdomain khác. Nếu apex đang có MX/TXT, Cloudflare CNAME flattening hỗ trợ dùng CNAME tại apex cùng các record đó.
 
-Chưa đổi record website ở bước này. Chỉ thêm CNAME validation ở bước 4; chuyển traffic sau khi CloudFront và nội dung đã kiểm tra xong ở bước 5.
+Chưa đổi record website ở bước này. Terraform sẽ tạo CNAME validation ở bước 4; chuyển traffic sau khi CloudFront và nội dung đã kiểm tra xong ở bước 5.
+
+### 2.1. Tạo API token Cloudflare
+
+1. Mở **My Profile → API Tokens → Create Token**, chọn template **Edit zone DNS**.
+2. Đặt tên, ví dụ `terraform-finbert-ngo-acm`.
+3. Permissions: **Zone → DNS → Edit**. Trong **Zone Resources**, chọn **Include → Specific zone → finbert.ngo**. Không cần quyền toàn account hoặc Global API Key; cấu hình dùng Zone ID trực tiếp nên không cần quyền tìm kiếm zone.
+4. Kiểm tra summary rồi **Create Token**. Lưu secret vào trình quản lý mật khẩu; Cloudflare chỉ hiển thị một lần. Nếu đặt ngày hết hạn/IP restriction, bảo đảm máy chạy Terraform đáp ứng điều kiện đó.
+5. Mở **Overview** của zone `finbert.ngo`, sao chép **Zone ID** (32 ký tự hex), không dùng Account ID.
+
+Token cấp quyền sửa DNS trong zone; Terraform quản lý các CNAME validation trong `cloudflare_dns_record.certificate`; khi bật `manage_website_dns`, nó quản lý thêm hai CNAME website trong `cloudflare_dns_record.website`. Cùng token DNS Edit và Zone ID dùng cho cả hai phần.
+
+### 2.2. Nạp token và Zone ID vào terminal
+
+Các lệnh dưới chạy trong **Bash**, tương thích Bash 3.2 trên macOS. Nếu đang dùng zsh, chạy `bash` trước. Nhập token ẩn để không đưa secret vào shell history:
+
+```bash
+read -r -s -p 'Cloudflare API token: ' CLOUDFLARE_API_TOKEN
+printf '\n'
+export CLOUDFLARE_API_TOKEN
+export TF_VAR_cloudflare_zone_id='REPLACE_WITH_YOUR_ZONE_ID'
+```
+
+Có thể khai báo `cloudflare_zone_id = "..."` trong `terraform.tfvars` thay cho `TF_VAR_cloudflare_zone_id`; Zone ID không phải secret. Không khai báo token trong tfvars, provider, file `.env` được commit hoặc command có token literal. Cloudflare provider tự đọc `CLOUDFLARE_API_TOKEN`. Cần nạp biến trong cùng terminal trước các lệnh plan/apply/import có Cloudflare và khi mở terminal mới. CI dùng secret store để inject biến tương ứng; `publish.sh` chỉ upload AWS nên không cần token Cloudflare.
+
+Kiểm tra token bằng API (cần `curl`; `jq` giúp đọc JSON nếu có):
+
+```bash
+curl --fail --silent --show-error \
+  'https://api.cloudflare.com/client/v4/user/tokens/verify' \
+  --header "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+```
+
+Kỳ vọng `success: true`, `result.status: "active"`. Verify chỉ kiểm tra token hoạt động; quyền đúng zone còn được kiểm tra khi provider đọc/ghi record. Xong phiên Terraform có thể chạy `unset CLOUDFLARE_API_TOKEN`; việc bỏ biến hoặc đổi token không xóa DNS và không ngăn ACM gia hạn nếu CNAME vẫn còn.
 
 ## 3. Khởi tạo Terraform và nhận quản lý cấu hình cũ
 
 ```bash
-cp terraform.tfvars.example terraform.tfvars
+# Chỉ copy khi chưa có file; giữ tfvars hiện tại nếu đã import/deploy.
+cp -n terraform.tfvars.example terraform.tfvars
 ```
 
 Trang lỗi `404.html` được build từ site Astro ở root repo; build trước mỗi lần plan/apply:
@@ -74,7 +108,7 @@ Trang lỗi `404.html` được build từ site Astro ở root repo; build trư�
 (cd ../.. && npm install && npm run build)
 ```
 
-Sửa `bucket_region` theo bucket thực tế; kiểm tra `bucket_name`, `domain_name` và `website_prefix` trong `terraform.tfvars`. Xóa `hosted_zone_id` nếu dùng file từ phiên bản cũ, sau đó:
+Sửa `bucket_region` theo bucket thực tế; kiểm tra `bucket_name`, `domain_name`, `website_prefix` và Zone ID Cloudflare (biến môi trường ở bước 2 hoặc tfvars) trong `terraform.tfvars`. Xóa `hosted_zone_id` nếu dùng file từ phiên bản cũ, sau đó:
 
 ```bash
 terraform init
@@ -98,39 +132,50 @@ Nếu domain đã gắn vào CloudFront distribution khác, phải giải phóng
 
 Không để hai Terraform state cùng quản lý các resource này. Commit `.terraform.lock.hcl` sau init; giữ state và tfvars trong nơi an toàn. Bộ này dùng local state để bắt đầu; khi làm việc nhóm nên chuyển sang backend S3 private riêng có state locking, không đặt state vào prefix website.
 
-## 4. Tạo certificate, xác thực Cloudflare, triển khai AWS
+## 4. Tự động xác thực Cloudflare và triển khai AWS
 
-### 4.1. Bootstrap certificate để lấy CNAME
+### 4.1. Nếu đã tạo certificate hoặc CNAME từ quy trình cũ
 
-Lần đầu, tạo riêng certificate trước để có giá trị DNS cần nhập bằng tay:
+Giữ nguyên state hiện có. Certificate đã được bootstrap bằng `-target` sẽ được tái sử dụng; không tạo lại chỉ để chuyển sang tự động. Từ bây giờ không cần `-target` vì Terraform tự nối dependency ACM → Cloudflare CNAME → ACM validation → CloudFront.
+
+Nếu bạn **đã thêm CNAME validation thủ công**, import record trước khi full apply để tránh lỗi trùng. Lấy DNS record ID từ Cloudflare API (cần `jq` cho ví dụ sau; thay `_TOKEN...` bằng tên thật từ ACM output):
 
 ```bash
-terraform plan -target=aws_acm_certificate.website -out=certificate.tfplan
-terraform show certificate.tfplan
-terraform apply certificate.tfplan
-terraform output acm_validation_records
+curl --fail --silent --show-error --get \
+  "https://api.cloudflare.com/client/v4/zones/${TF_VAR_cloudflare_zone_id}/dns_records" \
+  --header "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+  --data-urlencode 'type=CNAME' \
+  --data-urlencode 'name=_TOKEN.finbert.ngo' \
+  | jq '.result[] | {id, name, content, proxied}'
 ```
 
-Đây là bước bootstrap có chủ đích; Terraform có thể cảnh báo targeted apply chưa cập nhật toàn bộ hạ tầng. Không dùng `-target` cho các lần triển khai thông thường. Bước này không chờ DNS và không thay cấu hình bucket. Nếu certificate đã tồn tại trong state, chỉ cần đọc output; nếu output chưa có, lấy record trong ACM Console tại **us-east-1**.
-
-### 4.2. Thêm CNAME xác thực trên Cloudflare (thủ công)
-
-Vào **DNS → Records → Add record**, thêm **mọi record** từ output `acm_validation_records` (cho apex và `www`):
-
-| Trường Cloudflare | Giá trị |
-| --- | --- |
-| Type | `CNAME` |
-| Name | `name` từ output, ví dụ `_token.finbert.ngo.` |
-| Target / Content | `content` từ output, ví dụ `_value.acm-validations.aws.` |
-| Proxy status | **DNS only** (mây xám) |
-| TTL | Auto |
-
-Cloudflare có thể hiển thị Name rút gọn thành `_token`; kiểm tra FQDN sau lưu không bị lặp `.finbert.ngo`. Không bỏ dấu `_`. Không bật flattening cho CNAME validation và không chọn **Flatten all CNAMEs** trong DNS settings; chỉ dùng flattening mặc định cho apex. Nếu output có record trùng tên và target thì chỉ cần tạo một record. Giữ các CNAME này sau deploy để ACM tự gia hạn.
-
-Kiểm tra từng record và trạng thái certificate:
+Nếu Zone ID chỉ nằm trong tfvars, thay `${TF_VAR_cloudflare_zone_id}` trong URL bằng Zone ID thật. Kiểm tra name/target đúng certificate trước khi import. Provider v5 dùng ID dạng **ZONE_ID/RECORD_ID**:
 
 ```bash
-# Thay tên bằng name thật từ output; kết quả phải là target ACM.
+terraform import 'cloudflare_dns_record.certificate["finbert.ngo"]' 'ZONE_ID/RECORD_ID_APEX_VALIDATION'
+terraform import 'cloudflare_dns_record.certificate["www.finbert.ngo"]' 'ZONE_ID/RECORD_ID_WWW_VALIDATION'
+```
+
+Chỉ import CNAME validation thực sự tồn tại; không import record website `@`/`www` vào các địa chỉ này. Nếu chưa tạo CNAME thủ công, bỏ qua các lệnh import; Terraform sẽ tạo chúng. Các S3 resource đã import không cần import lại. Nếu bucket chưa có bucket policy và import báo `Cannot import non-existent remote object`, bỏ qua import đó; full apply sẽ tạo policy.
+
+### 4.2. Plan/apply đầy đủ
+
+```bash
+terraform plan -out=deploy.tfplan
+terraform show deploy.tfplan
+terraform apply deploy.tfplan
+terraform output acm_validation_records
+terraform output cloudflare_website_records
+```
+
+Tạo plan mới sau khi đổi code; không apply lại file plan đã lưu từ quy trình cũ. Kiểm tra plan: Terraform tạo/tái sử dụng certificate ở `us-east-1`, tạo hai CNAME validation với `proxied = false` (**DNS only**) và `ttl = 1` (**Auto**), chờ ACM `ISSUED`, rồi tạo CloudFront/OAC/function, cập nhật bucket policy và upload `website/404.html`. Giữ `manage_website_dns = false` ở lần apply hạ tầng đầu tiên: Terraform chưa quản lý `@`/`www`, nên chưa chuyển traffic. Distribution được cấu hình chờ `Deployed`.
+
+Trong Cloudflare DNS settings, chỉ dùng CNAME flattening mặc định cho apex; không chọn **Flatten all CNAMEs** hoặc bật flattening riêng cho CNAME validation. Resource đặt `settings.flatten_cname = false` cho từng CNAME validation; không đổi thiết lập flattening toàn zone. Giữ CNAME validation để ACM gia hạn tự động; không xóa trên Dashboard sau deploy. Token hết hạn không xóa record, nhưng cần token hợp lệ cho lần chạy Terraform tiếp theo.
+
+Nếu apply đang chờ ACM, có thể kiểm tra từ terminal khác:
+
+```bash
+# Thay tên bằng name thật trong ACM Console/output.
 dig +short CNAME _TOKEN.finbert.ngo
 aws acm describe-certificate \
   --region us-east-1 \
@@ -138,18 +183,7 @@ aws acm describe-certificate \
   --query 'Certificate.{Status:Status,Validation:DomainValidationOptions}'
 ```
 
-Chờ ACM trả `ISSUED`. Nếu đang `PENDING_VALIDATION`, kiểm tra CNAME, proxy/flattening, authoritative DNS và CAA trước khi tiếp tục. Nếu zone có CAA giới hạn CA, tham khảo tài liệu ACM để cho phép Amazon cấp certificate.
-
-### 4.3. Plan/apply đầy đủ
-
-```bash
-terraform plan -out=deploy.tfplan
-terraform show deploy.tfplan
-terraform apply deploy.tfplan
-terraform output cloudflare_website_records
-```
-
-Kiểm tra plan trước apply, đặc biệt phần thay bucket policy. Terraform chờ ACM được xác thực, tạo CloudFront/OAC/function, cập nhật bucket policy và upload `404.html`. Nó không sửa DNS Cloudflare; nội dung còn lại được upload ở bước 5. Sau apply hãy đợi distribution `Deployed` (Terraform đã cấu hình chờ deployment).
+Nếu output chưa được lưu vì apply đầu tiên còn đang chạy, lấy ARN/CNAME trong ACM Console tại **us-east-1**. `PENDING_VALIDATION` kéo dài: kiểm tra đúng zone/nameserver, CNAME DNS only, flattening và CAA có cho Amazon cấp certificate. Nếu timeout, sửa nguyên nhân rồi plan/apply lại; không cần tạo certificate mới.
 
 Không cần bật S3 Static website hosting. Nếu bucket đã bật tính năng đó, CloudFront vẫn dùng REST endpoint; có thể tắt sau khi kiểm tra không còn phụ thuộc endpoint cũ:
 
@@ -179,14 +213,56 @@ curl -I --connect-to "finbert.ngo:443:${cf_domain}:443" https://finbert.ngo/inte
 
 Kỳ vọng root và app trả 200; `www` trả 301 về apex, giữ path/query. Lệnh `--connect-to` giữ hostname/SNI thật nhưng kết nối tới CloudFront mới, nên không cần đổi DNS để thử. Có thể kiểm tra hostname `cloudfront_domain_name` cho origin, nhưng hostname đó không thay thế việc kiểm tra redirect `www`.
 
-Sau khi kiểm tra, tại Cloudflare **DNS → Records**, sửa/thêm hai record từ `terraform output cloudflare_website_records`:
+### 5.1. Cho Terraform quản lý DNS website
+
+Dùng chính Cloudflare API token/Zone ID ở bước 2; không cần cài CLI riêng hoặc gọi API để tạo record. Terraform tự lấy hostname từ distribution, chẳng hạn `d15zj5rqjnnzad.cloudfront.net`; không hardcode hostname hoặc distribution ID vào tfvars.
+
+Sau khi kiểm tra CloudFront và publish xong, sửa **file `terraform.tfvars` đang dùng** (không chỉ file example):
+
+```hcl
+manage_website_dns = true
+```
+
+Nếu chưa có CNAME website, không cần import. Nếu đã tạo CNAME `finbert.ngo` hoặc `www.finbert.ngo` thủ công, import từng record có sẵn **sau khi bật biến trên**, trước khi apply. Tra record ID bằng Cloudflare API (cần `jq`):
+
+```bash
+# Nếu Zone ID chỉ lưu trong tfvars, thay biến trong URL bằng Zone ID thật.
+for dns_name in finbert.ngo www.finbert.ngo; do
+  curl --fail --silent --show-error --get \
+    "https://api.cloudflare.com/client/v4/zones/${TF_VAR_cloudflare_zone_id}/dns_records" \
+    --header "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+    --data-urlencode "name=${dns_name}" \
+    | jq '.result[] | {id, type, name, content, proxied}'
+done
+
+# Chỉ chạy lệnh tương ứng record đã có; thay ZONE_ID/RECORD_ID bằng giá trị thật.
+terraform import 'cloudflare_dns_record.website["apex"]' 'ZONE_ID/RECORD_ID_APEX'
+terraform import 'cloudflare_dns_record.website["www"]' 'ZONE_ID/RECORD_ID_WWW'
+```
+
+Không import MX/TXT hoặc CNAME validation vào các địa chỉ website. Nếu tên website còn A/AAAA thay vì CNAME, sao lưu và xử lý các A/AAAA xung đột của đúng tên đó trước khi tạo CNAME; Terraform không tự xóa record ngoài state. Không xóa MX/TXT/SPF/DKIM/DMARC hoặc DNS subdomain khác. Tránh xóa record website trước bước cutover vì có thể gián đoạn truy cập.
+
+### 5.2. Apply chuyển DNS
+
+Bảo đảm token/Zone ID vẫn được nạp trong terminal, rồi chạy từ `infra/finbert-ngo`:
+
+```bash
+terraform plan -out=dns.tfplan
+terraform show dns.tfplan
+terraform apply dns.tfplan
+terraform output cloudflare_website_records
+```
+
+Plan phải tạo/cập nhật hai resource `cloudflare_dns_record.website["apex"]` và `["www"]`. Xem cả các thay đổi khác trong plan trước apply. Kết quả mong muốn:
 
 | Type | Name | Target | Proxy status | TTL |
 | --- | --- | --- | --- | --- |
-| CNAME | `@` | hostname `d….cloudfront.net` từ output | **DNS only** | Auto |
-| CNAME | `www` | cùng hostname CloudFront | **DNS only** | Auto |
+| CNAME | `finbert.ngo` (`@`) | hostname CloudFront từ resource Terraform | **DNS only** | Auto |
+| CNAME | `www.finbert.ngo` | cùng hostname CloudFront | **DNS only** | Auto |
 
-Target chỉ là hostname, không có `https://` hoặc path. Thay các A/AAAA/CNAME cũ của **đúng hai tên website này** để tránh xung đột; không sửa MX/TXT hay CNAME validation. Không điền IP cố định của CloudFront. Cloudflare tự flatten CNAME apex thành câu trả lời A/AAAA; không cần tạo Alias Route 53 hoặc record AAAA riêng. `www` chuyển hướng bằng CloudFront Function đã có; không cần tạo redirect rule trên Cloudflare.
+Cloudflare tự flatten CNAME apex thành câu trả lời A/AAAA; không cần IP CloudFront cố định, Alias Route 53 hoặc AAAA riêng. `www` chuyển hướng bằng CloudFront Function đã có. Terraform cập nhật target nếu distribution hostname đổi.
+
+**Giữ `manage_website_dns = true` sau cutover.** Đổi về `false` rồi apply sẽ xóa hai record do Terraform quản lý; đó không phải thao tác tạm ngừng quản lý hoặc rollback. Nếu muốn chuyển lại sang sửa thủ công mà giữ DNS, sao lưu state rồi bỏ đúng hai resource website khỏi state bằng `terraform state rm` trước khi đổi biến về false; không bỏ resource validation. Không dùng API/script khác để sửa cùng record trong lúc Terraform còn quản lý.
 
 Giữ **DNS only** theo cấu hình này: HTTPS được kết thúc tại CloudFront bằng certificate ACM; phần SSL/TLS mode của Cloudflare không tham gia luồng truy cập DNS only. Không cần Cloudflare Origin Certificate. Nếu có Cloudflare Redirect Rules/Workers cũ cho website, ghi lại cấu hình để đối chiếu khi kiểm tra.
 
@@ -235,7 +311,7 @@ Khuyến nghị bật CloudFront access logs và S3 server access logs vào buck
 
 Chi phí gồm S3 storage/request, CloudFront theo gói hoặc usage được chọn trong account, phí gia hạn domain/Cloudflare theo gói đang dùng; không có phí hosted zone/query Route 53 từ bộ này; logs, CloudTrail data events, WAF/alarms và invalidation có thể phát sinh thêm. Versioning giữ bản cũ làm tăng storage; bộ này không tự xóa version cũ. Đánh giá lifecycle trước khi bật tự xóa; không áp lifecycle toàn bucket một cách mặc định.
 
-Nếu upload sai, dùng S3 Versioning để chọn phiên bản cũ cho đúng các key bị ảnh hưởng rồi chạy invalidation. Nếu đổi hạ tầng sai, sửa Terraform về cấu hình mong muốn, plan/apply lại. Không dùng `terraform destroy` làm rollback: nó xóa CloudFront/certificate và các cấu hình con của bucket được quản lý, bucket và nội dung do publish.sh upload vẫn còn, nhưng object `${website_prefix}/404.html` do Terraform quản lý cũng bị xóa. DNS Cloudflare được quản lý thủ công nên vẫn tồn tại; nếu xóa CloudFront, phải sửa/xóa CNAME website để tránh trỏ vào distribution không còn tồn tại. Khi cần rollback cutover, khôi phục record apex/`www` từ backup Cloudflare và đợi TTL. Trước khi bỏ quản lý Terraform, cần quyết định rõ resource nào giữ lại và sao lưu state.
+Nếu upload sai, dùng S3 Versioning để chọn phiên bản cũ cho đúng các key bị ảnh hưởng rồi chạy invalidation. Nếu đổi hạ tầng sai, sửa Terraform về cấu hình mong muốn, plan/apply lại. Không dùng `terraform destroy` làm rollback: nó xóa CloudFront/certificate và các cấu hình con của bucket được quản lý, bucket và nội dung do publish.sh upload vẫn còn, nhưng object `${website_prefix}/404.html` do Terraform quản lý cũng bị xóa. CNAME validation và CNAME website do Terraform quản lý cũng bị xóa khi destroy; record website chưa được nhận quản lý thì vẫn tồn tại; nếu xóa CloudFront, phải sửa/xóa CNAME website để tránh trỏ vào distribution không còn tồn tại. Khi cần rollback cutover, khôi phục record apex/`www` từ backup Cloudflare và đợi TTL; nếu Terraform đang quản lý record, phải cập nhật hoặc bỏ quản lý có chủ đích để lần apply sau không ghi đè rollback. Trước khi bỏ quản lý Terraform, cần quyết định rõ resource nào giữ lại và sao lưu state.
 
 Lỗi thường gặp:
 
@@ -244,10 +320,17 @@ Lỗi thường gặp:
 - Ownership controls báo InvalidBucketAclWithObjectOwnership: kiểm tra các ACL grant hiện có và xử lý quyền bên thứ ba trước khi tắt ACL.
 - Trang cũ: kiểm tra invalidation hoàn tất và cache headers.
 - `CNAMEAlreadyExists`: domain đang gắn ở CloudFront distribution khác.
+- Cloudflare API báo Authentication/403: kiểm tra token còn hiệu lực, quyền DNS Edit đúng zone, Zone ID và IP restriction.
+- CNAME validation đã tồn tại: import `cloudflare_dns_record.certificate[...]` theo bước 4.1, không xóa record đang dùng để gia hạn.
+- CNAME website đã tồn tại: import `cloudflare_dns_record.website[...]` theo bước 5.1.
 - Cloudflare báo record xung đột: kiểm tra A/AAAA/CNAME cũ của đúng tên đang sửa; sao lưu trước khi thay. Không xóa record mail hoặc validation.
 - Cloudflare 52x hoặc thấy hai lớp cache: kiểm tra record website có bị bật Proxied thay vì DNS only hay không.
 
 ## Tài liệu chính thức
+
+- [Cloudflare: tạo API token](https://developers.cloudflare.com/fundamentals/api/get-started/create-token/)
+- [Cloudflare Terraform provider và biến môi trường](https://developers.cloudflare.com/api/terraform/)
+- [Cloudflare DNS record resource và import](https://registry.terraform.io/providers/cloudflare/cloudflare/latest/docs/resources/dns_record)
 
 - [CloudFront origin path: prefix S3 không đổi URL](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesOrigin.html#DownloadDistValuesOriginPath)
 - [CloudFront OAC và bucket policy](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html)

@@ -2,8 +2,15 @@ bucket_name   = "finbert.ngo"
 bucket_region = "ap-northeast-1" # Replace with the actual bucket region.
 domain_name   = "finbert.ngo"
 
-# DNS is managed manually in Cloudflare; no hosted zone ID or API token is needed.
+# ACM validation CNAMEs are always managed by Terraform.
+# Copy the Zone ID from Cloudflare Overview, or set TF_VAR_cloudflare_zone_id.
+# cloudflare_zone_id = "YOUR_32_CHARACTER_ZONE_ID"
+# Supply the secret only via CLOUDFLARE_API_TOKEN.
 
 # Every file in dist/ is published beneath this S3 prefix.
 # New public/ folders need only publish.sh; no per-folder Terraform changes.
 website_prefix = "website"
+
+# Set true once CloudFront and published content pass verification (README step 5).
+# Keep true after cutover; changing back to false plans deletion of these records.
+manage_website_dns = false
