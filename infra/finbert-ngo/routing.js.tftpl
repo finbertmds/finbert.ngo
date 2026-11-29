@@ -1,0 +1,37 @@
+function querySuffix(query) {
+    var parts = [];
+    for (var key in query) {
+        var values = query[key].multiValue || [query[key]];
+        for (var i = 0; i < values.length; i++) {
+            parts.push(key + '=' + values[i].value);
+        }
+    }
+    return parts.length ? '?' + parts.join('&') : '';
+}
+
+function handler(event) {
+    var request = event.request;
+    var uri = request.uri;
+    var target = uri;
+    var redirect = request.headers.host.value === 'www.${domain_name}';
+
+    if (!uri.endsWith('/') && uri.split('/').pop().indexOf('.') === -1) {
+        target = uri + '/';
+        redirect = true;
+    }
+
+    if (redirect) {
+        return {
+            statusCode: 301,
+            statusDescription: 'Moved Permanently',
+            headers: {
+                location: { value: 'https://${domain_name}' + target + querySuffix(request.querystring) }
+            }
+        };
+    }
+
+    if (uri.endsWith('/')) {
+        request.uri += 'index.html';
+    }
+    return request;
+}

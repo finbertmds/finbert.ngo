@@ -1,0 +1,881 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>NTQ面接フラッシュカード</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+/* Layout: one study column. A ruled index card holds the question, an answer sheet sits under it,
+   and after submitting the review opens below as a two-up comparison (yours | model) on wide screens. */
+:root {
+  --paper: #f2f3f7;
+  --sheet: #ffffff;
+  --ink: #1a2030;
+  --muted: #586176;
+  --line: #d9dde6;
+  --rule: #eceff5;
+  --ai: #2b4a8b;
+  --ai-soft: #e3e9f6;
+  --on-ai: #ffffff;
+  --ok: #1c7748;
+  --ok-soft: #e0f1e7;
+  --mid: #965800;
+  --mid-soft: #faedd8;
+  --bad: #ad2a22;
+  --bad-soft: #f9e2e0;
+  --mark: #fff1c7;
+  --mark-ink: #6b4e00;
+  --font-ui: "Be Vietnam Pro", "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+  --font-jp: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", "Meiryo", "Be Vietnam Pro", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #10131a; --sheet: #181c27; --ink: #e6e9f1; --muted: #9ba3b6; --line: #2b3242; --rule: #212736;
+    --ai: #9cb1ee; --ai-soft: #222c46; --on-ai: #0f1626;
+    --ok: #63c896; --ok-soft: #15302a; --mid: #eeb35c; --mid-soft: #382a14; --bad: #f08a80; --bad-soft: #3a1d1b;
+    --mark: #3b3216; --mark-ink: #f3d98a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #10131a; --sheet: #181c27; --ink: #e6e9f1; --muted: #9ba3b6; --line: #2b3242; --rule: #212736;
+  --ai: #9cb1ee; --ai-soft: #222c46; --on-ai: #0f1626;
+  --ok: #63c896; --ok-soft: #15302a; --mid: #eeb35c; --mid-soft: #382a14; --bad: #f08a80; --bad-soft: #3a1d1b;
+  --mark: #3b3216; --mark-ink: #f3d98a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink); font-family: var(--font-ui); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 48px;
+}
+.app { max-width: 980px; margin: 0 auto; display: grid; gap: 18px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ai); outline-offset: 2px; }
+[lang="ja"] { font-family: var(--font-jp); }
+
+/* header */
+.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; }
+.brand h1 { font-family: var(--font-jp); font-weight: 700; font-size: 1.55rem; letter-spacing: .02em; }
+.brand p { margin: 2px 0 0; color: var(--muted); font-size: .9rem; }
+.tally { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--sheet); font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chip b { color: var(--ink); font-weight: 600; }
+.chip i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: var(--line); }
+.chip.review i { background: var(--bad); } .chip.learning i { background: var(--mid); } .chip.mastered i { background: var(--ok); }
+
+/* deck controls */
+.deckbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--sheet); }
+.seg button { border: 0; background: none; padding: 7px 12px; font-size: .86rem; color: var(--muted); border-right: 1px solid var(--line); }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--ai); color: var(--on-ai); }
+.seg button:disabled { opacity: .45; cursor: default; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.toggle { border: 1px solid var(--line); background: var(--sheet); border-radius: 999px; padding: 4px 11px; font-size: .82rem; color: var(--muted); }
+.toggle[aria-pressed="true"] { border-color: var(--ai); color: var(--ai); background: var(--ai-soft); }
+.opts { display: flex; gap: 14px; font-size: .86rem; color: var(--muted); margin-left: auto; }
+.opts label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+
+.progress { display: flex; align-items: center; gap: 12px; font-size: .8rem; color: var(--muted); font-family: var(--font-mono); }
+.progress .bar { flex: 1; height: 4px; background: var(--rule); border-radius: 2px; overflow: hidden; }
+.progress .bar span { display: block; height: 100%; width: 0; background: var(--ai); transition: width .3s; }
+
+/* the index card */
+.card {
+  position: relative; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 22px 20px 46px;
+  background-image: linear-gradient(var(--rule), var(--rule)); background-size: 100% 1px; background-repeat: no-repeat; background-position: 0 50px;
+}
+.card::before { /* punched hole of a 単語カード */
+  content: ""; position: absolute; left: 16px; top: 19px; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--paper); border: 1px solid var(--line);
+}
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 24px; font-size: .78rem; }
+.cid { font-family: var(--font-mono); font-weight: 500; color: var(--ink); letter-spacing: .04em; }
+.tag { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: .7rem; }
+.pri { padding: 1px 8px; border-radius: 4px; background: var(--ai-soft); color: var(--ai); font-weight: 600; font-size: .72rem; }
+.pri.medium { background: var(--rule); color: var(--muted); }
+.last { font-family: var(--font-jp); font-weight: 700; width: 22px; height: 22px; display: inline-grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--line); color: var(--muted); font-size: .72rem; }
+.last.correct { border-color: var(--ok); color: var(--ok); } .last.partial { border-color: var(--mid); color: var(--mid); } .last.incorrect { border-color: var(--bad); color: var(--bad); }
+.timer { margin-left: auto; font-family: var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.timer.long { color: var(--mid); }
+.question { margin: 22px 0 6px; font-size: clamp(1.2rem, 2.4vw, 1.55rem); font-weight: 700; line-height: 1.65; }
+.question.hidden-q { color: transparent; text-shadow: 0 0 14px var(--muted); user-select: none; }
+.qtools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.hint { margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--line); color: var(--muted); font-size: .9rem; }
+
+.btn { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; padding: 8px 14px; font-size: .88rem; font-weight: 500; border: 1px solid var(--line); background: var(--sheet); }
+.btn.small { padding: 4px 10px; font-size: .8rem; }
+.btn.primary { background: var(--ai); color: var(--on-ai); border-color: var(--ai); font-weight: 600; }
+.btn.primary:disabled { opacity: .5; cursor: default; }
+.btn.quiet { border-color: transparent; background: none; color: var(--muted); }
+.btn.live { border-color: var(--bad); color: var(--bad); }
+.btn svg { width: 16px; height: 16px; flex: none; }
+
+/* answer sheet */
+.answer { display: grid; gap: 8px; }
+.answer label { font-size: .82rem; color: var(--muted); font-weight: 500; }
+textarea {
+  width: 100%; min-height: 9.5rem; resize: vertical; padding: 12px 14px; border-radius: var(--radius); border: 1px solid var(--line);
+  background: var(--sheet); color: var(--ink); font-family: var(--font-jp); font-size: 1rem; line-height: 1.75;
+}
+.interim { font-family: var(--font-jp); color: var(--muted); font-size: .92rem; padding: 0 4px; }
+.answer-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.answer-actions .spacer { flex: 1; }
+.count { font-family: var(--font-mono); font-size: .78rem; color: var(--muted); }
+.keyhint { margin: 0; font-size: .78rem; color: var(--muted); }
+.notice { margin: 0; font-size: .82rem; color: var(--muted); }
+
+/* review */
+.review { display: grid; gap: 16px; }
+.panel { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; min-width: 0; }
+.panel h3 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.compare { display: grid; gap: 16px; }
+@media (min-width: 860px) { .compare { grid-template-columns: 1fr 1fr; } }
+.ans { margin: 10px 0 0; white-space: pre-wrap; font-family: var(--font-jp); line-height: 1.8; }
+.ans p { margin: 0 0 .5em; }
+.ans.empty { color: var(--muted); font-family: var(--font-ui); font-style: italic; }
+.mk { background: var(--mark); color: var(--mark-ink); border-radius: 3px; padding: 0 2px; }
+details { margin-top: 10px; }
+summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+
+.ai-head { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 10px; }
+.score { font-family: var(--font-mono); font-size: 2.2rem; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+.score small { font-size: .9rem; color: var(--muted); }
+.rubric { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 10px; align-items: center; font-size: .78rem; flex: 1; min-width: 220px; }
+.rubric .rb { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.rubric .rb span { display: block; height: 100%; background: var(--ai); }
+.rubric .n { font-family: var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.status { margin: 10px 0 0; color: var(--muted); font-size: .9rem; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.dots::after { content: "…"; animation: blink 1.2s steps(3) infinite; }
+@keyframes blink { 50% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { .dots::after { animation: none; } .progress .bar span { transition: none; } }
+.ai-sec { margin-top: 14px; }
+.ai-sec h4 { margin: 0 0 6px; font-size: .86rem; }
+.ai-sec ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
+.risk h4 { color: var(--bad); }
+.fix { display: grid; gap: 2px; padding: 8px 10px; border-radius: 8px; background: var(--rule); list-style: none; margin-left: -1.1em; }
+.fix .from { font-family: var(--font-jp); text-decoration: line-through; text-decoration-color: var(--bad); color: var(--muted); }
+.fix .to { font-family: var(--font-jp); font-weight: 500; }
+.fix .why { font-size: .82rem; color: var(--muted); }
+.improved { margin: 6px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--ai-soft); font-family: var(--font-jp); line-height: 1.8; white-space: pre-wrap; }
+
+.points ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+.points li { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--rule); }
+.points li.hit { border-color: var(--ok-soft); background: var(--ok-soft); }
+.points li.miss { border-color: var(--bad-soft); }
+.points input { margin-top: 4px; width: 16px; height: 16px; accent-color: var(--ok); }
+.points .pc { font-size: .8rem; color: var(--muted); display: block; }
+
+.notes ul { margin: 8px 0 0; padding-left: 1.1em; display: grid; gap: 4px; font-size: .9rem; }
+.vocab-t { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; }
+.vocab-t td { padding: 5px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.vocab-t td:first-child { font-family: var(--font-jp); font-weight: 700; white-space: nowrap; }
+.vocab-t td:nth-child(2) { font-family: var(--font-jp); color: var(--muted); }
+.follow dl { margin: 8px 0 0; display: grid; gap: 8px; }
+.follow dt { font-family: var(--font-jp); font-weight: 700; }
+.follow dd { margin: 0; font-family: var(--font-jp); color: var(--muted); }
+.scroll { overflow-x: auto; }
+
+.verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.verdict .lbl { font-size: .85rem; color: var(--muted); margin-right: 4px; }
+.vbtn { border: 1.5px solid var(--line); background: var(--sheet); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: .88rem; display: inline-flex; gap: 6px; align-items: center; }
+.vbtn .sym { font-family: var(--font-jp); font-size: 1rem; }
+.vbtn[data-v="correct"][aria-pressed="true"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.vbtn[data-v="partial"][aria-pressed="true"] { border-color: var(--mid); background: var(--mid-soft); color: var(--mid); }
+.vbtn[data-v="incorrect"][aria-pressed="true"] { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+.verdict .spacer { flex: 1; }
+.suggest { font-size: .8rem; color: var(--muted); }
+
+/* summary */
+.summary { display: grid; gap: 14px; }
+.sum-marks { display: flex; gap: 18px; flex-wrap: wrap; font-size: 1rem; }
+.sum-marks span { font-family: var(--font-mono); }
+.sum-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.sum-list li { display: grid; grid-template-columns: 3.4rem 1.6rem 1fr auto; gap: 10px; align-items: center; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--rule); font-size: .9rem; min-width: 0; }
+.sum-list .q { font-family: var(--font-jp); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.sum-list .s { font-family: var(--font-mono); color: var(--muted); font-size: .8rem; }
+.foot { font-size: .8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.loading { color: var(--muted); }
+</style>
+
+<div class="app" id="app">
+  <header class="top">
+    <div class="brand">
+      <h1 lang="ja">NTQ面接フラッシュカード</h1>
+      <p>BrSE（PHP・AWS開発）· Trả lời trước bằng tiếng Nhật, xem đáp án sau</p>
+    </div>
+    <div class="tally" id="tally" aria-label="Tiến độ toàn bộ thẻ"></div>
+  </header>
+
+  <section class="deckbar" aria-label="Chọn bộ thẻ">
+    <div class="seg" id="deckSeg">
+      <button type="button" data-deck="high" aria-pressed="true">Ưu tiên cao</button>
+      <button type="button" data-deck="review" aria-pressed="false">Cần ôn lại</button>
+      <button type="button" data-deck="all" aria-pressed="false">Tất cả</button>
+    </div>
+    <div class="filters" id="setFilters">
+      <button type="button" class="toggle" data-set="top20" aria-pressed="true">Top 20</button>
+      <button type="button" class="toggle" data-set="tech" aria-pressed="true">Kỹ thuật</button>
+      <button type="button" class="toggle" data-set="scenario" aria-pressed="true">Tình huống</button>
+      <button type="button" class="toggle" data-set="behavior" aria-pressed="true">Hành vi</button>
+    </div>
+    <div class="opts">
+      <label><input type="checkbox" id="optShuffle" checked> Xáo trộn</label>
+      <label id="listenWrap" hidden><input type="checkbox" id="optListen"> Chế độ nghe</label>
+    </div>
+  </section>
+
+  <div class="progress" aria-live="polite"><div class="bar"><span id="progFill"></span></div><span id="progText">—</span></div>
+
+  <main id="stage">
+    <p class="loading" id="loading">Đang tải thẻ…</p>
+
+    <div id="cardView" hidden>
+      <article class="card" aria-labelledby="cQ">
+        <div class="meta">
+          <span class="cid" id="cId"></span>
+          <span class="tag" id="cSet"></span>
+          <span class="pri" id="cPri"></span>
+          <span class="last" id="cLast" title="Kết quả lần trước"></span>
+          <span class="timer" id="timer" aria-label="Thời gian">0:00</span>
+        </div>
+        <p class="question" id="cQ" lang="ja"></p>
+        <div class="qtools">
+          <button type="button" class="btn small" id="btnSpeakQ" hidden></button>
+          <button type="button" class="btn small" id="btnShowQ" hidden>Hiện câu hỏi</button>
+          <button type="button" class="btn small quiet" id="btnHint">Gợi ý nghĩa tiếng Việt</button>
+        </div>
+        <p class="hint" id="cHint" hidden></p>
+      </article>
+
+      <section class="answer" id="answerBox" style="margin-top:16px">
+        <label for="answer">Câu trả lời của bạn（日本語）</label>
+        <textarea id="answer" lang="ja" placeholder="Hãy trả lời như đang nói với người phỏng vấn. Kết luận trước, câu ngắn, mức N2."></textarea>
+        <div class="interim" id="interim" lang="ja" hidden></div>
+        <div class="answer-actions">
+          <button type="button" class="btn" id="btnMic" hidden></button>
+          <span class="count" id="charCount">0 文字</span>
+          <span class="spacer"></span>
+          <button type="button" class="btn quiet" id="btnSkip">Không biết · xem đáp án</button>
+          <button type="button" class="btn primary" id="btnSubmit">Nộp câu trả lời</button>
+        </div>
+        <p class="keyhint">Ctrl + Enter để nộp. Câu trả lời mẫu chỉ hiện sau khi nộp. Mục tiêu khi nói: 30–90 giây (khoảng 130–420 chữ).</p>
+        <p class="notice" id="micNote" hidden></p>
+      </section>
+
+      <section class="review" id="review" hidden style="margin-top:16px">
+        <div class="panel" id="aiPanel">
+          <h3><span>Nhận xét của Claude</span><span id="aiTools"></span></h3>
+          <div id="aiBody"></div>
+        </div>
+
+        <div class="compare">
+          <div class="panel">
+            <h3><span>Câu trả lời của bạn</span><button type="button" class="btn small quiet" id="btnRetry">Trả lời lại</button></h3>
+            <div class="ans" id="yourAns"></div>
+          </div>
+          <div class="panel">
+            <h3><span>Câu trả lời mẫu</span><button type="button" class="btn small" id="btnSpeakModel" hidden></button></h3>
+            <div class="ans" id="modelAns" lang="ja"></div>
+            <details id="shortWrap"><summary>Bản ngắn (~30 giây)</summary><div class="ans" id="shortAns" lang="ja"></div></details>
+          </div>
+        </div>
+
+        <div class="panel points">
+          <h3><span>Ý chính cần có</span><span class="suggest" id="pointCount"></span></h3>
+          <ul id="pointList"></ul>
+        </div>
+
+        <div class="panel">
+          <details class="notes" open><summary>Giải thích và điểm cần xác nhận</summary><ul id="noteList"></ul></details>
+          <details class="vocab"><summary>Từ vựng</summary><div class="scroll"><table class="vocab-t" id="vocabTable"></table></div></details>
+          <details class="follow"><summary>Câu hỏi tiếp theo có thể gặp</summary><dl id="followList"></dl></details>
+        </div>
+
+        <div class="verdict" role="group" aria-label="Kết quả">
+          <span class="lbl">Kết quả:</span>
+          <button type="button" class="vbtn" data-v="correct" aria-pressed="false"><span class="sym">○</span>正解</button>
+          <button type="button" class="vbtn" data-v="partial" aria-pressed="false"><span class="sym">△</span>部分的</button>
+          <button type="button" class="vbtn" data-v="incorrect" aria-pressed="false"><span class="sym">✕</span>不正解</button>
+          <span class="suggest" id="verdictNote"></span>
+          <span class="spacer"></span>
+          <button type="button" class="btn primary" id="btnSave">Lưu và sang câu tiếp</button>
+        </div>
+        <p class="notice" id="saveNote"></p>
+      </section>
+    </div>
+
+    <section class="summary panel" id="summary" hidden>
+      <h2 lang="ja" style="font-family:var(--font-jp)">お疲れさまでした</h2>
+      <div class="sum-marks" id="sumMarks"></div>
+      <ul class="sum-list" id="sumList"></ul>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="btn primary" id="btnReviewNow">Ôn lại các câu sai</button>
+        <button type="button" class="btn" id="btnRestart">Làm lại bộ này</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="storeNote">Đang kết nối nơi lưu kết quả…</span>
+    <span>○ đúng · △ một phần · ✕ sai. Câu △ và ✕ vào bộ "Cần ôn lại". Đúng 2 lần liên tiếp thì thành "Đã thuộc".</span>
+  </footer>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const SET_LABEL = { top20: "Top 20", tech: "Kỹ thuật", scenario: "Tình huống", behavior: "Hành vi" };
+  const V_SYM = { correct: "○", partial: "△", incorrect: "✕" };
+  const LS_REC = "ntq-fc-records-v1", LS_UI = "ntq-fc-ui-v1";
+  const ICON = {
+    speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
+    stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+    mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>'
+  };
+  const FACTS = [
+    "Kinh nghiệm IT: 約8年（インターン除く）. Có internship thì khoảng 10 năm. Làm việc ở Nhật từ 2019年12月. JLPT N2 (2021/07).",
+    "Internship: SAOMAISOFT, DKT (2015/09–2017/08, C#/.NET). Magestore 2018/01–2019/04: PHP Magento 1/2 Web POS, chế độ offline. VietIS 2019/09–11: React, S3.",
+    "ADインタラクティブ 2019/12–2022/05: app chat React Native (push notification, Jest), app 歩行分析 Flutter/Swift/Kotlin + AppSync + S3, 災害情報サイト React/TypeScript/Python với S3, Lambda, API Gateway, CodeCommit, CodeDeploy (2 người).",
+    "リッケイ 2022/06–現在: Laravel BrSE兼開発 2022/06–2023/01 (店頭端末システム, 太陽光発電所AI保安; code PHP lần cuối 2023/01); 新映像アプリ Flutter (動画配信, chỉ làm layout tablet) 2023/02–04; タッチでメール Kotlin/Jetpack Compose 2023/05–08; セルフレジ 2023/09–12; バイタルデバイス 2024/01–03: リーダー兼テックリード của お客様の5名チーム, hỗ trợ 3 thành viên người Nhật 新卒; イマドコサーチ Java Android, agile 2024/04–09.",
+    "BrSE từ 2024/10: AWS移行・DX cho chuỗi siêu thị, お客様先常駐 週5日, BrSE (một phần案件 BrSE兼PM), team 全体10名（ベトナム開発チームを含む）, 8 hệ thống phụ trách.",
+    "Việc BrSE đã xác nhận: ヒアリング・分析, 見積・提案書, 週次報告, リリース判定会 (lấy 承認), 他ベンダー調整, 仕様説明・タスク割り当て・進捗管理 (Backlog: ガントチャート, フェーズ), 成果物確認 rồi báo khách, AWSインフラ設計・設計レビュー, DataSpider 新規連携 (要件整理 → マッピング変更 → 検証環境テスト → デプロイ), hỗ trợ điều tra lỗi job JP1, 窓口 khi có sự cố production.",
+    "MDM → RDS for Oracle và SAP PI → DataSpider là việc của CẢ DỰ ÁN, không phải của ứng viên. Phần của ứng viên: chuyển 周辺業務システム (EXE/Excel) lên cloud.",
+    "Ứng viên đã đề xuất cơ chế liên kết dữ liệu EventBridge + Lambda + S3 + Glue, thiết kế hạ tầng, 本番リリース, làm thông báo lỗi job qua Teams và メール; một phần chạy không lỗi từ giữa 2025. Kết quả kinh doanh: DX案件 毎年4〜5件 (không nói số tiền).",
+    "PHP khoảng 2 năm (Magento 約1年4か月, Laravel 約8か月). Mobile khoảng 3 năm 6 tháng. 5 chứng chỉ AWS còn hiệu lực (Solutions Architect Professional, DevOps Engineer Professional, Security Specialty, SysOps Administrator Associate, Developer Associate); Solutions Architect Associate đã hết hạn. PCPP1.",
+    "Dự án cá nhân: app 数独 React Native/Expo trên Google Play và App Store (GitHub Actions); Exam Practice Platform (Go, Node, React; Terraform, AWS CodeBuild); học Kubernetes; tool tự động Rakuten.",
+    "CHƯA XÁC NHẬN (nếu ứng viên khẳng định chắc chắn thì nhắc phải khớp sự thật): số người phía VN trong team 10 người, đánh giá nhân sự, quản lý ngân sách, ai viết code Lambda, lý do chuyển việc, ví dụ sự cố cụ thể, lương mong muốn."
+  ].join("\n- ");
+
+  let CARDS = [], byId = {};
+  let records = {};
+  let deck = [], idx = 0, session = [];
+  let cur = null, phase = "answer", startedAt = 0, timerId = 0, seconds = 0, hintUsed = false;
+  let checks = [], aiResult = null, aiCtl = null, verdict = null, verdictManual = false;
+  let prefs = { deck: "high", sets: ["top20", "tech", "scenario", "behavior"], shuffle: true, listen: false };
+  let caps = { sample: null, db: null, tts: null, dict: null };
+  let storeMode = "local";
+  const writes = {};
+
+  const use = (name) => (window.claude && typeof window.claude.use === "function")
+    ? window.claude.use(name).catch(() => null) : Promise.resolve(null);
+  const lsGet = (k) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch { return null; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+  function h(tag, props, ...kids) {
+    const el = document.createElement(tag);
+    if (props) for (const [k, v] of Object.entries(props)) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k === "text") el.textContent = v;
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of kids.flat()) if (c != null) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    return el;
+  }
+  // Text with 〔要確認〕 placeholders highlighted, split into paragraphs. Always textContent.
+  function richText(target, text) {
+    target.replaceChildren();
+    for (const line of String(text || "").split("\n")) {
+      if (!line.trim()) continue;
+      const p = h("p");
+      for (const part of line.split(/(〔[^〕]*〕)/)) {
+        if (!part) continue;
+        p.append(part.startsWith("〔") ? h("span", { class: "mk", text: part }) : document.createTextNode(part));
+      }
+      target.append(p);
+    }
+  }
+  const qText = (q) => (q.startsWith("「") && q.endsWith("」") && q.split("「").length === 2) ? q.slice(1, -1) : q;
+  const speakable = (t) => String(t).replace(/〔[^〕]*〕/g, "").replace(/【[^】]*】/g, "").replace(/^\d+\.\s*/gm, "").slice(0, 1900);
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+  // ---------- deck ----------
+  const isHigh = (c) => c.priority === "Very High" || c.priority === "High";
+  function deckPool(kind) {
+    return CARDS.filter((c) => prefs.sets.includes(c.set) && (
+      kind === "high" ? isHigh(c) : kind === "review" ? records[c.id]?.status === "review" : true));
+  }
+  function buildDeck() {
+    let pool = deckPool(prefs.deck);
+    if (prefs.deck === "review") pool.sort((a, b) => (records[a.id]?.lastScore ?? 0) - (records[b.id]?.lastScore ?? 0));
+    deck = prefs.shuffle ? shuffle(pool) : pool;
+    idx = 0; session = [];
+  }
+  function renderDeckBar() {
+    for (const b of $("deckSeg").querySelectorAll("button")) {
+      const kind = b.dataset.deck, n = deckPool(kind).length;
+      const base = { high: "Ưu tiên cao", review: "Cần ôn lại", all: "Tất cả" }[kind];
+      b.textContent = `${base} (${n})`;
+      b.setAttribute("aria-pressed", String(prefs.deck === kind));
+      b.disabled = kind === "review" && n === 0 && prefs.deck !== "review";
+    }
+    for (const b of $("setFilters").querySelectorAll("button")) b.setAttribute("aria-pressed", String(prefs.sets.includes(b.dataset.set)));
+    $("optShuffle").checked = prefs.shuffle;
+    $("optListen").checked = prefs.listen;
+  }
+  function renderTally() {
+    const c = { new: 0, review: 0, learning: 0, mastered: 0 };
+    for (const card of CARDS) c[records[card.id]?.status || "new"]++;
+    $("tally").replaceChildren(
+      h("span", { class: "chip" }, h("i"), "Chưa làm ", h("b", { text: c.new })),
+      h("span", { class: "chip review" }, h("i"), "Cần ôn ", h("b", { text: c.review })),
+      h("span", { class: "chip learning" }, h("i"), "Đang học ", h("b", { text: c.learning })),
+      h("span", { class: "chip mastered" }, h("i"), "Đã thuộc ", h("b", { text: c.mastered }))
+    );
+    renderDeckBar();
+  }
+  function renderProgress() {
+    const n = deck.length, done = Math.min(idx, n);
+    $("progFill").style.width = n ? `${(done / n) * 100}%` : "0";
+    $("progText").textContent = n ? `${Math.min(idx + 1, n)} / ${n}` : "0 / 0";
+  }
+
+  // ---------- card ----------
+  function showCard() {
+    stopTimer(); abortAI(); stopSpeech();
+    $("summary").hidden = true;
+    if (!deck.length) {
+      $("cardView").hidden = true;
+      $("summary").hidden = false;
+      $("sumMarks").replaceChildren(h("span", { text: prefs.deck === "review" ? "Không còn câu nào cần ôn trong bộ lọc này." : "Không có thẻ nào khớp bộ lọc." }));
+      $("sumList").replaceChildren();
+      $("btnReviewNow").hidden = true;
+      renderProgress();
+      return;
+    }
+    if (idx >= deck.length) return showSummary();
+    cur = deck[idx];
+    phase = "answer"; hintUsed = false; aiResult = null; verdict = null; verdictManual = false;
+    checks = cur.points.map(() => false);
+    $("cardView").hidden = false;
+    $("review").hidden = true;
+    $("answerBox").hidden = false;
+    $("cId").textContent = cur.id;
+    $("cSet").textContent = SET_LABEL[cur.set];
+    $("cPri").textContent = cur.priority;
+    $("cPri").className = "pri" + (cur.priority === "Medium" ? " medium" : "");
+    const last = records[cur.id];
+    $("cLast").textContent = last ? V_SYM[last.lastVerdict] || "・" : "新";
+    $("cLast").className = "last " + (last?.lastVerdict || "");
+    $("cLast").title = last ? `Lần trước: ${V_SYM[last.lastVerdict]} · ${last.lastScore ?? "—"} điểm · ${last.attempts} lần` : "Chưa làm";
+    $("cQ").textContent = qText(cur.q);
+    $("cHint").hidden = true; $("cHint").textContent = cur.vn;
+    $("btnHint").hidden = false;
+    applyListenMode();
+    $("answer").value = "";
+    $("interim").hidden = true;
+    updateCount();
+    $("btnSubmit").disabled = false;
+    renderProgress();
+    startTimer();
+    $("answer").focus({ preventScroll: true });
+  }
+  function applyListenMode() {
+    const on = prefs.listen && caps.tts;
+    $("cQ").classList.toggle("hidden-q", !!on);
+    $("cQ").setAttribute("aria-hidden", on ? "true" : "false");
+    $("btnShowQ").hidden = !on;
+  }
+  function startTimer() {
+    startedAt = Date.now(); seconds = 0; $("timer").textContent = "0:00"; $("timer").classList.remove("long");
+    timerId = setInterval(() => {
+      seconds = Math.round((Date.now() - startedAt) / 1000);
+      $("timer").textContent = fmt(seconds);
+      $("timer").classList.toggle("long", seconds > 90);
+    }, 1000);
+  }
+  function stopTimer() { clearInterval(timerId); timerId = 0; if (startedAt) seconds = Math.round((Date.now() - startedAt) / 1000); }
+  function updateCount() { $("charCount").textContent = `${$("answer").value.replace(/\s/g, "").length} 文字`; }
+
+  // ---------- submit & review ----------
+  function submit(skipped) {
+    if (phase !== "answer" || !cur) return;
+    const text = $("answer").value.trim();
+    if (!text && !skipped) { $("answer").focus(); $("answer").placeholder = "Hãy viết hoặc nói câu trả lời trước. Nếu không biết, bấm \"Không biết\"."; return; }
+    stopTimer(); stopDictation();
+    phase = "review";
+    $("answerBox").hidden = true;
+    $("review").hidden = false;
+    $("cQ").classList.remove("hidden-q"); $("btnShowQ").hidden = true;
+    const ya = $("yourAns");
+    if (text) { ya.className = "ans"; ya.setAttribute("lang", "ja"); richText(ya, text); }
+    else { ya.className = "ans empty"; ya.removeAttribute("lang"); ya.textContent = "Bạn đã chọn \"Không biết\"."; }
+    richText($("modelAns"), cur.model);
+    $("shortWrap").hidden = !cur.short;
+    richText($("shortAns"), cur.short);
+    $("btnSpeakModel").hidden = !caps.tts;
+    renderPoints();
+    $("noteList").replaceChildren(...cur.notes.map((n) => h("li", { text: n })));
+    $("vocabTable").replaceChildren(...cur.vocab.map((v) => h("tr", null, h("td", { text: v[0] }), h("td", { text: v[1] }), h("td", { text: v[2] }))));
+    $("followList").replaceChildren(...cur.follow.flatMap((f) => [h("dt", { text: f[0] }), h("dd", { text: f[1] })]));
+    if (skipped) { verdict = "incorrect"; verdictManual = true; }
+    renderVerdict();
+    $("saveNote").textContent = "";
+    if (text) runAI(text, skipped); else renderAIIdle("Không có câu trả lời để chấm. Đọc câu trả lời mẫu, rồi thử nói lại thành tiếng.");
+    $("review").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  }
+  function renderPoints() {
+    const list = $("pointList");
+    list.replaceChildren(...cur.points.map((p, i) => {
+      const r = aiResult?.points?.find((x) => Number(x.index) === i);
+      const id = `pt-${cur.id}-${i}`;
+      const li = h("li", { class: checks[i] ? "hit" : (aiResult ? "miss" : "") },
+        h("input", { type: "checkbox", id, checked: checks[i] || null, onchange: (e) => { checks[i] = e.target.checked; renderPoints(); if (!verdictManual) autoVerdict(); } }),
+        h("label", { for: id }, p, r?.comment ? h("span", { class: "pc", text: String(r.comment) }) : null));
+      return li;
+    }));
+    const n = checks.filter(Boolean).length;
+    $("pointCount").textContent = `${n} / ${cur.points.length} ý`;
+  }
+  function autoVerdict() {
+    const ratio = checks.filter(Boolean).length / (checks.length || 1);
+    verdict = ratio >= 0.8 ? "correct" : ratio >= 0.4 ? "partial" : "incorrect";
+    renderVerdict();
+  }
+  function renderVerdict() {
+    for (const b of document.querySelectorAll(".vbtn")) b.setAttribute("aria-pressed", String(b.dataset.v === verdict));
+    $("verdictNote").textContent = verdict
+      ? (verdictManual ? "Bạn đã chọn" : aiResult ? "Claude đề xuất" : "Tính theo số ý đã đánh dấu")
+      : "Đánh dấu các ý bạn đã nói, rồi chọn kết quả";
+  }
+
+  // ---------- AI feedback (sample) ----------
+  function abortAI() { if (aiCtl) { aiCtl.abort(); aiCtl = null; } }
+  function renderAIIdle(msg) {
+    $("aiTools").replaceChildren();
+    $("aiBody").replaceChildren(h("p", { class: "status", text: msg }));
+  }
+  function buildPrompt(answer, skippedHint) {
+    return [
+      "Bạn là người phỏng vấn IT người Nhật kiêm huấn luyện viên tiếng Nhật thương mại. Hãy chấm một câu trả lời luyện phỏng vấn cho vị trí BrSE（PHP・AWS開発） tại 株式会社NTQジャパン (Tokyo).",
+      "Ứng viên là người Việt, JLPT N2, không phải người bản xứ. Viết nhận xét bằng tiếng Việt. Câu sửa và câu trả lời cải thiện viết bằng tiếng Nhật mức N2: câu ngắn, từ dễ, です・ます, khi nói dùng 「御社」 (không dùng 「貴社」), tránh kính ngữ phức tạp.",
+      "",
+      "SỰ THẬT TRONG HỒ SƠ (chỉ những điều này là kinh nghiệm thật; không được thêm kinh nghiệm, số liệu hay vai trò mới):",
+      "- " + FACTS,
+      "",
+      `CÂU HỎI ${cur.id} (${SET_LABEL[cur.set]}, ${cur.priority}): ${cur.q}`,
+      `Ý nghĩa: ${cur.vn}`,
+      "Người phỏng vấn muốn đánh giá: " + cur.eval.join(" "),
+      "Ý chính mong đợi (đánh số từ 0):",
+      ...cur.points.map((p, i) => `${i}. ${p}`),
+      "Câu trả lời mẫu tham khảo (〔〕 là chỗ ứng viên phải tự điền):",
+      cur.model,
+      "Ghi chú:",
+      ...cur.notes.slice(0, 6).map((n) => "- " + n),
+      "",
+      `CÂU TRẢ LỜI CỦA ỨNG VIÊN (thời gian ${seconds} giây${hintUsed ? ", đã xem gợi ý nghĩa tiếng Việt" : ""}):`,
+      '"""', answer.slice(0, 4000), '"""',
+      "",
+      "Chấm theo thang 100: technical 0–30 (độ chính xác kỹ thuật, tách rõ thực tế và lý thuyết), relevance 0–25 (trả lời đúng câu hỏi, kết luận trước), structure 0–20 (PREP hoặc STAR), japanese 0–15 (ngữ pháp, tự nhiên, mức N2), credibility 0–10 (cụ thể, khớp hồ sơ, không phóng đại).",
+      'verdict: "correct" nếu total >= 75, không thiếu ý cốt lõi và không có thông tin sai; "partial" nếu 50–74; "incorrect" nếu dưới 50, hoặc có thông tin sai hay phóng đại so với hồ sơ.',
+      "Trả lời CHỈ bằng một JSON object đúng dạng sau, không có chữ nào khác:",
+      '{"score":{"technical":0,"relevance":0,"structure":0,"japanese":0,"credibility":0,"total":0},"verdict":"partial","points":[{"index":0,"covered":true,"comment":"nhận xét ngắn"}],"missing":["kiến thức hoặc kinh nghiệm còn thiếu"],"risks":["điều không có trong hồ sơ, phóng đại hoặc mâu thuẫn CV"],"corrections":[{"original":"trích câu của ứng viên","corrected":"câu đã sửa (N2)","why":"lý do bằng tiếng Việt"}],"improved":"câu trả lời của ứng viên đã được sửa, tiếng Nhật N2","tip":"một lời khuyên"}',
+      `Quy tắc: "points" có đúng ${cur.points.length} phần tử theo thứ tự index. "missing" tối đa 4. "risks" là [] nếu không có. "corrections" tối đa 5, chỉ sửa lỗi thật trong câu của ứng viên (ngữ pháp, từ không tự nhiên, kính ngữ, 貴社→御社). "improved" giữ ý của ứng viên, bổ sung ý chính còn thiếu, chỉ dùng sự thật trong hồ sơ, chỗ thiếu thông tin ghi 〔要確認〕, dài 150–420 chữ. Nếu ứng viên trả lời bằng tiếng Việt hoặc trộn ngôn ngữ, vẫn chấm nội dung, cho điểm japanese thấp, và viết "improved" bằng tiếng Nhật.`
+    ].join("\n");
+  }
+  async function runAI(answer) {
+    if (!caps.sample) {
+      renderAIIdle("Chế độ tự chấm: so sánh với câu trả lời mẫu, đánh dấu các ý bạn đã nói, rồi chọn kết quả.");
+      autoVerdict();
+      return;
+    }
+    const ctl = new AbortController(); aiCtl = ctl;
+    const stopBtn = h("button", { type: "button", class: "btn small quiet", onclick: () => ctl.abort() }, "Dừng");
+    $("aiTools").replaceChildren(stopBtn);
+    $("aiBody").replaceChildren(h("p", { class: "status" }, h("span", { class: "dots", text: "Đang chấm câu trả lời" })));
+    try {
+      const res = await caps.sample.json(buildPrompt(answer), { signal: ctl.signal, modelTier: "default" });
+      if (aiCtl !== ctl || phase !== "review") return;
+      aiCtl = null;
+      aiResult = normalizeAI(res);
+      for (const p of aiResult.points) if (p.index >= 0 && p.index < checks.length) checks[p.index] = !!p.covered;
+      if (!verdictManual) verdict = aiResult.verdict;
+      renderAI(); renderPoints(); renderVerdict();
+    } catch (e) {
+      if (aiCtl === ctl) aiCtl = null;
+      if (phase !== "review") return;
+      const code = e && e.code;
+      if (code === "cancelled") { renderAIIdle("Đã dừng chấm. Bạn có thể tự đánh dấu các ý bên dưới."); retryButton(answer); return; }
+      if (["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "capability_removed"].includes(code)) {
+        caps.sample = null;
+        renderAIIdle("Claude không dùng được trên trang này, nên bạn tự chấm: đánh dấu các ý đã nói rồi chọn kết quả.");
+      } else if (code === "rate_limited") {
+        renderAIIdle("Đã gọi Claude quá nhiều trong thời gian ngắn. Hãy tự chấm câu này, hoặc chờ một lúc rồi bấm Chấm lại."); retryButton(answer);
+      } else if (code === "invalid_json") {
+        renderAIIdle("Claude trả về sai định dạng. Bấm Chấm lại để thử lần nữa."); retryButton(answer);
+      } else {
+        renderAIIdle("Không chấm được lúc này (lỗi kết nối). Bấm Chấm lại, hoặc tự chấm bên dưới."); retryButton(answer);
+      }
+      autoVerdict();
+    }
+  }
+  function retryButton(answer) {
+    $("aiTools").replaceChildren(h("button", { type: "button", class: "btn small", onclick: () => runAI(answer) }, "Chấm lại"));
+  }
+  function normalizeAI(r) {
+    const num = (v, max) => Math.max(0, Math.min(max, Math.round(Number(v) || 0)));
+    const s = r && typeof r === "object" ? r : {};
+    const sc = s.score || {};
+    const score = { technical: num(sc.technical, 30), relevance: num(sc.relevance, 25), structure: num(sc.structure, 20), japanese: num(sc.japanese, 15), credibility: num(sc.credibility, 10) };
+    score.total = score.technical + score.relevance + score.structure + score.japanese + score.credibility;
+    const arr = (v) => Array.isArray(v) ? v : [];
+    const str = (v) => (v == null ? "" : String(v));
+    let v = ["correct", "partial", "incorrect"].includes(s.verdict) ? s.verdict : (score.total >= 75 ? "correct" : score.total >= 50 ? "partial" : "incorrect");
+    return {
+      score, verdict: v,
+      points: arr(s.points).map((p) => ({ index: Number(p && p.index), covered: !!(p && p.covered), comment: str(p && p.comment) })),
+      missing: arr(s.missing).map(str).filter(Boolean).slice(0, 6),
+      risks: arr(s.risks).map(str).filter(Boolean).slice(0, 6),
+      corrections: arr(s.corrections).filter((c) => c && (c.original || c.corrected)).slice(0, 6).map((c) => ({ original: str(c.original), corrected: str(c.corrected), why: str(c.why) })),
+      improved: str(s.improved), tip: str(s.tip)
+    };
+  }
+  function renderAI() {
+    const r = aiResult;
+    $("aiTools").replaceChildren(h("span", { class: "suggest", text: `Đề xuất: ${V_SYM[r.verdict]}` }));
+    const rows = [["Kỹ thuật", r.score.technical, 30], ["Đúng trọng tâm", r.score.relevance, 25], ["Cấu trúc", r.score.structure, 20], ["Tiếng Nhật", r.score.japanese, 15], ["Độ tin cậy", r.score.credibility, 10]];
+    const rubric = h("div", { class: "rubric" }, rows.flatMap(([l, v, m]) => [
+      h("span", { text: l }), h("span", { class: "rb" }, h("span", { style: `width:${(v / m) * 100}%` })), h("span", { class: "n", text: `${v}/${m}` })
+    ]));
+    const body = [h("div", { class: "ai-head" }, h("div", { class: "score" }, String(r.score.total), h("small", { text: " /100" })), rubric)];
+    if (r.missing.length) body.push(h("div", { class: "ai-sec" }, h("h4", { text: "Còn thiếu (kiến thức / kinh nghiệm)" }), h("ul", null, r.missing.map((m) => h("li", { text: m })))));
+    if (r.risks.length) body.push(h("div", { class: "ai-sec risk" }, h("h4", { text: "Cần cẩn thận: không khớp hồ sơ hoặc phóng đại" }), h("ul", null, r.risks.map((m) => h("li", { text: m })))));
+    if (r.corrections.length) body.push(h("div", { class: "ai-sec" }, h("h4", { text: "Sửa tiếng Nhật (mức N2)" }), h("ul", { style: "list-style:none;padding-left:1.1em" }, r.corrections.map((c) =>
+      h("li", { class: "fix" }, h("span", { class: "from", lang: "ja", text: c.original }), h("span", { class: "to", lang: "ja", text: "→ " + c.corrected }), c.why ? h("span", { class: "why", text: c.why }) : null)))));
+    if (r.improved) {
+      const sp = caps.tts ? h("button", { type: "button", class: "btn small", onclick: (e) => speak(r.improved, e.currentTarget) }) : null;
+      if (sp) setSpeakLabel(sp, "Nghe");
+      body.push(h("div", { class: "ai-sec" }, h("h4", { style: "display:flex;gap:8px;align-items:center" }, "Câu trả lời của bạn sau khi sửa (N2)", sp), h("div", { class: "improved", lang: "ja" })));
+    }
+    if (r.tip) body.push(h("p", { class: "status", text: "Lời khuyên: " + r.tip }));
+    $("aiBody").replaceChildren(...body);
+    const imp = $("aiBody").querySelector(".improved");
+    if (imp) richText(imp, r.improved);
+  }
+
+  // ---------- save ----------
+  async function saveAndNext() {
+    if (phase !== "review" || !cur) return;
+    if (!verdict) autoVerdict();
+    const card = cur, v = verdict;
+    const missing = aiResult?.missing?.length ? aiResult.missing : card.points.filter((_, i) => !checks[i]);
+    const prev = records[card.id] || {};
+    const streak = v === "correct" ? (prev.streak || 0) + 1 : 0;
+    const at = new Date().toISOString();
+    const rec = {
+      id: card.id, q: card.q, status: v === "correct" ? (streak >= 2 ? "mastered" : "learning") : "review",
+      streak, attempts: (prev.attempts || 0) + 1, lastVerdict: v, lastScore: aiResult ? aiResult.score.total : null,
+      lastAnswer: $("answer").value.trim().slice(0, 1500), missing: missing.slice(0, 6), hintUsed, seconds, updatedAt: at,
+      history: [...(Array.isArray(prev.history) ? prev.history : []), { at, verdict: v, score: aiResult ? aiResult.score.total : null }].slice(-10)
+    };
+    records[card.id] = rec;
+    session.push({ id: card.id, q: card.q, verdict: v, score: rec.lastScore });
+    persist(rec);
+    renderTally();
+    idx++;
+    showCard();
+    if (prefs.listen && caps.tts && cur && phase === "answer") speak(qText(cur.q), $("btnSpeakQ"));
+  }
+  function persist(rec) {
+    lsSet(LS_REC, records);
+    if (storeMode !== "db" || !caps.db) return;
+    const id = rec.id;
+    writes[id] = (writes[id] || Promise.resolve()).then(() => caps.db.doc("flashcards/" + id).set(rec)).catch(() => {
+      storeMode = "local";
+      $("storeNote").textContent = "Không lưu được lên tài khoản. Kết quả đang lưu tạm trên trình duyệt này.";
+    });
+  }
+
+  // ---------- summary ----------
+  function showSummary() {
+    stopTimer();
+    phase = "summary";
+    $("cardView").hidden = true;
+    $("summary").hidden = false;
+    renderProgress();
+    $("progFill").style.width = "100%";
+    const n = (v) => session.filter((s) => s.verdict === v).length;
+    $("sumMarks").replaceChildren(
+      h("span", { text: `○ ${n("correct")}` }), h("span", { text: `△ ${n("partial")}` }), h("span", { text: `✕ ${n("incorrect")}` }),
+      h("span", { style: "font-family:var(--font-ui);color:var(--muted)", text: `${session.length} câu trong lượt này` }));
+    const order = { incorrect: 0, partial: 1, correct: 2 };
+    $("sumList").replaceChildren(...session.slice().sort((a, b) => order[a.verdict] - order[b.verdict]).map((s) =>
+      h("li", null, h("span", { class: "cid", text: s.id }), h("span", { class: "last " + s.verdict, text: V_SYM[s.verdict] }), h("span", { class: "q", lang: "ja", text: qText(s.q) }), h("span", { class: "s", text: s.score == null ? "tự chấm" : `${s.score}/100` }))));
+    const reviewN = deckPool("review").length;
+    $("btnReviewNow").hidden = reviewN === 0;
+    $("btnReviewNow").textContent = `Ôn lại các câu cần ôn (${reviewN})`;
+  }
+
+  // ---------- speech (tts) ----------
+  function setSpeakLabel(btn, label) { btn.innerHTML = ICON.speaker; btn.append(" " + label); btn.dataset.label = label; }
+  let speakingBtn = null;
+  function speak(text, btn) {
+    if (!caps.tts) return;
+    if (caps.tts.active() && speakingBtn === btn) { stopSpeech(); return; }
+    speakingBtn = btn || null;
+    if (btn) { btn.innerHTML = ICON.stop; btn.append(" Dừng"); }
+    caps.tts.speak(speakable(text), { language: "ja", rate: 0.95 }).catch((e) => {
+      if (e && e.code === "not_granted") { caps.tts = null; hideSpeech(); }
+    }).finally(() => { if (btn && speakingBtn === btn) { setSpeakLabel(btn, btn.dataset.label || "Nghe"); speakingBtn = null; } });
+  }
+  function stopSpeech() { if (caps.tts && caps.tts.active()) caps.tts.stop().catch(() => {}); }
+  function hideSpeech() { $("btnSpeakQ").hidden = true; $("btnSpeakModel").hidden = true; $("listenWrap").hidden = true; prefs.listen = false; applyListenMode(); }
+
+  // ---------- dictation ----------
+  function stopDictation() { if (caps.dict && caps.dict.active()) caps.dict.stop().catch(() => {}); }
+  function setMic(state) {
+    const b = $("btnMic");
+    const live = state && state !== "idle";
+    b.classList.toggle("live", !!live);
+    b.innerHTML = live ? ICON.stop : ICON.mic;
+    b.append(live ? (state === "starting" ? " Đang mở micro…" : " Dừng nói") : " Trả lời bằng giọng nói");
+  }
+  function micClick() {
+    const d = caps.dict; if (!d) return;
+    if (d.active()) { d.stop().catch(() => {}); return; }
+    d.start({ language: "ja" }).catch((e) => {
+      const code = e && e.code;
+      const note = $("micNote");
+      if (code === "unavailable") { note.hidden = false; note.textContent = "Nhận giọng nói tiếng Nhật không dùng được ở đây. Hãy gõ câu trả lời."; $("btnMic").hidden = true; }
+      else if (code === "not_granted") { note.hidden = false; note.textContent = "Micro chưa được cho phép. Hãy gõ câu trả lời, hoặc bật lại trong menu Permissions của trang."; $("btnMic").hidden = true; }
+      else if (code === "rate_limited") { note.hidden = false; note.textContent = "Micro đang bận. Thử lại sau vài giây."; }
+      else if (code !== "stopped" && code !== "dismissed") { note.hidden = false; note.textContent = "Không mở được micro. Hãy gõ câu trả lời."; }
+    });
+  }
+
+  // ---------- wiring ----------
+  $("answer").addEventListener("input", updateCount);
+  $("btnSubmit").addEventListener("click", () => submit(false));
+  $("btnSkip").addEventListener("click", () => submit(true));
+  $("btnSave").addEventListener("click", saveAndNext);
+  $("btnHint").addEventListener("click", () => { $("cHint").hidden = false; hintUsed = true; $("btnHint").hidden = true; });
+  $("btnShowQ").addEventListener("click", () => { $("cQ").classList.remove("hidden-q"); $("cQ").setAttribute("aria-hidden", "false"); $("btnShowQ").hidden = true; });
+  $("btnSpeakQ").addEventListener("click", (e) => cur && speak(qText(cur.q), e.currentTarget));
+  $("btnSpeakModel").addEventListener("click", (e) => cur && speak(cur.model, e.currentTarget));
+  $("btnMic").addEventListener("click", micClick);
+  $("btnRetry").addEventListener("click", () => {
+    if (!cur) return;
+    abortAI(); stopSpeech();
+    phase = "answer"; aiResult = null; verdict = null; verdictManual = false; checks = cur.points.map(() => false);
+    $("review").hidden = true; $("answerBox").hidden = false;
+    startTimer(); $("answer").focus();
+  });
+  for (const b of document.querySelectorAll(".vbtn")) b.addEventListener("click", () => { verdict = b.dataset.v; verdictManual = true; renderVerdict(); });
+  $("deckSeg").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-deck]"); if (!b || b.disabled) return;
+    prefs.deck = b.dataset.deck; lsSet(LS_UI, prefs); buildDeck(); renderDeckBar(); showCard();
+  });
+  $("setFilters").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-set]"); if (!b) return;
+    const s = b.dataset.set, on = prefs.sets.includes(s);
+    if (on && prefs.sets.length === 1) return;
+    prefs.sets = on ? prefs.sets.filter((x) => x !== s) : [...prefs.sets, s];
+    lsSet(LS_UI, prefs); buildDeck(); renderDeckBar(); showCard();
+  });
+  $("optShuffle").addEventListener("change", (e) => { prefs.shuffle = e.target.checked; lsSet(LS_UI, prefs); buildDeck(); showCard(); });
+  $("optListen").addEventListener("change", (e) => {
+    prefs.listen = e.target.checked; lsSet(LS_UI, prefs);
+    if (phase === "answer") { applyListenMode(); if (prefs.listen && cur) speak(qText(cur.q), $("btnSpeakQ")); }
+  });
+  $("btnReviewNow").addEventListener("click", () => { prefs.deck = "review"; lsSet(LS_UI, prefs); buildDeck(); renderDeckBar(); showCard(); });
+  $("btnRestart").addEventListener("click", () => { buildDeck(); showCard(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
+      e.preventDefault();
+      if (phase === "answer") submit(false); else if (phase === "review") saveAndNext();
+    }
+  });
+
+  // ---------- capabilities ----------
+  function connectDb(db) {
+    caps.db = db; storeMode = "db";
+    $("storeNote").textContent = "Đang tải kết quả đã lưu…";
+    let settled = false;
+    const t = setTimeout(() => { if (!settled) $("storeNote").textContent = "Chưa tải được kết quả đã lưu. Kết quả mới vẫn được lưu khi kết nối lại."; }, 10000);
+    db.collection("flashcards").onSnapshot((snap) => {
+      if (!snap.metadata.fromCache) { settled = true; clearTimeout(t); }
+      const fromDb = {};
+      for (const d of snap.docs) if (d.exists) fromDb[d.id] = d.data();
+      // keep anything saved locally that the store does not have yet
+      records = Object.assign({}, records, fromDb);
+      renderTally();
+      if (cur && phase === "answer") {
+        const last = records[cur.id];
+        $("cLast").textContent = last ? V_SYM[last.lastVerdict] || "・" : "新";
+        $("cLast").className = "last " + (last?.lastVerdict || "");
+      }
+      if (settled && storeMode === "db") $("storeNote").textContent = "Kết quả được lưu riêng trong trang này (chỉ chủ sở hữu và Editor xem được).";
+    }, () => {
+      settled = true; clearTimeout(t); storeMode = "local";
+      $("storeNote").textContent = "Không đọc được kết quả đã lưu. Kết quả đang lưu tạm trên trình duyệt này.";
+    });
+  }
+  function lightUp() {
+    use("db").then((db) => {
+      if (db) connectDb(db);
+      else $("storeNote").textContent = "Kết quả đang lưu trên trình duyệt này (mở trang trong Claude để lưu vào tài khoản).";
+    });
+    use("sample").then((s) => { caps.sample = s; });
+    use("tts").then((t) => {
+      caps.tts = t;
+      if (!t) return;
+      setSpeakLabel($("btnSpeakQ"), "Nghe câu hỏi"); $("btnSpeakQ").hidden = false;
+      setSpeakLabel($("btnSpeakModel"), "Nghe để shadowing");
+      $("btnSpeakModel").hidden = phase !== "review";
+      $("listenWrap").hidden = false;
+      if (phase === "answer") applyListenMode();
+    });
+    use("dictation").then((d) => {
+      caps.dict = d;
+      if (!d) return;
+      setMic("idle"); $("btnMic").hidden = false;
+      d.onState(({ state }) => { setMic(state); if (state === "idle") { $("interim").hidden = true; } });
+      d.onPartial(({ text }) => { const el = $("interim"); el.hidden = !text; el.textContent = text; });
+      d.onFinal(({ text }) => {
+        const ta = $("answer");
+        ta.value = ta.value ? ta.value + text : text.replace(/^\s+/, "");
+        updateCount();
+      });
+    });
+  }
+
+  // ---------- boot ----------
+  async function loadCards() {
+    const inline = document.getElementById("cards-data");
+    if (inline) return JSON.parse(inline.textContent);
+    const res = await fetch("cards.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
+  }
+  async function start(hot) {
+    const savedUi = lsGet(LS_UI); if (savedUi && typeof savedUi === "object") prefs = Object.assign(prefs, savedUi);
+    if (!Array.isArray(prefs.sets) || !prefs.sets.length) prefs.sets = ["top20", "tech", "scenario", "behavior"];
+    const savedRec = lsGet(LS_REC); if (savedRec && typeof savedRec === "object") records = savedRec;
+    try { CARDS = await loadCards(); }
+    catch { $("loading").textContent = "Không tải được dữ liệu thẻ (cards.json). Hãy tải lại trang."; return; }
+    byId = Object.fromEntries(CARDS.map((c) => [c.id, c]));
+    $("loading").hidden = true;
+    buildDeck();
+    if (hot && Array.isArray(hot.deckIds)) {
+      const d = hot.deckIds.map((id) => byId[id]).filter(Boolean);
+      if (d.length) { deck = d; idx = Math.min(hot.idx || 0, d.length); session = Array.isArray(hot.session) ? hot.session : []; }
+    }
+    renderTally();
+    showCard();
+    if (hot && typeof hot.draft === "string" && phase === "answer") { $("answer").value = hot.draft; updateCount(); }
+    lightUp();
+  }
+  window.claude?.hot?.snapshot?.(() => ({ deckIds: deck.map((c) => c.id), idx, session, draft: phase === "answer" ? $("answer").value : "" }));
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+})();
+</script>
+
+</body></html>
