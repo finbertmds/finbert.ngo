@@ -1,1 +1,2246 @@
-[{"id":"T01","set":"top20","priority":"Very High","label":"自己紹介","q":"「まず、自己紹介をお願いします。」","vn":"Hãy giới thiệu bản thân. Thường là câu đầu tiên. Người phỏng vấn sẽ nghe tổng quan sự nghiệp và đánh giá tiếng Nhật của bạn.","eval":["Có tóm tắt sự nghiệp ngắn gọn được không (JD yêu cầu 簡潔に).","Kinh nghiệm có khớp với vị trí BrSE（PHP・AWS）không.","Ấn tượng đầu tiên về tiếng Nhật: phát âm, tốc độ, sự tự tin."],"points":["Tên + 「ベトナム出身」","約8年 (インターン除く); làm ở Nhật từ 2019年12月 (không làm tròn số năm)","Giai đoạn dev: PHP (Magento, Laravel) + mobile Android/iOS","Hiện tại: BrSE từ 2024年10月, AWS移行・DX cho siêu thị, お客様先に常駐; ヒアリング・見積/提案・仕様説明・週次報告","Điểm nhấn: đề xuất EventBridge/Lambda/S3/Glue đến 本番リリース","Kết nối với 御社 + 「よろしくお願いいたします」; trong 90 giây"],"short":"ゴ・バン・フイと申します。ベトナム出身です。ベトナムと日本のIT企業で、約8年間エンジニアとして働いてきました。2019年12月から日本で働いています。現在はリッケイで、BrSEとして、スーパーマーケット向け業務システムのAWS移行とDX案件を担当しています。本日はよろしくお願いいたします。","model":"ゴ・バン・フイと申します。本日はお時間をいただき、ありがとうございます。\nベトナムのハノイ工科大学で、情報通信技術を勉強しました。その後、ベトナムと日本のIT企業で、約8年間エンジニアとして働いています。2019年12月からは日本で働いています。\n前半は主に開発を担当しました。PHPのMagentoやLaravelを使ったWebシステムと、AndroidやiOSのモバイルアプリを開発しました。\n現在はリッケイで、2024年10月からBrSEをしています。スーパーマーケット向け業務システムのAWS移行と、DX案件を担当しています。お客様先に常駐して、要件のヒアリング、見積と提案、ベトナム開発チームへの仕様説明、週次の進捗報告をしています。一部の案件では、PMも担当しています。\nまた、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みをお客様に提案して、設計から本番リリースまで担当しました。\nこれまでのBrSE、PHP、AWS、モバイルの経験を、御社で活かしたいと考えています。本日はよろしくお願いいたします。","notes":["Thứ tự: tên → học vấn → tổng số năm → giai đoạn dev → hiện tại BrSE → điểm mạnh nhất (đề xuất AWS) → kết nối với NTQ.","Nói 約8年, không nói 10年. Không nói số năm ở Nhật bằng con số, chỉ nói mốc 「2019年12月から」.","Các con số trong bài đều khớp CV ✅.","Không liệt kê 5 chứng chỉ ở đây. Nói quá nhiều sẽ dài. Nếu được hỏi thì nói ở T17.","Ở đoạn hiện tại, nhấn vào 4 từ khóa của JD: ヒアリング, 提案, 仕様説明（オフショア）, 進捗報告."],"vocab":[["出身","しゅっしん","Quê quán, xuất thân"],["業務システム","ぎょうむシステム","Hệ thống nghiệp vụ"],["移行","いこう","Chuyển đổi, migration"],["常駐","じょうちゅう","Thường trú (làm việc tại chỗ khách)"],["活かす","いかす","Tận dụng, phát huy"],["御社","おんしゃ","Quý công ty (khi nói)"]],"follow":[["大学では何を勉強しましたか。","情報通信技術学部で、ITの基礎を勉強しました。卒業の前から、インターンで開発もしていました。"],["なぜ日本で働こうと思いましたか。","〔要確認：本当の理由〕例：日本のお客様と直接仕事をして、品質の高い開発を学びたいと思ったからです。"],["AWSの資格は何を持っていますか。","Solutions Architect Professional、DevOps Engineer Professional、Security Specialty、SysOps Administrator Associate、Developer Associateの5つです。"]]},{"id":"T02","set":"top20","priority":"Very High","label":"職務経歴の説明","q":"「これまでの職務経歴を、簡単に説明してください。」","vn":"Hãy tóm tắt quá trình làm việc từ trước đến nay.","eval":["Có giải thích theo thứ tự thời gian một cách rõ ràng không.","Sự nghiệp có hướng phát triển không (dev → leader → BrSE).","Có nói đúng như CV không (họ đang cầm CV)."],"points":["Kể theo thứ tự thời gian, mỗi công ty 1–2 câu","Magestore 2018: PHP Magento, POS, chức năng offline","ADインタラクティブ 2019/12〜: mobile (React Native chat, Flutter/Swift/Kotlin 歩行分析), serverless Lambda (災害情報サイト)","リッケイ 2022/06〜: Laravel BrSE兼開発 → mobile → leader お客様の5名チーム","2024/10〜: BrSE dự án AWS移行・DX","Thể hiện sự phát triển dev → leader → BrSE"],"short":"2018年に、ベトナムのMagestoreでPHPのPOSシステムの開発を始めました。2019年12月から、日本のADインタラクティブで、主にモバイルアプリを開発しました。2022年6月からはリッケイで、LaravelのWeb開発とモバイル開発を担当しました。2024年10月からは、BrSEとしてAWS移行の案件を担当しています。","model":"時間の順に説明します。\n大学のときに、ベトナムの2つの会社でインターンをしました。\n卒業後、2018年1月からMagestoreで、PHPのMagentoを使ったPOSシステムを開発しました。オフラインでも使える機能などを担当しました。\n2019年9月からはVietISで、ReactとS3を使ったWebサービスを開発しました。\n2019年12月からは日本のADインタラクティブで働きました。React Nativeのチャットアプリや、Flutter、Swift、Kotlinの歩行分析アプリを開発しました。災害情報サイトでは、Lambdaを使ったサーバーレスの構成も経験しました。\n2022年6月からはリッケイで働いています。最初はLaravelのWebシステムで、BrSEと開発の両方を担当しました。その後、AndroidやFlutterのアプリを開発し、お客様の5名チームで、リーダーも経験しました。\n2024年10月からは、BrSEとして、スーパーマーケット向け業務システムのAWS移行とDX案件を担当しています。","notes":["Đây là \"bản đồ\" để người phỏng vấn biết sẽ hỏi sâu vào đâu. Mỗi công ty nói 1–2 câu, không đi vào chi tiết.","Nhấn vào sự phát triển: dev → BrSE兼開発 → leader → BrSE. Câu chuyện này hợp với con đường PM/オンサイトリーダー của JD.","Lý do chuyển việc chưa cần nói. Nếu được hỏi thì trả lời theo BM06.","Tất cả thời gian khớp CV ✅."],"vocab":[["職務経歴","しょくむけいれき","Quá trình làm việc"],["時間の順に","じかんのじゅんに","Theo thứ tự thời gian"],["卒業後","そつぎょうご","Sau khi tốt nghiệp"],["構成","こうせい","Cấu trúc, kiến trúc"],["両方","りょうほう","Cả hai"]],"follow":[["一番印象に残っているプロジェクトは何ですか。","今のAWS移行の案件です。お客様にAWSの仕組みを提案して、本番リリースまで担当できたからです。"],["リーダーの経験について教えてください。","2024年にバイタルデバイスの案件で、お客様の5名チームのリーダー兼テックリードを担当しました。新卒で入社した日本人メンバー3名のサポートもしました。"],["インターンでは何をしましたか。","C#とASP.NETで業務システムを開発しました。DKTでは、ECプラットフォームの機能開発もしました。"]]},{"id":"T03","set":"top20","priority":"Very High","label":"転職理由","q":"「転職を考えている理由を教えてください。」","vn":"Vì sao bạn muốn rời Rikkei?","eval":["Lý do có tích cực không (không chê công ty cũ).","Lý do có nhất quán với động lực ứng tuyển (T04) không.","Bạn có bỏ việc nhanh nếu vào NTQ không."],"points":["Cảm ơn công ty hiện tại, không chê Rikkei, không nói lương","Muốn làm BrSE cho app mobile, team offshore lớn hơn, hướng tới PM / オンサイトリーダー","Dự án hiện tại chủ yếu AWS移行 nghiệp vụ, ít dùng kinh nghiệm mobile/PHP (xác nhận đúng sự thật)","Vị trí NTQ dùng được cả mobile, PHP, AWS + quản lý offshore","Nhất quán với 志望動機 (T04, BM05)"],"short":"今の会社では、BrSEとして、お客様対応とオフショアチームの管理を経験しました。今後は、モバイルアプリの案件で、より大きなチームをまとめて、PMやオンサイトリーダーを目指したいと考えています。そのため、転職を考えました。","model":"リッケイでは、BrSEとしてお客様先に常駐し、要件のヒアリングからベトナムチームの管理まで経験できました。とても感謝しています。\n今の案件は、スーパーマーケット向け業務システムのAWS移行が中心です。とても良い経験ですが、これまでのモバイル開発やPHPの経験を活かす機会は、あまり多くありません。\n今後は、モバイルアプリの案件で、BrSEとしてより大きなオフショアチームを担当し、将来はPMやオンサイトリーダーになりたいと考えています。\n御社のポジションは、モバイル、PHP、AWSのすべてが関係していて、オフショアチームの管理も担当できます。自分の経験を一番活かせると思い、転職を考えました。","notes":["Câu này phụ thuộc vào lý do thật của bạn [要確認]. Câu trả lời dưới đây chỉ dựa trên những gì có trong hồ sơ (mong muốn PM / オンサイトリーダー, kinh nghiệm mobile, PHP, AWS). Hãy sửa cho đúng sự thật.","Cấu trúc: cảm ơn công ty hiện tại → điều muốn làm tiếp → vì sao công ty hiện tại khó đáp ứng → vì sao NTQ đáp ứng được.","Tuyệt đối không chê Rikkei, không nói lương thấp, không nói quá bận.","Câu 「モバイル開発やPHPの経験を活かす機会は、あまり多くありません」: ❓ hãy xác nhận đúng với tình hình thực tế. Nếu 値引きアプリ là app mobile (Q7 chưa trả lời) thì cần sửa câu này.","Phải khớp T04 và BM05. Ba câu này thường bị hỏi liên tiếp.","Nếu lý do thật là lương hoặc vị trí: có thể nói 「より責任のある立場で働きたい」 (muốn làm ở vị trí có trách nhiệm lớn hơn)."],"vocab":[["転職","てんしょく","Chuyển việc"],["感謝","かんしゃ","Biết ơn"],["機会","きかい","Cơ hội"],["目指す","めざす","Hướng tới"],["まとめる","まとめる","Dẫn dắt, tổng hợp"]],"follow":[["今の会社で、PMになることはできないのですか。","〔要確認〕例：可能性はあります。でも、モバイルアプリの案件でPMを目指したいので、御社が一番合っていると思いました。"],["今の会社に相談しましたか。","〔要確認〕"],["今の案件はいつまでですか。引き継ぎは大丈夫ですか。","〔要確認：入社可能時期〕例：引き継ぎの期間を考えて、〔○月〕から入社できます。"]]},{"id":"T04","set":"top20","priority":"Very High","label":"志望動機（なぜNTQか）","q":"「当社を志望した理由を教えてください。」","vn":"Vì sao bạn ứng tuyển vào NTQ Japan?","eval":["Bạn có hiểu công việc của vị trí này không (đã đọc JD chưa).","Kinh nghiệm của bạn có khớp không.","Bạn có muốn gắn bó lâu dài không."],"points":["Lý do 1: nội dung công việc (app mobile ngành giải trí, 要件調整〜オフショア管理〜AWS移行支援) khớp kinh nghiệm","Bằng chứng: thường trú tại khách, ヒアリング → 仕様説明 → 進捗報告","動画配信アプリ liên quan ngành giải trí (chỉ nói phạm vi layout tablet)","Lý do 2: キャリアパス PM / オンサイトリーダー","NTQ Solution 日本法人 làm cầu nối VN–JP; dùng 「御社」, không dùng 貴社"],"short":"御社のBrSEのポジションでは、エンターテインメント業界のモバイルアプリ案件で、要件の調整からオフショアチームの管理、AWS移行の支援まで担当できると知りました。私のBrSE、PHP、AWS、モバイルの経験を、すべて活かせると思い、応募しました。","model":"理由は大きく2つあります。\n1つ目は、仕事の内容が私の経験と合っていることです。御社のポジションでは、エンターテインメント業界のモバイルアプリ案件で、要件の調整からオフショアチームの管理、AWS移行の支援まで担当できると知りました。私は今、お客様先に常駐して、要件のヒアリングから、ベトナム開発チームへの仕様説明、進捗報告まで担当しています。また、以前は動画配信アプリの開発も担当しました。\n2つ目は、キャリアパスです。御社では、将来PMやオンサイトリーダーを目指せると知りました。私も、将来はプロジェクト全体をまとめられるようになりたいと考えています。\n御社は、NTQ Solutionの日本法人として、日本のお客様とベトナムの開発チームをつないでいます。ベトナムと日本の両方で働いてきた私の経験を、この仕事で活かしたいと思い、応募しました。","notes":["Cấu trúc: 2 lý do (công việc khớp kinh nghiệm + con đường sự nghiệp) → kết nối với mô hình của NTQ.","「動画配信アプリ」 = 新映像アプリ (2023/02–04, Flutter, layout bản tablet) ✅. Đây là điểm liên quan tốt nhất với \"ngành giải trí\". Nhưng đừng nói quá: bạn chỉ làm layout bản tablet.","Nên thêm 1 điều cụ thể về NTQ (ví dụ dịch vụ, khách hàng, giá trị công ty) sau khi đọc trang web chính thức của NTQ [要確認]. Câu trả lời có thông tin riêng về công ty sẽ thuyết phục hơn nhiều.","Nội dung này khớp mục 志望の動機 trong CV đã gửi ✅. Người phỏng vấn sẽ so sánh với CV."],"vocab":[["志望","しぼう","Nguyện vọng"],["応募","おうぼ","Ứng tuyển"],["調整","ちょうせい","Điều chỉnh, phối hợp"],["支援","しえん","Hỗ trợ"],["日本法人","にほんほうじん","Pháp nhân Nhật Bản (công ty con ở Nhật)"],["動画配信","どうがはいしん","Phát video (streaming)"]],"follow":[["当社のことを、どのくらい知っていますか。","〔要確認：trang web NTQ〕NTQ Solutionの日本法人で、日本のお客様にオフショア開発のサービスを提供していると理解しています。"],["他の会社にも応募していますか。","〔要確認〕例：はい、何社か応募しています。でも、仕事の内容が一番合っているのは御社です。"],["エンターテインメント業界に興味がありますか。","はい。以前、映画やアニメを配信するアプリの開発に参加しました。多くの人が毎日使うサービスに関わりたいです。"]]},{"id":"T05","set":"top20","priority":"Very High","label":"現在のBrSE業務","q":"「現在のBrSEとしての仕事内容を、具体的に教えてください。」","vn":"Công việc BrSE hiện tại của bạn cụ thể là gì?","eval":["Bạn là BrSE thực thụ (làm việc với khách, truyền đạt spec, quản lý) hay chỉ là phiên dịch.","Phạm vi công việc so với JD: hearing, điều chỉnh spec, truyền đạt, tiến độ, báo cáo, đề xuất, AWS migration."],"points":["Mở đầu 「大きく4つあります」","お客様対応: ヒアリング, 見積・提案書, 週次報告, リリース判定会 → 承認","チーム管理: 仕様説明, タスク割り当て, Backlog 進捗管理, 成果物確認 → báo khách","設計: AWSインフラ設計・設計レビュー","運用・障害対応: làm 窓口 giữa khách và team","8 hệ thống, một phần BrSE兼PM, 週5日常駐"],"short":"スーパーマーケット向け業務システムのAWS移行とDX案件で、BrSEをしています。お客様先に週5日常駐しています。主な仕事は、要件のヒアリング、見積と提案、ベトナム開発チームへの仕様説明とタスク管理、週次の進捗報告です。本番で問題が起きたときの窓口も担当しています。","model":"仕事は大きく4つあります。\n1つ目は、お客様対応です。要件をヒアリングして整理し、見積と提案書を作って提出します。毎週、進捗を報告しています。リリースの前には、判定会で資料を説明して、お客様からリリースの承認をいただきます。\n2つ目は、チームの管理です。ベトナムの開発チームに要件と仕様を説明して、タスクを割り当てます。Backlogで進捗を管理し、成果物を確認してから、お客様に結果を報告します。\n3つ目は、設計です。各システムのAWSインフラ設計と、設計レビューを担当しています。\n4つ目は、運用と障害対応です。本番で問題が起きたときは、私がお客様と開発チームの間に入って対応します。\n担当しているシステムは8つで、一部の案件ではPMも担当しています。","notes":["4 nhóm này khớp mục 担当業務 trong CV (お客様対応／チーム管理／設計・構築／運用・障害対応) ✅.","Chọn 4 nhóm để người nghe dễ theo dõi. Nói 「大きく4つあります」 trước.","Đây là câu quan trọng nhất của buổi phỏng vấn. Hãy luyện đến mức nói tự nhiên.","Sau câu này, người phỏng vấn sẽ hỏi sâu: team bao nhiêu người (T06), PM ở案件 nào (T07), báo giá thế nào, 判定会 là gì."],"vocab":[["見積","みつもり","Báo giá, ước lượng"],["提案書","ていあんしょ","Tài liệu đề xuất"],["判定会","はんていかい","Họp quyết định (release hay không)"],["承認","しょうにん","Phê duyệt"],["成果物","せいかぶつ","Sản phẩm bàn giao"],["窓口","まどぐち","Đầu mối liên lạc"]],"follow":[["リリース判定会では、何を説明しましたか。","テストの結果、残っている課題、リリースの手順などの資料を作って説明しました〔資料の内容：要確認〕。お客様からリリースの承認をいただきました。"],["見積はどのように作りますか。","要件を機能ごとに分けて、開発チームと一緒に工数を出します〔方法：要確認〕。前提条件もはっきり書いて、お客様に説明します。"],["1日の流れを教えてください。","〔要確認〕例：朝、チームの進捗を確認します。日中はお客様と打ち合わせをして、質問や課題をチームに伝えます。"]]},{"id":"T06","set":"top20","priority":"Very High","label":"チームの人数と自分の役割","q":"「何名のチームを担当していましたか。その中で、あなたの役割は何でしたか。」","vn":"Bạn phụ trách team bao nhiêu người? Vai trò của bạn trong team là gì?","eval":["Bạn có đáp ứng yêu cầu 10名以上 không.","Bạn có nói thật không (họ sẽ hỏi tiếp \"phía VN mấy người, phía Nhật mấy người\").","Bạn hiểu rõ phạm vi quản lý của mình không."],"points":["Nói 「全体で10名（ベトナム開発チームを含む）」","Nói đúng số người phía VN 〔要確認〕","Việc của bạn: 仕様説明, タスク割り当て, 進捗管理, 成果物確認","Không nói 「10名を管理しました」; không nhận 人事評価 nếu không làm","Với team 10名以上: chia vai trò với leader / tech lead phía VN"],"short":"チームは全体で10名で、ベトナムの開発チームを含みます。ベトナム側は〔○名〕です。私はBrSEとして、ベトナムチームへの仕様の説明、タスクの割り当て、進捗管理、成果物の確認を担当しました。","model":"プロジェクトのチームは、全体で10名です。その中に、ベトナムの開発チームが〔○名〕います。\n私はBrSEとして、ベトナムチームに要件と仕様を説明し、タスクを割り当てています。進捗はBacklogで管理して、成果物を確認してから、お客様に報告します。仕事の指示と進捗の確認は、私が直接行っています。\n人事評価などの、組織の管理は担当していません〔要確認〕。\n10名以上のチームでも、同じ方法で、仕様の説明と進捗の管理ができると考えています。チームが大きくなる場合は、ベトナム側のリーダーと役割を分けて、管理したいと思います。","notes":["Câu hỏi quan trọng nhất về độ trung thực. JD yêu cầu quản lý team offshore 10名以上. CV ghi 「チーム10名（ベトナム開発チームを含む）」: đây là tổng số người của team, không phải số người bạn quản lý. Số người phía Việt Nam [要確認].","✅ Có trong hồ sơ: team 10名 (skill sheet D23). Giải thích spec, giao task, quản lý tiến độ, kiểm tra sản phẩm, báo cáo khách (Q1).","❓ Cần xác nhận: số người phía VN và phía Nhật. Bạn có phụ trách đánh giá nhân sự không.","Cách trả lời theo số người thực tế:","Không bao giờ nói 「10名を管理しました」 nếu thực tế không phải vậy. Người phỏng vấn ở NTQ hiểu rất rõ mô hình offshore và sẽ hỏi chi tiết."],"vocab":[["全体","ぜんたい","Toàn bộ"],["割り当て","わりあて","Phân công"],["指示","しじ","Chỉ thị, hướng dẫn"],["人事評価","じんじひょうか","Đánh giá nhân sự"],["役割を分ける","やくわりをわける","Chia vai trò"]],"follow":[["日本側のメンバーは何名ですか。","〔要確認〕例：日本側は私を含めて〔○名〕です。"],["ベトナム側にリーダーはいますか。","〔要確認〕例：はい、テックリードが1名います。技術的な内容は、リーダーと相談して決めます。"],["10名以上のチームを管理した経験はありますか。","〔実際の人数による〕例：10名以上を一人で直接管理した経験はまだありません。でも、今のチーム10名の中で、ベトナムチームへの説明と進捗管理を担当しています。人数が増えても、同じ方法で管理できると考えています。"]]},{"id":"T07","set":"top20","priority":"Very High","label":"BrSE兼PMの経験","q":"「BrSE兼PMの案件では、PMとして何をしましたか。」","vn":"Ở các案件 bạn kiêm PM, bạn đã làm gì với vai trò PM?","eval":["Bạn có kinh nghiệm PM thực sự không (con đường PM trong JD).","Phạm vi: lịch trình, tiến độ, vấn đề, rủi ro, chất lượng, chi phí."],"points":["Một phần trong 8 hệ thống, nêu tên案件 〔要確認〕","Backlog: フェーズ, ガントチャート, phát hiện chậm trễ sớm","週次報告 + tài liệu và giải thích tại リリース判定会","Ở案件 không làm PM: 他ベンダー調整, giao tiếp với khách, điều tra sự cố production","Nói thật về ngân sách / lợi nhuận 〔要確認〕"],"short":"担当した8つのシステムのうち、一部の案件でBrSE兼PMを担当しました。PMとしては、Backlogでスケジュールと進捗を管理しました。また、お客様への報告と、リリース判定会での説明もしました。","model":"担当した8つのシステムのうち、〔○○〕などの案件で、BrSE兼PMを担当しました〔案件名：要確認〕。\nPMとしては、まずBacklogでプロジェクトのフェーズを分けて、ガントチャートでスケジュールを管理しました。タスクの進捗を確認して、遅れがあれば、早めに対応を決めました。\nまた、毎週お客様に進捗を報告し、リリースの前には判定会の資料を作って説明しました。\nPMを担当していない案件では、お客様の他のベンダーとの調整、お客様とのコミュニケーション、本番環境の問題の調査と対応を担当しました。","notes":["✅ Có trong hồ sơ: BrSE兼PM ở một số案件 (Q3). Backlog, Gantt, quản lý theo phase (Q2). Báo cáo tuần. 判定会. Ở案件 khác: phối hợp vendor khác, giao tiếp với khách, điều tra sự cố production (Q3).","❓ Cần xác nhận: 案件 nào (F7). Có quản lý vấn đề và rủi ro trên Backlog không (F6). Có quản lý ngân sách không.","Nếu không quản lý ngân sách, hãy nói thật: 「予算の管理は会社の上司が担当していました。私は見積を作成しました。」 [要確認]."],"vocab":[["兼","けん","Kiêm"],["工程 / フェーズ","こうてい","Công đoạn, giai đoạn"],["遅れ","おくれ","Chậm, trễ"],["予算","よさん","Ngân sách"],["ベンダー","—","Nhà cung cấp (công ty IT khác)"]],"follow":[["課題やリスクも管理しましたか。","〔要確認 F6〕例：はい、Backlogで課題を登録して、担当者と期限を決めて管理しました。"],["予算や利益の管理もしましたか。","〔要確認〕"],["PMとして一番大変だったことは何ですか。","〔要確認：具体例〕"]]},{"id":"T08","set":"top20","priority":"Very High","label":"AWS移行案件での担当範囲","q":"「AWS移行の案件で、あなたが担当した範囲を教えてください。」","vn":"Trong dự án chuyển lên AWS, bạn phụ trách phần nào?","eval":["Bạn có phân biệt được việc của cả dự án và việc của bản thân không (độ trung thực).","Bạn có kinh nghiệm hỗ trợ migration (công việc của JD) không."],"points":["Nêu 3 mảng: MDM → RDS for Oracle, SAP PI → DataSpider, 周辺業務システム → クラウド","Nói rõ 2 mảng đầu là プロジェクト全体, không phải phần của bạn","Phần của bạn: 周辺業務システム (EXE/Excel) → クラウド; ヒアリング, 見積・提案, AWSインフラ設計・レビュー","DataSpider 新規連携: 要件整理 → マッピング変更 → 検証環境テスト → 本番デプロイ","JP1: cùng đội vận hành của khách điều tra lỗi job"],"short":"MDMのRDS for Oracleへの移行と、SAP PIからDataSpiderへの移行は、プロジェクト全体の作業です。私の担当は、EXEやExcelで運用していた周辺業務システムを、クラウドに移行することです。各システムのAWSインフラ設計と設計レビュー、見積と提案、進捗報告を担当しました。","model":"このプロジェクトでは、大きく3つの移行がありました。営業基幹マスタ、つまりMDMのRDS for Oracleへの移行、データ連携基盤のSAP PIからDataSpiderへの移行、そして周辺業務システムのクラウドへの移行です。\n最初の2つは、プロジェクト全体の作業で、私の担当ではありません。\n私の担当は、周辺業務システムの移行です。EXEやExcelで運用していたシステムを、クラウドに移行しました。お客様から要件をヒアリングして、見積と提案書を作り、各システムのAWSインフラ設計と設計レビューを担当しました。\n移行の後も、DataSpiderで新しいデータ連携を開発しました。お客様と、どのシステムのどのデータを連携するかを整理して、マッピングを変更し、検証環境でテストしてから、本番にデプロイしました。\nまた、JP1のジョブでエラーが起きたときは、お客様の運用チームと一緒に原因を調査しました。","notes":["✅ Có trong hồ sơ: phân chia phạm vi (Q4), phụ trách chuyển 周辺業務システム, thiết kế hạ tầng AWS và review thiết kế, phát triển liên kết mới trên DataSpider, hỗ trợ điều tra lỗi JP1 (Q4, CV).","❓ Cần xác nhận: các hệ thống 周辺 chạy trên dịch vụ AWS nào (EC2, ECS, Lambda...?). Kết nối on-prem và AWS bằng gì (VPN, Direct Connect?). Đây là câu hỏi tiếp theo chắc chắn sẽ gặp. Xem 03 §5.","Việc chủ động nói \"không phải phần của tôi\" làm tăng độ tin cậy. Người phỏng vấn sẽ tin các phần khác hơn.","Nếu bị hỏi sâu về DB migration: 「DBの移行作業は担当していませんが、方法は知識として理解しています」 rồi giải thích theo TQ09 [知識]."],"vocab":[["周辺業務システム","しゅうへんぎょうむシステム","Hệ thống nghiệp vụ xung quanh (vệ tinh)"],["運用","うんよう","Vận hành"],["データ連携","データれんけい","Liên kết dữ liệu"],["設計レビュー","せっけいレビュー","Review thiết kế"],["原因","げんいん","Nguyên nhân"]],"follow":[["周辺業務システムは、AWSのどのサービスで動いていますか。","〔要確認〕"],["オンプレとAWSは、どうつないでいますか。","〔要確認〕"],["なぜSAP PIからDataSpiderに変えたのですか。","プロジェクト全体の判断でした。目的は、連携処理の効率化と保守性の向上だと聞いています（CVに記載）。"]]},{"id":"T09","set":"top20","priority":"Very High","label":"技術提案の経験（EventBridge・Lambda・S3・Glue）","q":"「お客様に技術提案をした経験を教えてください。」","vn":"Hãy kể về kinh nghiệm đề xuất kỹ thuật cho khách hàng.","eval":["Tính chủ động: tự phát hiện vấn đề và đề xuất (yêu cầu bắt buộc của JD).","Năng lực thiết kế AWS / serverless (mục 歓迎).","Kết quả có cụ thể không."],"points":["STAR – 状況: khách liên kết dữ liệu bằng JP1 + DataSpider","課題 cụ thể (vì sao đề xuất) 〔要確認〕","行動: đề xuất EventBridge・Lambda・S3・Glue, thiết kế hạ tầng, 本番リリース, giải thích luồng dữ liệu thật","Thông báo lỗi job qua Teams và メール","結果: một phần chạy không lỗi từ giữa 2025; khách tin tưởng → thêm案件","Nói đúng ai viết code Lambda 〔要確認〕"],"short":"お客様のシステムは、JP1とDataSpiderでデータ連携をしていました。私は、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みを提案し、設計から本番リリースまで担当しました。エラーのときにTeamsとメールで通知する仕組みも作りました。一部は2025年の中頃から、エラーなく動いています。","model":"【状況】 お客様のシステムでは、JP1とDataSpiderを使って、データ連携をしていました。\n【課題】 〔課題：要確認。例：新しいデータ連携が必要になり、〜という問題がありました。〕\n【行動】 そこで、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みを、お客様に提案しました。流れは、〔データの流れ：要確認〕です。私はインフラの設計を担当して、本番環境にリリースしました。また、ジョブでエラーが起きたとき、すぐに気づけるように、Teamsとメールで通知する仕組みも作りました。\n【結果】 この仕組みの一部は、2025年の中頃から現在まで、エラーなく動いています。お客様からも信頼をいただき、その後も新しい案件をいただいています。","notes":["Đây là bằng chứng mạnh nhất cho mục 歓迎 \"phát triển/vận hành bằng Lambda\". Nhưng chi tiết kỹ thuật (luồng dữ liệu, ai viết code Lambda, ngôn ngữ, cách gửi thông báo) chưa được xác nhận (F5). Hãy điền các chỗ 〔要確認〕 trước buổi phỏng vấn.","✅ Có trong hồ sơ: đề xuất EventBridge, Lambda, S3, Glue. Thiết kế hạ tầng. Release production. Thông báo lỗi qua Teams và email. Một phần chạy không lỗi từ giữa 2025 (Q5, Q8).","❓ Cần xác nhận (F5):","Mẫu A (theo lịch): EventBridge（スケジュール）→ Lambda → Glue（データ変換）→ S3","Mẫu B (theo sự kiện): S3にファイルが置かれる → EventBridge（ルール）→ Lambda／Glue → 連携先","Nếu bạn chỉ thiết kế và deploy, không viết code, hãy nói: 「Lambdaのコードは開発チームが書き、私は設計とデプロイ、レビューを担当しました。」 Câu này vẫn rất tốt cho vị trí BrSE."],"vocab":[["仕組み","しくみ","Cơ chế, hệ thống"],["本番リリース","ほんばんリリース","Release lên production"],["通知","つうち","Thông báo"],["稼働","かどう","Vận hành, chạy"],["信頼","しんらい","Tin tưởng"]],"follow":[["なぜAWSのサービスを選びましたか。","〔実際の理由：要確認〕知識としての理由：サーバーの管理が不要で、使った分だけ料金がかかるからです。また、エラーの監視と通知も作りやすいです。"],["Lambdaのコードは、自分で書きましたか。","〔要確認 F5〕"],["通知はどうやって送っていますか。","〔要確認 F5〕知識として：例えば、Glueのジョブが失敗したイベントをEventBridgeで受けて、SNSでメールを送ります。Teamsには、LambdaからWebhookで送る方法があります。"]]},{"id":"T10","set":"top20","priority":"Very High","label":"要件ヒアリングの進め方","q":"「要件ヒアリングは、どのように進めていますか。」","vn":"Bạn tiến hành hearing yêu cầu như thế nào?","eval":["Bạn có quy trình hearing không (chuẩn bị → hỏi → tổng hợp → xác nhận).","Bạn có hiểu mục đích của khách, không chỉ chức năng không."],"points":["Quy trình 3 bước: chuẩn bị → hỏi → tổng hợp và xác nhận lại với khách","Hỏi hiện trạng: 業務の流れ, システム, 困っていること","Hỏi 「なぜ必要か」 (mục đích), không chỉ 「何をしたいか」","Không hiểu thì hỏi ngay tại chỗ","Ví dụ thật: chuyển hệ thống EXE/Excel lên cloud; điều tra và đề xuất để làm rõ yêu cầu"],"short":"まず、今の業務とシステムの使い方を確認します。次に、お客様が困っていることと、目的を聞きます。わからない点は、その場で質問します。必要なときは、私が調査して、案を出します。最後に、内容をまとめて、お客様に確認していただきます。","model":"ヒアリングは、3つのステップで進めています。\nまず、事前に質問を準備します〔要確認〕。今の業務の流れ、使っているシステム、困っていることを確認できるようにします。\n次に、ヒアリングでは、お客様の目的を聞きます。「何をしたいか」だけではなく、「なぜ必要か」も確認します。わからない点は、その場で質問します。\n最後に、聞いた内容を整理して、お客様に確認していただきます〔方法：要確認〕。\n例えば、EXEやExcelで運用していたシステムをクラウドに移行したときは、今の使い方と困っていることを聞いてから、移行の方法を提案しました。要件がはっきりしないときは、私が調査して案を出し、要件を明確にしました。","notes":["✅ Có trong hồ sơ: hearing và phân tích yêu cầu. \"Đóng góp làm rõ yêu cầu bằng đề xuất và điều tra\" (CV ※).","❓ Cần xác nhận: có chuẩn bị danh sách câu hỏi trước không. Có gửi biên bản họp (議事録) không. Xác nhận lại với khách bằng cách nào.","Điểm mấu chốt: 「何を」だけでなく「なぜ」を聞く. Đây là điều người phỏng vấn muốn nghe từ một BrSE."],"vocab":[["要件","ようけん","Yêu cầu"],["事前に","じぜんに","Trước (khi)"],["目的","もくてき","Mục đích"],["整理","せいり","Sắp xếp, tổng hợp"],["明確にする","めいかくにする","Làm rõ"],["議事録","ぎじろく","Biên bản họp"]],"follow":[["お客様が専門用語を使ったとき、わからなかったらどうしますか。","その場で確認します。「〜というのは、〜という意味でよろしいでしょうか」と聞きます。わからないまま進めないようにしています。"],["ヒアリングの内容は、どこに残していますか。","〔要確認〕例：議事録を作って、お客様とチームに共有しています。"],["業務を知らないお客様の業界の場合は、どうしますか。","事前に業界の基本を調べます。ヒアリングでは、実際の業務の流れを見せていただくようにお願いします。"]]},{"id":"T11","set":"top20","priority":"Very High","label":"あいまいな要件への対応","q":"「お客様の要件があいまいなとき、どうしますか。」","vn":"Khi yêu cầu của khách mơ hồ, bạn làm gì?","eval":["Bạn có để yêu cầu mơ hồ trôi qua không (rủi ro lớn nhất của offshore).","Bạn có chủ động đề xuất phương án không."],"points":["Không bắt đầu phát triển khi yêu cầu còn mơ hồ","Xác nhận mục đích, tình huống sử dụng; chia thành các mục cụ thể","Đưa khoảng 2 phương án để khách chọn","Phần chưa quyết: ghi 前提条件 + thỏa thuận hạn quyết định","Ví dụ STAR: liên kết DataSpider mới (連携元/連携先, データ項目 → マッピング → 検証環境 → デプロイ)"],"short":"あいまいなまま、開発を始めないようにしています。まず、目的と使う場面を確認します。それでも決まらない場合は、私が案を2つくらい作って、お客様に選んでいただきます。決まらない部分は、前提条件として書いて、いつまでに決めるかも合意します。","model":"【状況】 お客様から、新しいデータ連携をしたいという依頼がありました。最初は、どのシステムのどのデータを連携するのか、はっきりしていませんでした〔要確認〕。\n【行動】 そこで、連携元と連携先のシステム、データの項目を、お客様と一つずつ整理しました。整理した内容でDataSpiderのマッピングを変更し、検証環境でテストしました。\n【結果】 テストで確認してから、本番にデプロイしました。\nこのように、あいまいな要件は、具体的な項目にして確認することが大切だと考えています。決められない部分は、前提条件として書いて、いつまでに決めるかもお客様と合意しています〔要確認〕。","notes":["✅ Có trong hồ sơ: phát triển liên kết mới trên DataSpider (làm rõ hệ thống và dữ liệu cần liên kết với khách → đổi mapping → test trên 検証環境 → deploy) (Q4, CV).","❓ Cần xác nhận: ban đầu yêu cầu có thật sự mơ hồ không. Có dùng 前提条件 (điều kiện tiền đề) và hạn chót quyết định không.","Kỹ thuật BrSE nên nhớ: 5W1H, đưa 2 phương án cho khách chọn, ghi 前提条件 (仮置き), đặt hạn chót cho câu trả lời của khách."],"vocab":[["あいまい","—","Mơ hồ"],["連携元／連携先","れんけいもと／れんけいさき","Nguồn / đích liên kết"],["項目","こうもく","Mục, trường dữ liệu"],["前提条件","ぜんていじょうけん","Điều kiện tiền đề"],["合意","ごうい","Thống nhất, đồng ý"]],"follow":[["お客様がなかなか決めてくれないときは？","決まらないと、スケジュールにどんな影響があるかを説明します。そのうえで、期限を決めて回答をお願いします。"],["開発チームが先に進みたいと言ったら？","決まっている部分から先に進めます。決まっていない部分は、前提条件として書いて、後で変わる可能性があることをチームに伝えます。"]]},{"id":"T12","set":"top20","priority":"Very High","label":"仕様の伝え方・誤解を防ぐ工夫","q":"「仕様をベトナムの開発チームに、どう伝えていますか。誤解を防ぐ工夫はありますか。」","vn":"Bạn truyền đạt spec cho team phát triển ở Việt Nam thế nào? Có cách nào để tránh hiểu sai không?","eval":["Kỹ năng cốt lõi của BrSE: không chỉ dịch mà còn truyền đạt ý nghĩa.","Cách bạn kiểm tra mức độ hiểu của team."],"points":["Không chỉ dịch: giải thích cả 背景 và 目的","Cho thành viên nói lại phần đã hiểu, sửa 認識のずれ ngay","Không để 不明点: gom câu hỏi, xác nhận khách sớm","Nội dung khó / gấp: bạn đứng giữa giải thích trực tiếp","(Nếu có) dùng hình màn hình, ví dụ dữ liệu, QA表"],"short":"お客様の言葉をそのまま翻訳するのではなく、背景と目的も一緒に説明しています。説明の後で、メンバーに理解した内容を話してもらい、ずれがあればその場で直します。不明点は、早めにお客様に確認します。","model":"お客様の言葉をそのまま翻訳して渡すのではなく、背景と目的も一緒に説明しています。具体的には、3つのことに気をつけています。\n1つ目は、「なぜこの機能が必要か」を説明することです。目的がわかると、メンバーも正しく判断できます。\n2つ目は、説明の後で、メンバーに理解した内容を話してもらうことです〔要確認〕。ずれがあれば、その場で直します。\n3つ目は、不明点を残さないことです。メンバーからの質問はまとめて、お客様に早めに確認します〔方法：要確認〕。\n説明が難しい内容や、急ぎの問題は、私が間に入って直接説明しています。","notes":["✅ Có trong hồ sơ: giải thích yêu cầu và spec cho team VN (Q1). Những gì khó giải thích cho team VN đều đi qua bạn (Q9).","❓ Cần xác nhận: có bảo thành viên giải thích lại không. Có dùng bảng Q&A (QA表) không. Giải thích bằng tiếng Việt hay tiếng Nhật, bằng tài liệu gì.","Nếu bạn dùng ví dụ dữ liệu, ảnh màn hình để giải thích, hãy thêm vào. Rất thuyết phục."],"vocab":[["背景","はいけい","Bối cảnh"],["誤解","ごかい","Hiểu lầm"],["認識のずれ","にんしきのずれ","Hiểu khác nhau"],["不明点","ふめいてん","Điểm chưa rõ"],["間に入る","あいだにはいる","Đứng giữa (làm cầu nối)"]],"follow":[["仕様書は誰が書きますか。","〔要確認〕"],["翻訳ツールは使いますか。","〔要確認〕例：参考に使うこともありますが、大事な部分は自分で確認して説明します。"],["QA表は使っていますか。","〔要確認〕"]]},{"id":"T13","set":"top20","priority":"Very High","label":"進捗管理と報告","q":"「進捗は、どのように管理していますか。お客様にはどう報告していますか。」","vn":"Bạn quản lý tiến độ thế nào? Báo cáo cho khách ra sao?","eval":["Công cụ, tần suất, cách phát hiện chậm trễ sớm.","Nội dung báo cáo cho khách có rõ ràng không."],"points":["Backlog: chia フェーズ, xem ガントチャート","Bạn giao task, team cập nhật trạng thái trên Backlog","Phát hiện sớm task có nguy cơ trễ → hỏi lý do → quyết định 対策","週次報告: 進捗, 課題, 来週の予定","Vấn đề lớn: không đợi báo cáo tuần, báo ngay (報連相)"],"short":"Backlogで管理しています。プロジェクトをフェーズに分けて、ガントチャートでスケジュールを確認します。お客様には、毎週、進捗を報告しています。問題があれば、週次報告を待たないで、すぐに相談します。","model":"進捗はBacklogで管理しています。プロジェクトをフェーズに分けて、ガントチャートでスケジュールを確認します。\nチームのタスクは私が割り当てて、Backlogで状況を更新してもらいます〔要確認〕。遅れそうなタスクがあれば、早めに理由を確認して、対策を決めます。\nお客様には、毎週、進捗を報告しています。報告では、進捗、課題、次の週の予定を説明します〔報告の内容：要確認〕。\n大きな問題があるときは、週次報告を待たないで、すぐにお客様に相談しています。","notes":["✅ Có trong hồ sơ: Backlog, Gantt, phase (Q2). Báo cáo tuần (CV). Giao task trực tiếp, theo dõi tiến độ (Q1).","❓ Cần xác nhận: có họp ngắn hằng ngày với team không. Báo cáo tuần gồm mục gì, dùng định dạng gì (Excel, PowerPoint, Backlog?).","Câu 「週次報告を待たないで、すぐに相談」 thể hiện 報連相 (báo cáo, liên lạc, thảo luận). Đây là điều người Nhật đánh giá cao."],"vocab":[["進捗","しんちょく","Tiến độ"],["週次報告","しゅうじほうこく","Báo cáo hằng tuần"],["課題","かだい","Vấn đề tồn đọng"],["対策","たいさく","Biện pháp đối phó"],["報連相","ほうれんそう","Báo cáo, liên lạc, thảo luận"]],"follow":[["毎日の進捗はどう確認しますか。","〔要確認〕例：毎朝、短いミーティングで確認します。"],["タスクの割り当ては、どう決めますか。","メンバーのスキルと、今のタスクの量を見て決めます〔要確認〕。大きいタスクは、小さく分けてから割り当てます。"],["進捗が遅れているのに「大丈夫です」と言われたら？","実際の成果物を見て確認します（詳細はSC04）。"]]},{"id":"T14","set":"top20","priority":"Very High","label":"本番障害への対応","q":"「本番環境で障害が起きたとき、どう対応しましたか。」","vn":"Khi có sự cố trên môi trường production, bạn đã xử lý thế nào?","eval":["Thứ tự xử lý đúng không: phạm vi ảnh hưởng → báo cáo đầu tiên → khôi phục → nguyên nhân → phòng tái phát.","Có bình tĩnh và giao tiếp tốt với khách không."],"points":["Thứ tự: 影響範囲 → 第一報 → 暫定対応（復旧）→ 原因調査・恒久対応 → 再発防止","Ưu tiên khôi phục trước khi tìm nguyên nhân gốc","Ví dụ thật (lỗi job JP1, cùng đội vận hành của khách), chi tiết 〔要確認〕","Bạn là 窓口 giữa khách và team","Thông báo lỗi Teams/メール giúp phát hiện sớm"],"short":"まず、影響の範囲を確認して、お客様にすぐ第一報を入れます。次に、ログを確認して原因を調査します。原因がわかったら、まず暫定対応で復旧して、その後、恒久対応と再発防止策を決めます。","model":"【状況】 〔時期と内容：要確認。例：2025年〇月に、JP1のジョブでエラーが起きて、データが連携されませんでした。〕\n【課題】 〔影響：要確認。例：店舗の業務に影響が出る可能性がありました。〕\n【行動】 まず、影響の範囲を確認して、お客様に第一報を入れました。次に、お客様の運用チームと一緒に、ジョブのログを確認して原因を調査しました。〔原因と対応：要確認〕\n【結果】 〔結果：要確認。例：〇時間で復旧しました。〕その後、再発防止策をお客様に報告しました。\n障害のときは、早く正確に報告することが一番大切だと考えています。","notes":["Hồ sơ ghi bạn hỗ trợ vận hành, điều tra và khôi phục sự cố, là đầu mối khi có vấn đề production. Nhưng chưa có ví dụ sự cố cụ thể [要確認]. Câu hỏi STAR cần một câu chuyện thật.","✅ Có trong hồ sơ: hỗ trợ vận hành sau go-live, điều tra và khôi phục sự cố (CV). Hỗ trợ đội vận hành của khách điều tra lỗi JP1 (Q4). Vấn đề gấp trên production đều đi qua bạn (Q9). Xây dựng thông báo lỗi qua Teams/email (Q5).","❓ Cần xác nhận: một sự cố cụ thể (khi nào, hiện tượng gì, nguyên nhân, xử lý, thời gian khôi phục, biện pháp phòng tái phát).","Thứ tự 5 bước: 影響範囲 → 第一報 → 暫定対応（復旧）→ 原因調査・恒久対応 → 再発防止. Ưu tiên khôi phục trước, tìm nguyên nhân gốc sau.","Liên kết: cơ chế thông báo lỗi bạn đã xây dựng chính là một biện pháp phát hiện sớm. Hãy nói điều này."],"vocab":[["障害","しょうがい","Sự cố"],["影響範囲","えいきょうはんい","Phạm vi ảnh hưởng"],["第一報","だいいっぽう","Báo cáo đầu tiên"],["暫定対応","ざんていたいおう","Xử lý tạm thời"],["恒久対応","こうきゅうたいおう","Xử lý triệt để"],["再発防止","さいはつぼうし","Phòng tái phát"]],"follow":[["原因が、ベトナムチームのミスだったらどうしますか。","お客様には、チームとして謝罪して報告します。チームの中では、人を責めるのではなく、仕組みで防ぐ方法を考えます（例：レビューやテストの追加）。"],["夜や休日に障害が起きたら？","〔要確認：現在の運用体制〕"],["障害を減らすために、何をしましたか。","エラーのときにTeamsとメールで通知する仕組みを作りました。早く気づくことができます。"]]},{"id":"T15","set":"top20","priority":"Very High","label":"オフショア開発の難しさ","q":"「オフショア開発で、一番難しいことは何ですか。」","vn":"Điều khó nhất trong phát triển offshore là gì?","eval":["Bạn có hiểu thực tế offshore không, hay chỉ trả lời chung chung.","Bạn đã làm gì để giải quyết khó khăn đó."],"points":["Khó nhất: truyền đạt 「書いていない期待」 của khách","Khách Nhật coi trọng chất lượng chi tiết, tính dễ dùng","Hậu quả: 「仕様どおりなのにイメージと違う」","Cách làm: giải thích 背景・目的, xác nhận 不明点 sớm, bạn đứng giữa khi khó / gấp","Không nói tiêu cực về người Việt; có thể nêu 時差2時間, văn hóa báo cáo"],"short":"一番難しいのは、仕様書に書いていない、お客様の期待を伝えることだと思います。そのため、背景や目的も一緒に説明して、不明点は早めにお客様に確認するようにしています。","model":"一番難しいのは、お客様の「書いていない期待」を、チームに正しく伝えることだと思います。\n日本のお客様は、細かい品質や使いやすさを大切にします。でも、仕様書に書いていないことは、オフショアのチームには伝わりにくいです。その結果、「仕様どおりに作ったのに、お客様のイメージと違う」ということが起きます。\nそのため、私は背景や目的も一緒に説明して、不明点は早めにお客様に確認するようにしています。また、説明が難しい内容や急ぎの問題は、私が間に入って対応しています。","notes":["Đây là câu hỏi về sự hiểu biết, không cần câu chuyện cụ thể. Nhưng nếu có ví dụ thật, hãy thêm 1 câu.","Có thể nêu thêm: chênh lệch múi giờ (2 tiếng), khác biệt văn hóa báo cáo (người Việt hay nói 「大丈夫です」 dù chưa xong). Đừng nói tiêu cực về người Việt Nam. Hãy nói như một \"đặc điểm cần quản lý\"."],"vocab":[["期待","きたい","Kỳ vọng"],["伝わる","つたわる","Được truyền đạt"],["使いやすさ","つかいやすさ","Tính dễ sử dụng"],["時差","じさ","Chênh lệch múi giờ"],["文化の違い","ぶんかのちがい","Khác biệt văn hóa"]],"follow":[["日本とベトナムの働き方の違いは何だと思いますか。","日本では、早めの報告と細かい確認が大切にされます。ベトナムでは、まず進めてから相談することが多いと思います。BrSEは、その間をつなぐ役割だと思います。"],["品質を上げるために、何をしていますか。","成果物を確認してから、お客様に報告しています。詳しくはSC10の内容です。"]]},{"id":"T16","set":"top20","priority":"Very High","label":"強み","q":"「あなたの強みは何ですか。」","vn":"Điểm mạnh của bạn là gì?","eval":["Điểm mạnh có liên quan đến công việc BrSE không.","Có bằng chứng (kết quả) không."],"points":["Điểm mạnh 1: 橋渡し giữa khách và offshore (常駐 週5日)","Bằng chứng: khách tin tưởng → DX案件 毎年4〜5件 (không nói số tiền)","Điểm mạnh 2: 課題を見つけて提案する力 (AWS serverless → 本番リリース)","Học liên tục: năm 2026 lấy 2 chứng chỉ AWS"],"short":"私の強みは、お客様とオフショアチームの橋渡しです。お客様先に常駐して、要望を聞いて整理し、ベトナムの開発チームにわかりやすく説明しています。その結果、お客様から信頼をいただき、周辺業務のDX案件を毎年4〜5件いただいています。","model":"私の強みは2つあります。\n1つ目は、お客様とオフショアチームの橋渡しです。お客様先に週5日常駐して、要望を聞いて整理し、ベトナムの開発チームにわかりやすく説明しています。本番で問題が起きたときも、すぐに間に入って対応しています。その結果、お客様から信頼をいただき、DX案件を毎年4〜5件いただいています。\n2つ目は、課題を見つけて提案する力です。お客様のデータ連携に対して、AWSのサーバーレスの仕組みを提案し、本番リリースまで担当しました。\n新しい技術の勉強も続けていて、2026年にはAWSの資格を2つ取りました。","notes":["✅ Có trong hồ sơ: thường trú 5 ngày/tuần (F3). Sự tin tưởng của khách → 4–5 dự án DX/năm (Q9). Đề xuất AWS (Q5). Năm 2026 lấy SAP và Security Specialty ✅.","Không nói số tiền (khoảng 2億円) theo quyết định F4.","Khớp mục 自己PR trong CV ✅."],"vocab":[["強み","つよみ","Điểm mạnh"],["橋渡し","はしわたし","Làm cầu nối"],["要望","ようぼう","Mong muốn, yêu cầu"],["提案力","ていあんりょく","Năng lực đề xuất"],["案件","あんけん","Dự án, vụ việc"]],"follow":[["周りの人からは、どんな人だと言われますか。","〔要確認〕例：「相談しやすい」「最後まで責任を持つ」と言われることが多いです。"],["その強みを、当社でどう活かしますか。","お客様の要望を整理して、オフショアチームにわかりやすく伝えることで、手戻りを減らしたいです。"]]},{"id":"T17","set":"top20","priority":"High","label":"実務で使ったAWSサービス","q":"「実務で使ったAWSサービスを教えてください。資格の知識とは分けて話してください。」","vn":"Hãy kể các dịch vụ AWS bạn đã dùng thực tế, tách riêng phần kiến thức học qua chứng chỉ.","eval":["Kinh nghiệm thực tế và kiến thức chứng chỉ có bị lẫn lộn không.","Mức độ sâu thực tế."],"points":["Tách rõ 実務 và 知識","実務: EventBridge, Lambda, S3, Glue (đề xuất → 本番); AWSインフラ設計・レビュー","RDS for Oracle: dự án dùng, nhưng DB移行 không phải phần của bạn","Trước đây: AppSync + S3 (歩行分析), Lambda + API Gateway + S3, CodeCommit / CodeDeploy (災害情報サイト)","VPC / bảo mật: học qua chứng chỉ và môi trường AWS cá nhân","5 chứng chỉ còn hiệu lực; SAA đã hết hạn"],"short":"実務で使ったのは、EventBridge、Lambda、S3、Glueです。データ連携の仕組みを提案して、設計から本番リリースまで担当しました。以前は、AppSyncとS3をモバイルアプリで使い、LambdaとAPI Gatewayにも、APIをデプロイしました。VPCやIAMの細かい設計は、主に資格の勉強と、個人のAWS環境で学びました。","model":"実務と知識に分けて説明します。\n実務では、今の案件で、EventBridge、Lambda、S3、Glueを使ったデータ連携を提案し、設計から本番リリースまで担当しました。また、各システムのAWSインフラ設計と、設計レビューもしています。RDS for Oracleもプロジェクトで使っていますが、DBの移行作業は私の担当ではありませんでした。\n前の会社では、歩行分析アプリで、AppSyncでデータを同期し、S3からセンサーの新しいバージョンをダウンロードしました。災害情報サイトでは、ReactのアプリをS3に、PythonのAPIをLambdaとAPI Gatewayにデプロイしました。ソースの管理とデプロイには、CodeCommitとCodeDeployを使いました。\nそれ以外の、例えばVPCのネットワーク設計や、セキュリティのサービスは、資格の勉強と、個人のAWS環境での練習で学びました。","notes":["✅ Có trong hồ sơ: tất cả dịch vụ trên đều có trong CV, kèm dự án.","Câu 「DBの移行作業は私の担当ではありませんでした」 rất quan trọng (R3).","Câu cuối thể hiện sự trung thực, đồng thời cho thấy có kiến thức rộng [知識].","❓ Cần xác nhận: trong \"thiết kế hạ tầng AWS\" của các hệ thống, bạn đã thiết kế VPC, Security Group, IAM role thực tế chưa? Nếu đã thiết kế, hãy đưa vào phần 実務."],"vocab":[["実務","じつむ","Công việc thực tế"],["知識","ちしき","Kiến thức"],["同期","どうき","Đồng bộ"],["個人の環境","こじんのかんきょう","Môi trường cá nhân"]],"follow":[["資格がたくさんありますが、実務とどうつながっていますか。","資格の勉強で、AWS全体の設計の考え方を学びました。今の案件で、サービスを選ぶときや、設計レビューのときに役に立っています。"],["Solutions Architect Associateは持っていますか。","2021年に取得しましたが、有効期限が切れています。今は上位のProfessionalを持っています。"],["個人のAWS環境では、何を作りましたか。","個人で作った資格の学習システム（Exam Practice Platform）を、Terraformで環境を作って、AWS CodeBuildで自動でデプロイしました〔構成：要確認〕。"]]},{"id":"T18","set":"top20","priority":"High","label":"PHP・Laravelの経験","q":"「PHPの経験は何年ですか。最後にコードを書いたのはいつですか。」","vn":"Bạn có bao nhiêu năm PHP? Lần cuối viết code là khi nào?","eval":["Đủ mức 基礎知識 PHP của JD không.","Có thể trao đổi kỹ thuật với team offshore và khách không."],"points":["Tổng 約2年","Magento 1・2 約1年4か月 (Magestore, POS)","Laravel 約8か月 (2022/06–2023/01, BrSE兼開発, 店頭端末 và 太陽光発電所AI保安)","Nói thật: code lần cuối 2023年1月","Hiện vẫn đọc code, trao đổi spec / 見積 với team"],"short":"PHPの経験は約2年です。Magestoreで、Magentoを約1年4か月、リッケイで、Laravelを約8か月使いました。最後にコードを書いたのは、2023年1月です。今は管理の仕事が中心ですが、コードを読んで、仕様や見積について開発チームと話すことはできます。","model":"PHPの経験は、合わせて約2年です。\n最初の会社のMagestoreで、Magento 1と2を使ったPOSシステムを、約1年4か月開発しました。オフラインでも使える機能などを担当しました。\nリッケイでは、2022年6月から2023年1月まで、Laravelで2つのWebシステムを開発しました。店舗のタブレットで使うシステムと、太陽光発電所の保安システムです。この時は、BrSEと開発の両方を担当しました。\n最後にコードを書いたのは、2023年1月です。今はBrSEの仕事が中心ですが、コードを読んで、仕様や見積について開発チームと話すことはできます。","notes":["✅ Có trong hồ sơ: PHP khoảng 2 năm (skill sheet Q20). Magento 2018/01–2019/04. Laravel 2022/06–2023/01. Code lần cuối 2023/01 (Q6).","Nói thật về khoảng trống (từ 2023 không code PHP). JD chỉ yêu cầu 基礎知識, nên điều này không phải vấn đề lớn.","❓ Cần xác nhận: trong 2 dự án Laravel, bạn đã dùng chức năng gì (Eloquent, migration, authentication, API, queue?). Nên nhớ 1–2 chức năng cụ thể đã làm.","Kiến thức PHP/Laravel cơ bản để trả lời câu hỏi tiếp theo: xem file 04."],"vocab":[["合わせて","あわせて","Tổng cộng"],["保安","ほあん","Bảo an, an toàn"],["店舗","てんぽ","Cửa hàng"],["中心","ちゅうしん","Trọng tâm"]],"follow":[["Laravelでは、どんな機能を作りましたか。","〔要確認〕"],["PHPのバージョンは何でしたか。","〔要確認〕"],["今、Laravelのコードをレビューできますか。","はい、基本的なレビューはできます。N+1の問題や、バリデーション、SQLインジェクションの対策などを確認します。"]]},{"id":"T19","set":"top20","priority":"High","label":"モバイル開発の経験","q":"「モバイル開発の経験を教えてください。」","vn":"Hãy kể về kinh nghiệm phát triển mobile.","eval":["Đủ kiến thức mobile cho dự án app ngành giải trí không.","Đã làm cả native và cross-platform không."],"points":["Tổng 約3年6か月","Native: Android Java/Kotlin (位置情報アプリ, タッチでメール), iOS Swift (歩行分析)","Cross-platform: Flutter (動画配信: chỉ layout tablet; 歩行分析 với AppSync), React Native (chat, push)","Leader お客様の5名チーム (Android, 2024)","App cá nhân trên Google Play / App Store"],"short":"モバイル開発は約3年6か月です。AndroidはJavaとKotlin、iOSはSwiftを使いました。クロスプラットフォームは、FlutterとReact Nativeの経験があります。動画配信アプリでは、Flutterでタブレット版のレイアウトを担当しました。個人でも、アプリをGoogle PlayとApp Storeに公開しています。","model":"モバイル開発は、合わせて約3年6か月です。\nネイティブでは、AndroidのJavaとKotlinの経験があります。位置情報アプリや、ICカードを使ったときに保護者に通知するアプリを開発しました。iOSのSwiftは、歩行分析アプリで使いました。\nクロスプラットフォームでは、FlutterとReact Nativeの経験があります。Flutterでは、映画やアニメを配信するアプリで、タブレット版のレイアウトを担当しました。歩行分析アプリでは、AWSのAppSyncでサーバーとデータを同期しました。React Nativeでは、チャットアプリで、プッシュ通知やグループチャットの機能を開発しました。\nまた、2024年には、Androidアプリの案件で、お客様の5名チームのリーダーも担当しました。\n個人では、数独のアプリをGoogle PlayとApp Storeに公開しています。","notes":["✅ Có trong hồ sơ: tất cả các dự án mobile (CV). Tổng thời gian khoảng 3 năm 6 tháng (tính từ thời gian dự án).","Liên kết với ngành giải trí: 新映像アプリ (phát phim, drama, anime). Nhưng phạm vi chỉ là layout bản tablet ✅. Đừng nói như thể bạn làm cả app.","Swift chỉ khoảng 5 tháng (skill sheet). Nếu bị hỏi sâu về iOS native, hãy nói thật mức độ."],"vocab":[["ネイティブ","—","Native"],["位置情報","いちじょうほう","Thông tin vị trí"],["保護者","ほごしゃ","Phụ huynh"],["公開","こうかい","Công khai, phát hành"],["配信","はいしん","Phát (video, nội dung)"]],"follow":[["動画配信アプリでは、動画の再生も担当しましたか。","いいえ、私はタブレット版のレイアウトを担当しました〔要確認〕。"],["FlutterとReact Nativeでは、どちらが好きですか。","どちらも良い点があります。案件の条件、例えばチームのスキルや必要な機能で選ぶべきだと思います（TQ14）。"],["iOSの審査で困ったことはありますか。","〔要確認：個人アプリの公開経験〕"]]},{"id":"T20","set":"top20","priority":"Very High","label":"逆質問（何か質問はありますか）","q":"「最後に、何か質問はありますか。」","vn":"Cuối cùng, bạn có câu hỏi nào không?","eval":["Mức độ quan tâm đến công việc.","Bạn có suy nghĩ về việc sẽ làm sau khi vào công ty không.","Không hỏi gì = điểm trừ."],"points":["Chuẩn bị 2–3 câu hỏi","Hỏi về team dự án (số người VN/JP), BrSE có trực tiếp làm việc với khách không","Hỏi về kỹ thuật app (native / cross), kỳ vọng 3 tháng đầu, điều kiện lên PM","Không hỏi điều đã có trong JD, không hỏi lương / nghỉ phép đầu tiên","Mở đầu lịch sự 「〜させていただいてもよろしいでしょうか」, kết thúc cảm ơn"],"short":"","model":"1. 配属予定のプロジェクトでは、ベトナム側と日本側は、それぞれ何名くらいのチームですか。\n2. お客様とのやり取りは、BrSEが直接担当しますか。それとも、PMや営業の方と一緒に担当しますか。\n3. モバイルアプリは、ネイティブとクロスプラットフォームの、どちらで開発していますか。\n4. 入社してから最初の3か月で、どんなことを期待されていますか。\n5. PMやオンサイトリーダーになるためには、どんな経験が必要ですか。\n6. 勤務場所は、御社のオフィスですか。それとも、お客様先ですか。","notes":["Không hỏi những điều đã ghi trong JD (lương tối đa, số ngày WFH). Không hỏi về lương, nghỉ phép, làm thêm giờ đầu tiên.","Nếu người phỏng vấn đã trả lời câu hỏi của bạn trong buổi phỏng vấn, hãy nói: 「〜については先ほど伺ったので、別の質問をさせてください。」"],"vocab":[["配属","はいぞく","Phân bổ (vào bộ phận, dự án)"],["勤務場所","きんむばしょ","Nơi làm việc"],["期待","きたい","Kỳ vọng"],["伺う","うかがう","Nghe, hỏi (khiêm nhường)"]],"follow":[]},{"id":"TQ01","set":"tech","priority":"Very High","label":"EC2とLambdaの違い・Lambdaの制限","q":"「EC2とLambdaの違いと、使い分けを教えてください。Lambdaの制限は何ですか。」","vn":"EC2 khác Lambda thế nào, khi nào dùng cái nào? Lambda có giới hạn gì?","eval":["Hiểu bản chất serverless. Biết giới hạn khi thiết kế."],"points":["EC2 = 仮想サーバー, tự quản lý OS / パッチ; hợp với xử lý chạy lâu","Lambda = serverless, chạy khi có イベント, 従量課金","Giới hạn: tối đa 15分, コールドスタート, 同時実行数","Xử lý > 15 phút: Glue / ECS Fargate / Step Functions","Liên kết kinh nghiệm thực tế (データ連携)"],"short":"EC2は仮想サーバーで、OSの管理は自分で行います。Lambdaはサーバーレスで、イベントが来たときだけコードが動き、使った分だけ料金がかかります。ただ、Lambdaは1回の実行が最大15分という制限があります。","model":"EC2は仮想サーバーです。OSの管理やパッチの適用は、自分で行います。長い時間動く処理や、細かい設定が必要なシステムに向いています。\nLambdaはサーバーレスで、イベントが来たときだけコードが動きます。サーバーの管理は不要で、使った分だけ料金がかかります。短い処理や、イベントで動く処理に向いています。\nLambdaの制限は、1回の実行が最大15分であること、最初の実行が遅くなるコールドスタートがあること、同時に実行できる数に上限があることです。\n私の案件では、データ連携の処理で、Lambdaを使いました〔Lambdaの役割：要確認〕。","notes":["Cách trả lời: so sánh (quản lý / tính phí / phù hợp với gì) → giới hạn → kinh nghiệm của bạn. Câu cuối biến kiến thức thành kinh nghiệm [実務]."],"vocab":[["仮想サーバー","かそうサーバー","Server ảo"],["適用","てきよう","Áp dụng"],["向いている","むいている","Phù hợp"],["上限","じょうげん","Giới hạn trên"]],"follow":[["15分を超える処理はどうしますか。","Glueや、ECSのFargateを使います。処理を分けて、Step Functionsでつなぐ方法もあります。"],["LambdaからRDSに接続するときの注意点は？","同時に多くの接続が作られるので、RDS Proxyを使います。"],["コールドスタートの対策は？","プロビジョニングされた同時実行を使います。パッケージを小さくすることも大切です。"]]},{"id":"TQ02","set":"tech","priority":"High","label":"サーバーレスのメリット・デメリット","q":"「サーバーレスのメリットとデメリットを教えてください。」","vn":"Ưu và nhược điểm của serverless.","eval":["Kiến thức serverless (mục 歓迎). Có nhìn được cả hai mặt không."],"points":["Ưu: không quản lý server, tự scale, 従量課金","Nhược: giới hạn thời gian chạy, コールドスタート","Nhược: khó nhìn toàn bộ luồng khi nhiều dịch vụ","Tải cao liên tục có thể đắt hơn EC2","Cách khắc phục từ kinh nghiệm: thông báo lỗi Teams / メール"],"short":"メリットは、サーバーの管理が不要で、自動でスケールし、使った分だけ料金がかかることです。デメリットは、実行時間の制限やコールドスタートがあることと、処理の流れ全体が見えにくくなることです。","model":"メリットは3つあります。サーバーの管理が不要なこと、アクセスに合わせて自動でスケールすること、使った分だけ料金がかかることです。\nデメリットは、Lambdaの15分のような実行時間の制限や、コールドスタートがあることです。また、サービスが多くなると、処理の流れ全体が見えにくくなります。\nそのため、私の案件では、ジョブのエラーをTeamsとメールで通知して、すぐに気づけるようにしました。","notes":["Nói 3 ưu + 2–3 nhược. Đưa cách khắc phục nhược điểm bằng kinh nghiệm thực tế (thông báo lỗi) [実務]. Bổ sung nếu bị hỏi: khi tải lớn liên tục có thể đắt hơn EC2, vendor lock-in."],"vocab":[["不要","ふよう","Không cần"],["見えにくい","みえにくい","Khó nhìn thấy"],["気づく","きづく","Nhận ra"]],"follow":[["サーバーレスが向いていないのは、どんなケースですか。","ずっと高い負荷が続く処理や、長い時間かかる処理です。その場合は、EC2やECSのほうが安いこともあります。"]]},{"id":"TQ03","set":"tech","priority":"High","label":"EventBridgeとイベント駆動","q":"「EventBridgeとは何ですか。なぜ使いましたか。」","vn":"EventBridge là gì, vì sao bạn dùng?","eval":["Có hiểu dịch vụ mình đã đề xuất không (độ tin cậy của kinh nghiệm)."],"points":["EventBridge nhận イベント, dùng ルール chuyển đến ターゲット (Lambda, SNS...)","Có thể chạy theo スケジュール","Event-driven → 疎結合","Vai trò thật trong luồng của bạn 〔要確認〕","Retry / DLQ khi lỗi"],"short":"EventBridgeは、イベントを受け取って、ルールに合うイベントを、Lambdaなどのターゲットに送るサービスです。スケジュールで処理を動かすこともできます。私の案件では、データ連携の処理を動かすきっかけとして使いました〔要確認〕。","model":"EventBridgeは、AWSのサービスやアプリから来るイベントを受け取って、ルールに合うものを、LambdaやSNSなどのターゲットに送るサービスです。決まった時間に処理を動かすこともできます。\nイベント駆動にすると、システム同士が疎結合になるので、片方を変えても、もう片方への影響が少なくなります。\n私の案件では、〔役割：要確認。例：決まった時間にデータ連携を始めるため〕と、ジョブが失敗したことを検知して通知するために使いました〔要確認〕。","notes":["❓ Hãy xác nhận vai trò thực tế của EventBridge trong luồng của bạn (chạy theo lịch, bắt sự kiện S3, hay bắt lỗi Glue)."],"vocab":[["ルール","—","Quy tắc"],["ターゲット","—","Đích"],["片方","かたほう","Một bên"],["検知","けんち","Phát hiện"]],"follow":[["JP1のスケジュールと何が違いますか。","JP1はサーバーに入れて使うツールです。EventBridgeはサーバーレスなので、サーバーの管理が不要です。"],["イベントが失敗したらどうなりますか。","EventBridgeは再試行します。それでも失敗したイベントは、DLQに送ることができます。"]]},{"id":"TQ04","set":"tech","priority":"High","label":"VPC・サブネット・セキュリティグループ","q":"「VPC、サブネット、セキュリティグループについて説明してください。」","vn":"Giải thích VPC, subnet, security group.","eval":["Kiến thức cơ bản của thiết kế hạ tầng."],"points":["VPC = mạng riêng trên AWS","Subnet nằm trong 1 AZ; public (có route đến IGW) / private (đặt DB)","Security Group: theo instance, chỉ allow, ステートフル","Network ACL: theo subnet, allow + deny, ステートレス","Private ra internet qua NAT Gateway; S3 dùng VPC endpoint"],"short":"VPCは、AWSの中の自分専用のネットワークです。サブネットは、VPCを分けたもので、インターネットに出られるパブリックサブネットと、出られないプライベートサブネットがあります。セキュリティグループは、サーバーごとのファイアウォールです。","model":"VPCは、AWSの中の自分専用のネットワークです。\nサブネットはVPCを分けたもので、1つのAZの中に作ります。インターネットゲートウェイへの経路があるのがパブリックサブネット、ないのがプライベートサブネットです。データベースは、プライベートサブネットに置きます。\nセキュリティグループは、インスタンスごとのファイアウォールです。許可のルールだけを書きます。ステートフルなので、戻りの通信は自動で許可されます。\nネットワークACLはサブネットごとで、許可と拒否を書けます。ステートレスなので、戻りの通信も許可する必要があります。","notes":["[知識]. ❓ Nếu khi thiết kế hạ tầng bạn đã thiết kế VPC / SG, hãy thêm 1 câu kinh nghiệm thực tế."],"vocab":[["専用","せんよう","Dành riêng"],["許可／拒否","きょか／きょひ","Cho phép / từ chối"],["戻りの通信","もどりのつうしん","Kết nối chiều về"]],"follow":[["プライベートサブネットからインターネットに出るには？","パブリックサブネットにNATゲートウェイを置きます。S3だけなら、VPCエンドポイントを使うと安くなります。"],["オンプレとAWSをつなぐ方法は？","インターネット経由のSite-to-Site VPNと、専用線のDirect Connectがあります。"]]},{"id":"TQ05","set":"tech","priority":"High","label":"IAMロールと最小権限","q":"「IAMユーザーとIAMロールの違いは何ですか。最小権限とは何ですか。」","vn":"IAM user khác IAM role? Least privilege là gì?","eval":["Kiến thức bảo mật cơ bản (bạn có Security Specialty)."],"points":["IAM user: thông tin xác thực dài hạn","IAM role: thông tin tạm thời (STS), an toàn hơn; dùng cho Lambda / EC2","最小権限 + ví dụ cụ thể (Lambda chỉ đọc 1 bucket)","Không ghi access key trong code; mật khẩu trong Secrets Manager","Deny rõ ràng luôn được ưu tiên"],"short":"IAMユーザーは、長く使う認証情報を持ちます。IAMロールは、一時的な認証情報を使うので、より安全です。LambdaやEC2には、ロールで権限を与えます。最小権限は、必要な権限だけを与えることです。","model":"IAMユーザーは、人やアプリのためのアカウントで、パスワードやアクセスキーなど、長く使う認証情報を持ちます。\nIAMロールは、一時的な認証情報を使います。期限があるので、ユーザーのアクセスキーより安全です。LambdaやEC2がAWSのサービスを使うときは、ロールで権限を与えます。\n最小権限は、仕事に必要な権限だけを与えることです。例えば、S3のファイルを読むだけのLambdaには、そのバケットの読み取り権限だけを与えます。\nまた、アクセスキーをコードに書かないこと、パスワードはSecrets Managerで管理することも大切です。","notes":["[知識]. Ví dụ Lambda dễ liên kết với kinh nghiệm thực tế."],"vocab":[["権限を与える","けんげんをあたえる","Cấp quyền"],["期限","きげん","Hạn"],["読み取り","よみとり","Đọc"]],"follow":[["ポリシーで許可と拒否がぶつかったら？","明示的な拒否が優先されます。"],["別のAWSアカウントのリソースを使うには？","相手のアカウントにロールを作って、そのロールを引き受けます（AssumeRole）。"]]},{"id":"TQ06","set":"tech","priority":"High","label":"RDSのマルチAZ・リードレプリカ・バックアップ","q":"「RDSのマルチAZとリードレプリカの違いは何ですか。バックアップはどうなっていますか。」","vn":"Multi-AZ khác read replica? Backup thế nào?","eval":["Kiến thức RDS (CV có RDS for Oracle)."],"points":["マルチAZ: high availability, standby đồng bộ ở AZ khác, failover tự động, không dùng để đọc","リードレプリカ: bất đồng bộ, dùng để đọc, có thể 昇格","Oracle: read replica có điều kiện license","Backup tự động tối đa 35日, khôi phục về thời điểm bất kỳ; snapshot thủ công giữ đến khi xóa"],"short":"マルチAZは、高可用性のための機能です。別のAZに同期でスタンバイを作り、障害のときに自動で切り替わります。リードレプリカは、読み取りの負荷を分けるための機能で、非同期でコピーします。","model":"マルチAZは、高可用性のための機能です。別のAZに、同期でスタンバイを作ります。プライマリに障害があると、自動でスタンバイに切り替わります。普通の構成では、スタンバイは読み取りに使えません。\nリードレプリカは、読み取りの負荷を分けるための機能です。非同期でコピーするので、少し遅れることがあります。必要なら、プライマリに昇格できます。Oracleの場合は、ライセンスの条件があります。\nバックアップは、自動バックアップで最大35日間保存できて、その期間の好きな時点に戻せます。手動のスナップショットは、削除するまで残ります。","notes":["[知識]. Nếu bị hỏi \"dự án của bạn có dùng Multi-AZ không\" → [要確認]. Hãy chú ý: việc chuyển MDM là phần của cả dự án."],"vocab":[["昇格","しょうかく","Nâng cấp (thành DB chính)"],["時点","じてん","Thời điểm"],["削除","さくじょ","Xóa"]],"follow":[["RPOとRTOとは？","RPOは、どの時点までのデータを戻せるか、RTOは、どのくらいの時間で復旧するかの目標です。"],["別のリージョンに備えるには？","スナップショットを別のリージョンにコピーするか、クロスリージョンのリードレプリカを使います。"]]},{"id":"TQ07","set":"tech","priority":"High","label":"CloudWatchとCloudTrailの違い","q":"「CloudWatchとCloudTrailの違いは何ですか。」","vn":"CloudWatch khác CloudTrail thế nào?","eval":["Kiến thức giám sát và kiểm toán, liên quan đến điều tra sự cố."],"points":["CloudWatch: giám sát trạng thái (メトリクス, ログ, アラーム → SNS)","CloudTrail: ghi ai, khi nào, gọi API nào (監査)","Khi sự cố: xem CloudWatch trước, nghi thay đổi cấu hình thì xem CloudTrail","Đặt thời gian lưu log (chi phí)"],"short":"CloudWatchは、システムの状態を監視するサービスです。メトリクスやログを見て、アラームを設定できます。CloudTrailは、誰が、いつ、どのAPIを使ったかを記録するサービスです。","model":"CloudWatchは、システムの状態を監視するサービスです。CPUやエラーの数などのメトリクスや、アプリのログを確認できます。閾値を超えたら、アラームでSNSに通知できます。\nCloudTrailは、誰が、いつ、どのAPIを使ったかを記録するサービスです。設定を変えた人を調べるときや、監査のときに使います。\n障害のときは、まずCloudWatchのログとメトリクスで何が起きたかを確認して、設定の変更が原因かもしれないときは、CloudTrailで確認します。","notes":["Câu cuối cho thấy bạn biết dùng cả hai trong quy trình điều tra sự cố. Đây là điểm ăn tiền."],"vocab":[["状態","じょうたい","Trạng thái"],["記録","きろく","Ghi lại"],["超える","こえる","Vượt quá"]],"follow":[["ログをたくさん保存すると、何が問題ですか。","コストが上がります。保存期間を決めて、古いログはS3に移します。"]]},{"id":"TQ08","set":"tech","priority":"Very High","label":"オンプレからAWSへの移行の進め方","q":"「オンプレミスからAWSへの移行は、どんな手順で進めますか。」","vn":"Các bước chuyển từ on-premise lên AWS.","eval":["Công việc của JD (hỗ trợ AWS migration). Có hiểu toàn bộ quy trình không."],"points":["5 bước: 現状調査 → 移行方針 → AWS構成設計・移行計画 → テスト・リハーサル → 本番切替・監視","移行方針 theo từng hệ thống (7R: rehost / replatform / refactor...)","Có 手順書 và kế hoạch 切り戻し","Kinh nghiệm của bạn: hệ thống EXE/Excel → cloud; ヒアリング, 見積・提案, 設計・レビュー, 判定会","Quan trọng nhất: khảo sát hiện trạng (liên kết / job ẩn)"],"short":"まず、今のシステムを調査して、システムごとに移行の方針を決めます。次に、AWSの構成を設計して、移行の手順と切り戻しの計画を作ります。テストとリハーサルをしてから、本番を切り替えて、その後は監視をします。","model":"大きく5つのステップで進めます。\n1つ目は、現状の調査です。サーバー、データ、他のシステムとの連携を確認します。\n2つ目は、移行の方針を決めることです。そのまま移すか、マネージドサービスに変えるか、作り直すかを、システムごとに決めます。\n3つ目は、AWSの構成の設計と、移行の計画です。手順書と切り戻しの計画も作ります。\n4つ目は、テストとリハーサルです。\n5つ目は、本番の切り替えと、その後の監視です。\n今の案件では、EXEやExcelで運用していたシステムをクラウドに移行しました。私は、ヒアリング、見積と提案、AWSインフラ設計とレビュー、リリース判定会での説明を担当しました。","notes":["Kiến thức (5 bước) + kinh nghiệm (phạm vi bạn đã làm). Nếu được hỏi 7R, hãy giải thích bằng bảng ở 2.8. Chuyển MDM lên RDS for Oracle là ví dụ của Replatform."],"vocab":[["手順書","てじゅんしょ","Tài liệu quy trình"],["作り直す","つくりなおす","Làm lại"],["方針","ほうしん","Phương châm, chiến lược"]],"follow":[["移行で一番大切なことは何ですか。","現状の調査だと思います。見えていない連携やジョブがあると、移行の後に問題になります。"],["7Rとは何ですか。","移行の方針の種類です。例えば、そのまま移すリホスト、マネージドサービスに変えるリプラットフォーム、作り直すリファクタなどがあります。"]]},{"id":"TQ09","set":"tech","priority":"High","label":"Oracleの移行方法・データ確認・切り戻し","q":"「OracleのDBをRDS for Oracleに移行する方法を教えてください。データの整合性と、切り戻しはどうしますか。」","vn":"Cách chuyển DB Oracle lên RDS for Oracle? Kiểm tra tính nhất quán dữ liệu và rollback thế nào?","eval":["Kiến thức DB migration. Có tách thực tế và kiến thức không (điều này quan trọng nhất)."],"points":["Câu đầu: DB移行 của MDM là プロジェクト全体, không phải phần của bạn → trả lời bằng 知識","Oracle Data Pump: đơn giản, nhưng dữ liệu lớn thì 停止時間 dài","AWS DMS: copy toàn bộ rồi 差分同期 → 停止時間 ngắn","整合性: so sánh 件数, 合計金額, chức năng validation của DMS","切り戻し: giữ DB cũ, quyết định điều kiện và thủ tục trước khi cutover"],"short":"MDMのDB移行は、プロジェクト全体の作業で、私は担当していません。知識としては、Oracle Data Pumpでエクスポートとインポートをする方法と、AWS DMSで全体をコピーしてから、差分を同期する方法があります。","model":"まず、MDMのDB移行は、プロジェクト全体の作業で、私の担当ではありませんでした。知識として説明します。\n方法は主に2つあります。1つ目は、Oracle Data Pumpでエクスポートして、RDSにインポートする方法です。シンプルですが、データが大きいと停止時間が長くなります。2つ目は、AWS DMSで全体をコピーしてから、変更の差分を同期する方法です。停止時間を短くできます。\nデータの整合性は、テーブルごとの件数や、金額の合計を比べて確認します。DMSにもデータ検証の機能があります。\n切り戻しのために、古いDBはしばらく残しておきます。どんな問題が起きたら戻すかという条件と、戻す手順を、切替の前に決めておきます。","notes":["Câu đầu tiên rất quan trọng (tách phạm vi). Sau đó chỉ trả lời bằng kiến thức [知識].","Oracle → RDS for Oracle là migration cùng loại DB, nên không cần đổi schema (không cần SCT). RMAN không dùng được với RDS thông thường (chỉ RDS Custom).","DMS full load + CDC: cần bật supplemental logging ở DB nguồn."],"vocab":[["整合性","せいごうせい","Tính nhất quán"],["差分","さぶん","Phần chênh lệch"],["件数","けんすう","Số bản ghi"],["合計","ごうけい","Tổng"],["停止時間","ていしじかん","Thời gian dừng"]],"follow":[["担当していないのに、なぜ知っていますか。","資格の勉強と、プロジェクトのメンバーから話を聞いて学びました〔要確認〕。"],["停止時間を短くするには？","DMSで差分を同期して、最後の切替だけ短い時間で行います。リハーサルで時間を測ることも大切です。"]]},{"id":"TQ10","set":"tech","priority":"High","label":"MVCとLaravelのリクエストの流れ","q":"「MVCとは何ですか。Laravelでリクエストが処理される流れを説明してください。」","vn":"MVC là gì? Giải thích luồng xử lý request trong Laravel.","eval":["Kiến thức PHP cơ bản nhất. Bạn có thực sự đã dùng Laravel không."],"points":["MVC: Model (dữ liệu, logic), View (hiển thị), Controller (nhận request, nối Model và View)","Ưu điểm: tách vai trò, dễ bảo trì","Luồng Laravel: index.php → middleware → routing → controller → Eloquent model → Blade / JSON","Kinh nghiệm thật: 2 dự án Laravel","Controller lớn → tách Service class"],"short":"MVCは、Model、View、Controllerに役割を分ける設計です。Laravelでは、リクエストが来ると、ルーティングでコントローラーが決まり、ミドルウェアでログインなどをチェックします。コントローラーがモデルでデータを取得して、ビューやJSONを返します。","model":"MVCは、役割を3つに分ける設計です。Modelはデータと業務のロジック、Viewは画面の表示、Controllerはリクエストを受けて、ModelとViewをつなぐ役割です。役割が分かれているので、保守しやすくなります。\nLaravelでは、まずpublicのindex.phpがリクエストを受けて、アプリを起動します。次に、ミドルウェアで、ログインやCSRFトークンなどをチェックします。ルーティングで、どのコントローラーを使うかが決まります。コントローラーは、Eloquentのモデルでデータを取得して、BladeのビューやJSONを返します。\n私は、店頭端末システムと太陽光発電所の保安システムで、Laravelを使いました。","notes":["Đi theo thứ tự luồng: index.php → middleware → routing → controller → model → view / JSON. Câu cuối liên kết với kinh nghiệm [実務]. ❓ Nếu nhớ chức năng cụ thể đã làm, hãy thêm vào."],"vocab":[["役割を分ける","やくわりをわける","Chia vai trò"],["保守","ほしゅ","Bảo trì"],["取得","しゅとく","Lấy (dữ liệu)"]],"follow":[["コントローラーが大きくなったら？","業務のロジックを、サービスクラスに分けます。"],["web.phpとapi.phpの違いは？","web.phpは画面のためで、セッションやCSRFのチェックがあります。api.phpはAPIのためで、ステートレスです。"]]},{"id":"TQ11","set":"tech","priority":"High","label":"N+1問題とインデックス","q":"「N+1問題とは何ですか。インデックスについても教えてください。」","vn":"Vấn đề N+1 là gì? Giải thích về index.","eval":["Có nhận ra vấn đề hiệu năng hay gặp khi review code offshore không."],"points":["N+1: ví dụ 100 đơn hàng → 101 query","Khắc phục: with() (Eager Loading)","Index = mục lục, tăng tốc WHERE / JOIN / ORDER BY","Nhược: INSERT / UPDATE chậm hơn, tốn dung lượng","Không dùng được khi có hàm trên cột / LIKE không khớp phần đầu; kiểm tra bằng EXPLAIN","Góc nhìn BrSE: điểm kiểm tra khi review sản phẩm offshore"],"short":"N+1問題は、一覧を取得したあと、ループの中で関連するデータを1件ずつ取得するので、SQLがたくさん実行される問題です。Laravelでは、withでまとめて取得します。インデックスは、本の目次のようなもので、検索を速くします。ただ、登録や更新は少し遅くなります。","model":"N+1問題は、例えば注文を100件取得したあと、ループの中でお客様の情報を1件ずつ取得すると、SQLが101回実行される問題です。Laravelでは、withを使って、関連するデータをまとめて取得します。これをEager Loadingと言います。\nインデックスは、本の目次のようなもので、WHEREやJOINの検索を速くします。ただ、データの登録や更新は少し遅くなり、容量も使います。また、列に関数を使ったり、前方一致ではないLIKEを使ったりすると、インデックスが使われません。EXPLAINで確認できます。\nオフショアの成果物を確認するときも、N+1と、インデックスがあるかは、よく見るポイントです。","notes":["Dùng ví dụ con số (100 đơn hàng → 101 query) giúp dễ hiểu. Câu cuối liên kết với vai trò BrSE."],"vocab":[["一覧","いちらん","Danh sách"],["関連する","かんれんする","Liên quan"],["目次","もくじ","Mục lục"],["前方一致","ぜんぽういっち","Khớp phần đầu chuỗi"]],"follow":[["複合インデックスで気をつけることは？","列の順番です。左の列から使わないと、インデックスが使われません。"],["インデックスをたくさん作ってもいいですか。","よくないです。更新が遅くなるので、よく検索する列だけに作ります。"]]},{"id":"TQ12","set":"tech","priority":"High","label":"SQLインジェクション・XSS・CSRFの対策","q":"「SQLインジェクション、XSS、CSRFとは何ですか。対策を教えてください。」","vn":"SQL injection, XSS, CSRF là gì? Cách chống?","eval":["Kiến thức bảo mật web cơ bản. Khách Nhật rất coi trọng bảo mật."],"points":["SQLインジェクション: chống bằng プレースホルダー / binding; cẩn thận DB::raw","XSS: escape khi output (Blade {{ }})","CSRF: CSRF token (@csrf)","Mỗi loại: là tấn công gì → chống thế nào → Laravel làm gì","(Thêm) kiểm tra quyền bằng Policy, hash mật khẩu"],"short":"SQLインジェクションは、入力にSQLを入れてデータベースを操作する攻撃で、プレースホルダーで防ぎます。XSSは、画面にスクリプトを入れる攻撃で、出力のときにエスケープします。CSRFは、ログインの状態を悪用して、意図しないリクエストを送る攻撃で、CSRFトークンで防ぎます。","model":"1つ目のSQLインジェクションは、入力の値にSQLを入れて、データベースを不正に操作する攻撃です。プレースホルダーを使って防ぎます。LaravelのEloquentやクエリビルダーは、自動でバインドしてくれますが、DB::rawに入力の値をそのまま入れないように注意します。\n2つ目のXSSは、画面にスクリプトを入れて、他のユーザーのブラウザで実行させる攻撃です。出力のときにエスケープして防ぎます。Bladeの二重の波かっこは、自動でエスケープします。\n3つ目のCSRFは、ログインしているユーザーに、意図しないリクエストを送らせる攻撃です。CSRFトークンで防ぎます。Laravelでは、フォームに@csrfを書きます。","notes":["Cấu trúc mỗi loại: \"là tấn công gì → chống thế nào → trong Laravel thì làm gì\". Nếu bị hỏi thêm, có thể nói về lỗi phân quyền (đổi ID để xem dữ liệu người khác) và OWASP Top 10."],"vocab":[["攻撃","こうげき","Tấn công"],["不正に","ふせいに","Trái phép"],["悪用","あくよう","Lạm dụng"],["意図しない","いとしない","Ngoài ý muốn"]],"follow":[["他に気をつける脆弱性は？","権限のチェックです。URLのIDを変えるだけで、他の人のデータが見えないように、ポリシーで確認します。"],["パスワードはどう保存しますか。","ハッシュにして保存します。Laravelでは、Hashを使います。"]]},{"id":"TQ13","set":"tech","priority":"High","label":"REST APIの設計とアプリの認証","q":"「REST APIを設計するとき、気をつけることは何ですか。モバイルアプリの認証はどうしますか。」","vn":"Lưu ý khi thiết kế REST API? Xác thực cho app mobile thế nào?","eval":["Dự án app mobile luôn cần API. Kiến thức cần cho thiết kế spec."],"points":["URL = tên resource, thao tác bằng HTTP method","Thống nhất status code và định dạng lỗi; version, phân trang","OpenAPI viết trước → team app và server làm song song, giảm hiểu sai (góc nhìn BrSE)","Xác thực: access token + refresh token, gửi trong header Authorization","Lưu token trong Keychain (iOS) / Keystore (Android)"],"short":"URLはリソースの名前にして、操作はHTTPメソッドで分けます。ステータスコードとエラーの形式もそろえます。認証は、ログインのあとにトークンを発行して、アプリはそのトークンをヘッダーに付けて送ります。","model":"REST APIでは、URLをリソースの名前にして、取得はGET、登録はPOSTのように、操作をHTTPメソッドで分けます。ステータスコードとエラーの形式をそろえることも大切です。また、APIのバージョンや、一覧のページングも、最初に決めておきます。\nオフショア開発では、OpenAPIでAPIの仕様書を先に作ると、アプリのチームとサーバーのチームが、同時に開発できて、誤解も減ります。\nモバイルアプリの認証は、ログインのあとに、サーバーがアクセストークンとリフレッシュトークンを発行します。アプリは、アクセストークンをヘッダーに付けて、APIを呼びます。トークンは、iOSならKeychain、AndroidならKeystoreに安全に保存します。","notes":["Đoạn giữa (OpenAPI giúp làm song song và giảm hiểu sai) là góc nhìn BrSE. Đây là điểm khác biệt so với một dev thông thường."],"vocab":[["そろえる","—","Thống nhất"],["仕様書","しようしょ","Tài liệu spec"],["同時に","どうじに","Đồng thời"],["安全に","あんぜんに","An toàn"]],"follow":[["401と403の違いは？","401は、認証されていないときです。403は、認証はされているけど、権限がないときです。"],["トークンの期限が切れたら？","リフレッシュトークンで、新しいアクセストークンを取得します。リフレッシュトークンも切れたら、もう一度ログインしてもらいます。"],["GETとPOSTの違いは？","GETはデータの取得で、何回実行しても結果が同じです。POSTはデータの登録で、実行するたびに新しいデータが作られます。"]]},{"id":"TQ14","set":"tech","priority":"High","label":"ネイティブとクロスプラットフォームの違い","q":"「ネイティブとクロスプラットフォームの違いと、どう選ぶかを教えてください。」","vn":"Native khác cross-platform thế nào, chọn ra sao?","eval":["Có thể tư vấn lựa chọn công nghệ cho khách không. Bạn đã làm cả hai loại."],"points":["Native: hiệu năng cao nhất, dùng chức năng máy dễ, nhưng 2 codebase tốn chi phí","Cross-platform: 1 codebase, nhanh, rẻ; cần plugin, xử lý rất nặng có thể kém hơn","Tiêu chí chọn: hiệu năng, chức năng máy, kỹ năng team, ngân sách / lịch","Kinh nghiệm cả hai: Java / Kotlin / Swift và Flutter / React Native"],"short":"ネイティブは、SwiftやKotlinでOSごとに開発するので、性能が高く、端末の機能も使いやすいです。クロスプラットフォームは、FlutterやReact Nativeで1つのコードから両方のアプリを作れるので、早く、安く開発できます。性能の要件、使う端末の機能、チームのスキル、予算で選びます。","model":"ネイティブは、iOSはSwift、AndroidはKotlinで、OSごとに開発します。性能が一番高く、カメラやBLEなどの端末の機能も使いやすいです。でも、コードが2つになるので、コストと時間がかかります。\nクロスプラットフォームは、FlutterやReact Nativeで、1つのコードから両方のアプリを作れます。早く、安く開発できます。ただ、端末の特別な機能はプラグインが必要で、とても重い処理では、ネイティブに負けることがあります。\n選ぶときは、性能の要件、使う端末の機能、チームのスキル、予算とスケジュールで決めます。\n私は、ネイティブではJavaとKotlin、Swift、クロスプラットフォームではFlutterとReact Nativeの経験があります。","notes":["So sánh → tiêu chí chọn → kinh nghiệm của bạn. Nếu bị hỏi \"app ngành giải trí nên chọn gì\", hãy nói 「要件によります」 kèm tiêu chí (DRM, chất lượng phát video, ngân sách) [知識]."],"vocab":[["性能","せいのう","Hiệu năng"],["予算","よさん","Ngân sách"],["負ける","まける","Thua"]],"follow":[["FlutterとReact Nativeの違いは？","Flutterは、Dartで書いて、自分のエンジンで画面を描くので、両方のOSで同じ見た目になります。React Nativeは、JavaScriptで書いて、OSの部品を使います。Webのエンジニアには、React Nativeのほうが入りやすいです。"],["新しい案件ならどちらを勧めますか。","要件によります。例えば、予算が限られていて、両方のOSを早く出したい場合は、Flutterを勧めます。"]]},{"id":"TQ15","set":"tech","priority":"Medium","label":"プッシュ通知の仕組み","q":"「プッシュ通知の仕組みを説明してください。」","vn":"Giải thích cơ chế push notification.","eval":["Có hiểu luồng hệ thống không. Có kinh nghiệm thực tế không."],"points":["Xin quyền thông báo → OS cấp device token (APNs / FCM)","App đăng ký token lên server","Server gửi qua APNs / FCM → máy hiển thị thông báo","Token có thể thay đổi; Android 13 trở lên cần quyền","Kinh nghiệm: push trong app chat React Native"],"short":"アプリが通知の許可をもらうと、OSがデバイストークンを発行します。アプリは、そのトークンをサーバーに登録します。サーバーは、iOSならAPNs、AndroidならFCMにメッセージを送り、端末に通知が表示されます。","model":"まず、アプリがユーザーに、通知の許可をお願いします。許可されると、iOSはAPNs、AndroidはFCMから、デバイストークンが発行されます。\nアプリは、そのトークンをサーバーに登録します。通知を送るときは、サーバーがAPNsやFCMにメッセージを送り、端末に通知が表示されます。\n注意点は、トークンが変わることがあるので、サーバーの情報を更新することです。また、Android 13からは、通知の許可が必要になりました。\n私は、React Nativeのチャットアプリで、新しいメッセージが届いたときのプッシュ通知を開発しました〔使ったサービス：要確認〕。","notes":["✅ App chat có chức năng hiển thị push notification khi có tin nhắn mới (CV). ❓ Đã dùng dịch vụ gì (Firebase? SNS?) [要確認]."],"vocab":[["許可","きょか","Cho phép"],["登録","とうろく","Đăng ký"],["届く","とどく","Đến, được gửi đến"]],"follow":[["通知が届かないとき、何を確認しますか。","ユーザーが通知を許可しているか、トークンが正しく登録されているか、サーバーからの送信でエラーが出ていないかを確認します。"],["AWSで通知を送るなら？","Amazon SNSのモバイルプッシュで、APNsやFCMに送ることができます。"]]},{"id":"SC01","set":"scenario","priority":"Very High","label":"開発者が期限に間に合わない","q":"「開発者が、期限までにタスクを終わらせられないとわかりました。どうしますか。」","vn":"Bạn biết một developer sẽ không hoàn thành task trước hạn. Bạn làm gì?","eval":["Có tìm nguyên nhân trước không (không trách ngay).","Có phương án cụ thể không.","Có báo cáo khách sớm và đúng lúc không."],"points":["Hỏi lý do chậm và thời gian còn cần (không trách ngay)","Kiểm tra ảnh hưởng đến lịch tổng thể / release","対策: chia task, nhờ người hỗ trợ, đổi ưu tiên, hỏi ngay điểm spec chưa rõ","Báo sớm 上司 và khách, kèm phương án (không đợi báo cáo tuần)","再発防止: xem lại cách 見積, theo dõi tiến độ hằng ngày"],"short":"まず、遅れの理由と、あとどのくらいかかるかを、本人に確認します。そのうえで、タスクを分ける、他のメンバーに手伝ってもらう、優先順位を変えるなどの対策を考えます。お客様への影響がある場合は、早めに報告して、対策の案と一緒に相談します。","model":"4つのステップで対応します。\n1つ目は、事実の確認です。仕様がわからないのか、技術的に難しいのか、見積が少なかったのか、理由を本人に聞きます。\n2つ目は、影響の確認です。そのタスクが遅れると、全体のスケジュールやリリースに影響があるかを確認します。\n3つ目は、対策です。タスクを分けて他のメンバーと一緒に進める、仕様の不明点をすぐにお客様に確認する、優先順位の低いタスクを後にする、などを考えます。\n4つ目は、報告です。リリースに影響がある場合は、週次報告を待たないで、上司とお客様に早めに報告します。そのとき、対策の案も一緒に出します。\nその後、見積の方法や、毎日の進捗確認を見直して、同じことが起きないようにします。","notes":["Thứ tự: sự thật → ảnh hưởng → biện pháp → báo cáo → phòng tái phát. Câu 「週次報告を待たないで、早めに」 là 報連相, điều người Nhật coi trọng nhất. Khi báo cáo, luôn kèm phương án."],"vocab":[["間に合う","まにあう","Kịp"],["事実","じじつ","Sự thật"],["手伝う","てつだう","Giúp đỡ"],["見直す","みなおす","Xem xét lại"]],"follow":[["メンバーを増やせない場合は？","優先順位をお客様と相談して、大事な機能から先にリリースする案を出します。"],["本人のスキルが足りない場合は？","経験のあるメンバーとペアにして進めます。次からは、スキルに合ったタスクを割り当てます。"]]},{"id":"SC02","set":"scenario","priority":"Very High","label":"開発中にお客様が要件を変えた","q":"「開発の途中で、お客様が要件を変えたいと言いました。どうしますか。」","vn":"Đang phát triển thì khách muốn đổi yêu cầu. Bạn làm gì?","eval":["Có nhận lời ngay không (nguy hiểm).","Có phân tích ảnh hưởng và thỏa thuận chính thức không.","Có giữ được quan hệ với khách không."],"points":["Không nhận lời ngay; xác nhận nội dung và lý do thay đổi","Cùng team phân tích ảnh hưởng: 工数, スケジュール, 品質","Đưa phương án: thêm chi phí / lịch, hoán đổi chức năng, làm ở lần release sau","Thỏa thuận → 文書に残す, cập nhật spec và lịch, giải thích cho team","Không nhận thay đổi chỉ bằng 口頭"],"short":"すぐに「できます」とは言わないで、まず変更の内容と理由を確認します。次に、チームと一緒に、工数、スケジュール、品質への影響を確認して、お客様に説明します。そのうえで、追加の費用やスケジュールの変更、他の機能との入れ替えなどの案を出して、合意します。","model":"まず、変更の内容と、変更したい理由を確認します。理由がわかると、もっと良い方法を提案できることもあります。\n次に、チームと一緒に、工数、スケジュール、品質への影響を見積もります。\nその結果をお客様に説明して、案を出します。例えば、追加の費用とスケジュールの変更、他の機能の優先順位を下げて入れ替える、次のリリースで対応する、などです。\nお客様と合意できたら、変更の内容を文書に残して、仕様書とスケジュールを更新し、チームに説明します。口頭だけで変更を受けないようにしています。","notes":["Từ khóa: 影響分析, 案を出す, 文書に残す. Không phản đối thay đổi; xử lý thay đổi bằng quy trình. Ghi nhớ khác biệt giữa 請負 và 準委任 (2.6)."],"vocab":[["入れ替える","いれかえる","Hoán đổi"],["口頭","こうとう","Bằng lời nói"],["更新","こうしん","Cập nhật"],["影響","えいきょう","Ảnh hưởng"]],"follow":[["小さい変更でも、毎回このようにしますか。","小さい変更は、まとめて管理して、影響がないことを確認してから進めます。でも、記録は必ず残します。"],["お客様が費用を払いたくないと言ったら？","SC08と同じように、範囲や優先順位を調整する案を出します。"]]},{"id":"SC03","set":"scenario","priority":"Very High","label":"オフショアが日本語の仕様を誤解した","q":"「オフショアの開発者が、日本語の仕様を誤解して、違うものを作ってしまいました。どうしますか。」","vn":"Developer offshore hiểu sai spec tiếng Nhật và làm sai. Bạn làm gì?","eval":["Xử lý trước mắt (sửa, ảnh hưởng, báo cáo).","Tìm nguyên nhân gốc (không chỉ đổ lỗi cho người).","Cải tiến quy trình truyền đạt (điểm cốt lõi của BrSE)."],"points":["Xử lý ngay: phạm vi đã làm sai, công sửa, ảnh hưởng lịch, báo khách nếu cần","Giải thích lại spec đúng kèm bối cảnh","Tìm nguyên nhân: spec mơ hồ? giải thích thiếu? thiếu cơ chế xác nhận?","Cải tiến: cho thành viên giải thích lại, dùng hình / ví dụ dữ liệu, làm nhỏ cho xem sớm","「伝え方の問題でもある」 (trách nhiệm của BrSE)"],"short":"まず、どこまで違うものを作ったかと、修正にどのくらいかかるかを確認します。正しい仕様を、もう一度説明して、必要ならお客様にも報告します。そのあと、なぜ誤解が起きたかを考えて、伝え方を改善します。","model":"まず、すぐにできる対応をします。どこまで違うものを作ったか、修正にどのくらいかかるか、スケジュールに影響があるかを確認します。正しい仕様を、もう一度、背景と一緒に説明します。スケジュールに影響がある場合は、お客様にも報告します。\n次に、原因を考えます。仕様書の書き方があいまいだったのか、私の説明が足りなかったのか、確認の方法がなかったのかを確認します。\n最後に、改善です。例えば、説明の後でメンバーに理解した内容を話してもらう、画面のイメージやデータの例を使う、早い段階で小さく作って見せてもらう、などです。\n誤解は、メンバーだけの問題ではなく、伝え方の問題でもあると考えています。","notes":["Câu cuối 「伝え方の問題でもある」 thể hiện tinh thần trách nhiệm của BrSE. Đây là câu người phỏng vấn muốn nghe. ❓ Nếu có trường hợp thật, hãy kể bằng STAR."],"vocab":[["誤解","ごかい","Hiểu lầm"],["修正","しゅうせい","Sửa"],["伝え方","つたえかた","Cách truyền đạt"],["早い段階","はやいだんかい","Giai đoạn sớm"],["手戻り","てもどり","Làm lại (rework)"]],"follow":[["修正の費用は、誰が負担しますか。","誤解の原因が私たちにある場合は、社内で対応します。お客様の仕様があいまいだった場合は、上司と相談して、お客様と話します。"]]},{"id":"SC04","set":"scenario","priority":"High","label":"オフショアの進捗報告が正しくない","q":"「オフショアチームの進捗報告が、実際と違っていました。どうしますか。」","vn":"Báo cáo tiến độ của team offshore khác với thực tế. Bạn làm gì?","eval":["Hiểu văn hóa (khó báo tin xấu).","Có cách đo tiến độ khách quan không.","Có trách phạt không (không nên)."],"points":["Xác nhận bằng 成果物 / test thực tế, không chỉ con số %","Nếu ảnh hưởng thì báo đúng tình hình cho khách ngay","Hỏi lý do, không trách","Tạo không khí dễ báo tin xấu","Đổi cách đo: task nhỏ, định nghĩa 「完了」 rõ ràng"],"short":"報告の数字だけでなく、実際の成果物やテストの結果で確認するようにします。また、なぜ正しく報告できなかったかを、責めないで聞きます。問題を早く言ってくれたほうが助かると伝えて、報告しやすい雰囲気を作ります。","model":"まず、実際の状況を確認します。報告の数字ではなく、成果物や動く画面、テストの結果で確認します。お客様への報告に影響がある場合は、正しい状況をすぐに伝えます。\n次に、理由を聞きます。責めるのではなく、なぜ実際と違う報告になったかを聞きます。「遅れていると言いにくかった」ということもあると思います。\nそのうえで、2つのことをします。1つ目は、報告しやすい雰囲気を作ることです。問題を早く言ってくれたほうが助かる、と伝えます。2つ目は、進捗の測り方を変えることです。タスクを小さく分けて、「完了」の意味を、テストまで終わった状態とはっきり決めます。","notes":["Hiện tượng 90%症候群 và văn hóa ngại báo tin xấu là điển hình của offshore. Là người Việt, bạn hiểu điều này và có thể giải thích bằng tiếng Việt (điểm mạnh)."],"vocab":[["責める","せめる","Trách móc"],["雰囲気","ふんいき","Bầu không khí"],["測る","はかる","Đo"],["言いにくい","いいにくい","Khó nói"]],"follow":[["同じメンバーが何度も同じことをしたら？","本人と1対1で話して、理由を確認します。必要なら、ベトナム側のリーダーや上司とも相談します。"]]},{"id":"SC05","set":"scenario","priority":"Very High","label":"リリース後に本番障害が起きた","q":"「リリースの後、本番環境で障害が起きました。どう対応しますか。」","vn":"Sau khi release, có sự cố trên production. Bạn xử lý thế nào?","eval":["Thứ tự xử lý (ưu tiên khôi phục).","Giao tiếp với khách (báo cáo đầu tiên sớm, cập nhật định kỳ).","Phòng tái phát."],"points":["5 bước: 影響確認 → 第一報 → 復旧（切り戻し / 暫定対応）→ 原因調査・恒久対応 → 再発防止","Báo 第一報 dù chưa biết nguyên nhân, sau đó cập nhật định kỳ","Ưu tiên khôi phục dịch vụ trước","Lập 障害報告書, cải tiến test / review / giám sát","Kinh nghiệm: bạn đang là 窓口 khi có sự cố"],"short":"まず、影響の範囲を確認して、お客様にすぐ第一報を入れます。次に、切り戻しや暫定対応で、早く復旧させることを優先します。復旧したら、原因を調査して、恒久対応と再発防止策をまとめて、お客様に報告します。","model":"5つのステップで対応します。\n1つ目は、影響の確認です。どの機能で、どのくらいのユーザーに影響があるかを確認します。\n2つ目は、第一報です。原因がわからなくても、まずお客様に、何が起きているか、今何をしているかを伝えます。その後も、決まった時間ごとに状況を報告します。\n3つ目は、復旧です。原因の調査より、まずサービスを戻すことを優先します。切り戻しや、暫定対応を考えます。\n4つ目は、原因の調査と恒久対応です。開発チームと一緒に、ログを確認して原因を調べます。\n5つ目は、再発防止です。障害報告書をまとめて、テストやレビュー、監視の方法を改善します。\n今の案件でも、本番で問題が起きたときは、私がお客様と開発チームの間に入って対応しています。","notes":["✅ Bạn đang là đầu mối khi có sự cố production (Q9, CV). ❓ Một sự cố thật (xem T14). 「原因がわからなくても第一報」 và 「調査より復旧を優先」 là hai điểm quan trọng."],"vocab":[["復旧","ふっきゅう","Khôi phục"],["優先する","ゆうせんする","Ưu tiên"],["障害報告書","しょうがいほうこくしょ","Báo cáo sự cố"],["状況","じょうきょう","Tình trạng"]],"follow":[["切り戻すかどうかは、誰が決めますか。","事前に決めた条件で判断します。最後は、お客様と上司に確認して決めます。"],["お客様がとても怒っていたら？","まず、ご迷惑をおかけしたことを謝ります。言い訳をしないで、事実と、今している対応を、落ち着いて説明します。"]]},{"id":"SC06","set":"scenario","priority":"High","label":"お客様が提案を断った","q":"「あなたの提案を、お客様が断りました。どうしますか。」","vn":"Khách từ chối đề xuất của bạn. Bạn làm gì?","eval":["Lắng nghe lý do, không cố ép.","Đưa phương án khác, tôn trọng quyết định của khách."],"points":["Hỏi lý do bị từ chối một cách lịch sự (chi phí / rủi ro / quy định nội bộ)","Sửa phương án theo lý do: thử nhỏ, làm từng bước, kèm cách rollback","Nếu vẫn khó: tôn trọng quyết định của khách","Ghi lại đề xuất để bàn lại khi tình hình thay đổi"],"short":"まず、断られた理由を、丁寧に聞きます。費用、リスク、社内のルールなど、理由によって対応が変わるからです。理由に合わせて案を直して、もう一度提案します。それでも難しい場合は、お客様の判断を尊重します。","model":"まず、断られた理由を、丁寧に聞きます。費用が高いのか、リスクが心配なのか、社内のルールに合わないのか、理由によって対応が変わります。\n理由がわかったら、それに合わせて案を直します。例えば、費用が理由なら、小さい範囲で試してみる案、リスクが理由なら、段階的に進める案や、切り戻しの方法を一緒に出します。\nそれでも難しい場合は、お客様の判断を尊重して、今の方法で進めます。ただ、提案した内容は記録に残しておいて、状況が変わったときに、また相談できるようにします。","notes":["❓ Đề xuất AWS của bạn có lần nào bị từ chối hoặc bị sửa không? Nếu có, hãy kể bằng STAR. Đây sẽ là câu trả lời rất mạnh."],"vocab":[["断る","ことわる","Từ chối"],["丁寧に","ていねいに","Lịch sự, cẩn thận"],["段階的に","だんかいてきに","Từng bước"],["尊重する","そんちょうする","Tôn trọng"]],"follow":[["提案を通すために、気をつけていることは？","お客様のメリットを、数字や具体的な例で説明することです。リスクと、その対策も一緒に説明します。"]]},{"id":"SC07","set":"scenario","priority":"Medium","label":"メンバー同士が実装の方法で対立","q":"「2人のメンバーが、実装の方法で意見が合いません。どうしますか。」","vn":"Hai thành viên bất đồng về cách implement. Bạn làm gì?","eval":["Có quyết định dựa trên tiêu chí khách quan không.","Có tôn trọng cả hai bên, giữ được tinh thần team không."],"points":["Nghe hết ý kiến của cả hai","Quyết định theo tiêu chí: yêu cầu, chất lượng, lịch, 保守性","Nhờ tech lead / thử nhỏ để so sánh; liên quan spec thì hỏi khách","Giải thích lý do cho cả team, ghi nhận điểm tốt của ý kiến không được chọn"],"short":"まず、2人の意見を、それぞれ最後まで聞きます。次に、要件、品質、スケジュール、保守のしやすさなどの基準で比べて決めます。決めたら理由を説明して、チームに共有します。人ではなく、基準で判断することが大切だと思います。","model":"まず、2人の意見を、それぞれ最後まで聞きます。どちらにも、良い理由があることが多いです。\n次に、判断の基準を決めます。お客様の要件に合っているか、品質、スケジュール、あとで保守しやすいか、などです。必要なら、テックリードにも入ってもらいます。判断が難しい場合は、小さく試して比べます。\nお客様の仕様に関わる場合は、お客様にも確認します。\n決めたら、選んだ理由をチームに説明します。選ばれなかった意見も、良い点はきちんと認めます。","notes":["Từ khóa: 基準 (tiêu chí), 小さく試す, 理由を説明, 認める (ghi nhận)."],"vocab":[["対立","たいりつ","Đối lập, bất đồng"],["基準","きじゅん","Tiêu chí"],["認める","みとめる","Công nhận"]],"follow":[["あなたの意見と違ったら？","自分の意見も、同じ基準で比べます。メンバーの意見のほうが良ければ、そちらを選びます。"]]},{"id":"SC08","set":"scenario","priority":"High","label":"予算なしで急ぎの機能を依頼された","q":"「お客様が、追加の予算なしで、急ぎの機能を依頼してきました。どうしますか。」","vn":"Khách yêu cầu chức năng gấp mà không thêm ngân sách. Bạn làm gì?","eval":["Có hứa suông không.","Có thương lượng phạm vi và ưu tiên được không, có giữ quan hệ không."],"points":["Không trả lời ngay 「できます」 / 「できません」","Hỏi vì sao gấp, phần nào quan trọng nhất","Ước lượng công số và ảnh hưởng đến lịch","3 phương án: hoán đổi với chức năng ưu tiên thấp, làm trước phần cần thiết, thêm chi phí / lịch","Bàn với 上司 (phạm vi hợp đồng), thỏa thuận với khách, lưu văn bản"],"short":"すぐに「できます」とも「できません」とも言わないで、まず、なぜ急ぐのか、何が一番大切かを聞きます。工数を見積もって影響を説明し、他の機能と入れ替える、必要な部分だけ先に作る、などの案を出します。最後は、上司とも相談して、お客様と合意します。","model":"まず、お客様の気持ちを理解するために、なぜ急いでいるのか、どの部分が一番大切かを聞きます。\n次に、チームと一緒に工数を見積もって、今のスケジュールへの影響を確認します。\nそのうえで、いくつかの案を出します。1つ目は、優先順位の低い機能と入れ替える案です。2つ目は、本当に必要な部分だけを先に作って、残りは次のリリースにする案です。3つ目は、どうしても全部必要な場合は、追加の費用やスケジュールを相談する案です。\n契約の範囲にも関わるので、上司とも相談して、最後はお客様と合意します。決まった内容は、文書に残します。","notes":["Không trả lời ngay \"được\" hoặc \"không được\". Có 3 phương án (đổi chỗ / làm trước phần cần thiết / thêm phí). Với hợp đồng 準委任 (SES), đây là vấn đề ưu tiên trong phạm vi nguồn lực. Với 請負 thì là thay đổi hợp đồng (2.6)."],"vocab":[["依頼","いらい","Yêu cầu, nhờ"],["契約の範囲","けいやくのはんい","Phạm vi hợp đồng"],["どうしても","—","Dù thế nào cũng"]],"follow":[["関係が悪くならないように、どうしますか。","「できない」ではなく、「こうすればできます」という言い方で、案を出すようにしています。"]]},{"id":"SC09","set":"scenario","priority":"Very High","label":"10名以上のチームを新しく担当する","q":"「当社では、10名以上のオフショアチームを担当してもらいます。どのように管理しますか。」","vn":"Ở NTQ bạn sẽ phụ trách team offshore 10+ người. Bạn quản lý thế nào?","eval":["Đáp ứng yêu cầu cốt lõi của JD.","Có kế hoạch cụ thể cho team lớn hơn hiện tại không."],"points":["1–2 tuần đầu: nắm kỹ năng, vai trò, vấn đề hiện tại","Chia vai trò với leader / tech lead phía VN","BrSE tập trung toàn cảnh: 進捗, 課題・リスク, điều phối với khách","Đặt quy tắc họp, báo cáo, quản lý câu hỏi từ đầu","Liên kết kinh nghiệm thật: team 10名, leader お客様の5名チーム"],"short":"10名以上の場合は、私一人で全員を細かく見るのは難しいので、ベトナム側のリーダーと役割を分けます。技術はテックリード、毎日の進捗は各チームのリーダーが見て、私は全体の進捗、課題、リスク、お客様との調整に集中します。会議や報告のルールも、最初に決めます。","model":"まず、最初の1〜2週間で、メンバーのスキルと役割、今の課題を確認します。\n10名以上のチームでは、私一人で全員の作業を細かく見るのは難しいです。そのため、ベトナム側のリーダーやテックリードと、役割を分けます。技術の判断はテックリード、毎日の進捗の確認は各チームのリーダーにお願いして、私は、全体の進捗、課題とリスク、お客様との調整に集中します。\nまた、会議と報告のルールを最初に決めます。例えば、毎日の短いミーティング、週次のお客様への報告、質問の管理の方法などです。\n今の案件では、チーム10名の中で、ベトナムチームへの仕様の説明と、進捗の管理をしています。また、以前はお客様の5名チームのリーダーとして、タスクの分解と割り当ても経験しました。この経験を活かして、より大きいチームでも管理できると考えています。","notes":["Câu cuối liên kết với kinh nghiệm thật ✅ (team 10 người, leader 5 người). Ý chính khi quản lý team lớn: phân quyền cho leader, quy tắc giao tiếp, BrSE tập trung vào toàn cảnh."],"vocab":[["細かく","こまかく","Chi tiết"],["集中する","しゅうちゅうする","Tập trung"],["体制","たいせい","Cơ cấu tổ chức"],["ルールを決める","ルールをきめる","Đặt quy tắc"]],"follow":[["ベトナム側にリーダーがいない場合は？","経験のあるメンバーを、サブリーダーとしてお願いします。最初は私が一緒に進めて、少しずつ任せます。"],["最初の1か月で何をしますか。","お客様の業務とシステムを理解すること、チームのメンバーと信頼関係を作ること、報告のルールを決めることです。"]]},{"id":"SC10","set":"scenario","priority":"High","label":"受入テストで不具合が多く、お客様が不満","q":"「お客様の受入テストで不具合がたくさん見つかって、お客様が不満を持っています。どうしますか。」","vn":"Khách tìm thấy nhiều bug trong test nghiệm thu và không hài lòng. Bạn làm gì?","eval":["Xử lý trước mắt (xin lỗi, kế hoạch sửa).","Phân tích nguyên nhân, cải thiện chất lượng."],"points":["Xin lỗi khách trước","Danh sách bug, mức ưu tiên, kế hoạch sửa, trình bày nhanh","Phân tích nguyên nhân theo loại: hiểu sai spec / thiếu test / khác môi trường","Cải tiến: chia sẻ テスト観点 trước, tăng review, BrSE kiểm tra trước khi giao","Kinh nghiệm: kiểm tra 成果物 trước khi báo khách"],"short":"まず、お客様に謝って、不具合の一覧と優先順位、修正の計画を早く出します。次に、なぜテストで見つけられなかったかを分析します。そのうえで、テストの観点をお客様と共有したり、お客様に出す前に私が確認したりして、品質を上げます。","model":"まず、お客様にご迷惑をおかけしたことを謝ります。そのうえで、不具合を一覧にして、優先順位と修正の計画を、できるだけ早く説明します。\n次に、原因を分析します。仕様の誤解なのか、テストが足りなかったのか、環境の違いなのかを、不具合ごとに分けて確認します。\n最後に、改善です。例えば、テストの観点を事前にお客様と共有する、レビューを増やす、お客様に出す前に、私が受入の目線で確認する、などです。\n今の案件でも、成果物は私が確認してから、お客様に報告するようにしています。","notes":["✅ Kiểm tra sản phẩm rồi mới báo khách (Q1). Phân tích theo loại nguyên nhân là cách làm của BrSE / PM."],"vocab":[["不具合","ふぐあい","Lỗi (bug)"],["受入テスト","うけいれテスト","Test nghiệm thu"],["観点","かんてん","Góc nhìn"],["目線","めせん","Góc nhìn (của ai đó)"],["ご迷惑をおかけする","ごめいわくをおかけする","Gây phiền phức (kính ngữ)"]],"follow":[["品質の指標は何を使いますか。","不具合の数と、その原因の種類を見ます。同じ種類の不具合が多い場合は、そこを重点的に改善します〔要確認〕。"]]},{"id":"BM01","set":"behavior","priority":"High","label":"弱み","q":"「あなたの弱みは何ですか。」","vn":"Điểm yếu của bạn là gì?","eval":["Có tự nhận thức được bản thân không.","Có đang cải thiện không.","Điểm yếu có ảnh hưởng nghiêm trọng đến công việc BrSE không."],"points":["Điểm yếu: đôi khi chuẩn bị quá lâu (khớp CV)","Có ví dụ cụ thể 〔要確認〕","Cải thiện: đặt 優先順位 và 期限 trước, làm phần quan trọng trước","Kết quả: cân bằng tốc độ và chất lượng","Không chọn điểm yếu nguy hiểm cho BrSE (giao tiếp, hay quên)"],"short":"準備に時間をかけすぎることがある点です。失敗しないように、細かいところまで確認したくなります。今は、最初に優先順位と期限を決めて、大事なところから進めるようにしています。","model":"私の弱みは、準備に時間をかけすぎることがある点です。失敗しないように、細かいところまで確認したくなります。\n例えば、〔具体例：要確認〕。\nそこで今は、作業を始める前に、優先順位と期限を決めるようにしています。大事なところから先に進めて、細かいところは後で確認します。そのおかげで、スピードと品質のバランスが取れるようになってきました。","notes":["✅ Khớp 【短所】 trong CV đã gửi.","Cấu trúc: điểm yếu → ví dụ → cách cải thiện → hiện tại đã tốt hơn.","Không chọn điểm yếu nguy hiểm cho BrSE (ví dụ: \"không giỏi giao tiếp\", \"hay quên\").","❓ Cần xác nhận: một ví dụ cụ thể."],"vocab":[["弱み","よわみ","Điểm yếu"],["優先順位","ゆうせんじゅんい","Thứ tự ưu tiên"],["期限","きげん","Hạn chót"],["バランスを取る","バランスをとる","Cân bằng"]],"follow":[["その弱みで、失敗したことはありますか。","〔要確認〕"],["他にも弱みはありますか。","打ち解けるまでに時間がかかることです。そのため、新しいチームでは、自分から話しかけるようにしています。（Từ phần 短所 trong CV gốc）"]]},{"id":"BM02","set":"behavior","priority":"High","label":"5年後のキャリアプラン","q":"「5年後、どんな仕事をしていたいですか。」","vn":"5 năm sau bạn muốn làm công việc gì?","eval":["Kế hoạch có khớp với con đường PM / オンサイトリーダー của JD không.","Có muốn gắn bó lâu dài với NTQ không."],"points":["1–2 năm: trở thành BrSE được tin tưởng, quản lý ổn định team offshore 10名以上","3–5 năm: PM / オンサイトリーダー, chịu trách nhiệm 品質・コスト・納期","Cách đạt: thêm kinh nghiệm 見積, リスク管理","Thể hiện muốn gắn bó lâu dài với NTQ"],"short":"5年後は、PMやオンサイトリーダーとして、プロジェクト全体をまとめられるようになりたいです。そのために、まずは御社のBrSEとして、お客様から信頼される人になりたいです。","model":"まず1〜2年は、御社のプロジェクトで、BrSEとして信頼される人になりたいです。お客様の業務を理解して、10名以上のオフショアチームを安定して管理できるようになりたいです。\n3〜5年後は、PMやオンサイトリーダーとして、プロジェクト全体の品質、コスト、納期に責任を持てるようになりたいです。\nそのために、今のBrSEの経験に加えて、見積やリスク管理の経験を増やしたいと考えています。","notes":["Khớp JD: キャリアパスはPM・オンサイトリーダー ✅. Khớp câu cuối của 志望動機 trong CV ✅.","Chia theo giai đoạn (1–2 năm, 3–5 năm). Người phỏng vấn Nhật thích kế hoạch cụ thể.","Không nói \"muốn mở công ty riêng\" hay \"muốn về Việt Nam\"."],"vocab":[["品質","ひんしつ","Chất lượng"],["納期","のうき","Thời hạn giao hàng"],["責任を持つ","せきにんをもつ","Chịu trách nhiệm"],["安定して","あんていして","Ổn định"]],"follow":[["PMになるために、今何か勉強していますか。","〔要確認〕"],["技術の道（アーキテクト）には興味がありませんか。","技術も好きです。AWSの資格も続けて勉強しています。でも、技術がわかるPMとして、お客様とチームをつなぎたいと考えています。"]]},{"id":"BM03","set":"behavior","priority":"High","label":"なぜBrSEになったか","q":"「開発者からBrSEになった理由は何ですか。」","vn":"Vì sao bạn chuyển từ developer sang BrSE?","eval":["Chọn BrSE vì mong muốn thật, hay chỉ vì công ty giao.","Có hiểu bản chất công việc BrSE không."],"points":["Từ khi làm dev đã muốn làm 上流 (nghe yêu cầu trực tiếp, quyết định spec)","2022: BrSE兼開発 Laravel → thấy phù hợp","Người Việt + tiếng Nhật + kinh nghiệm dev → giải thích kỹ thuật dễ hiểu cho team","Làm BrSE từ 2024"],"short":"開発をしているときから、お客様の要件を直接聞いて、仕様を決める仕事に興味がありました。日本語ができて、開発の経験もある私なら、お客様とベトナムチームの間を、正しくつなげると思いました。","model":"開発をしているときから、お客様の要件を直接聞いて、仕様を決める上流の仕事に興味がありました。\n2022年に、Laravelの案件で、BrSEと開発の両方を担当しました。その時、お客様の要望をチームに伝えて、一緒に形にする仕事に、やりがいを感じました〔要確認〕。\n私はベトナム人で、日本語ができて、開発の経験もあります。技術的な内容も、チームにわかりやすく説明できます。この強みを一番活かせるのがBrSEだと思い、2024年からBrSEとして働いています。","notes":["✅ Có trong hồ sơ: mong muốn làm 上流工程 và làm trực tiếp với khách (mục 本人希望 trong CV gốc). BrSE兼開発 năm 2022 (Q6).","❓ Cần xác nhận: cảm nhận \"やりがい\" là đúng không. Năm 2024 bạn tự chọn chuyển sang BrSE hay công ty giao."],"vocab":[["上流工程","じょうりゅうこうてい","Công đoạn thượng nguồn (yêu cầu, thiết kế)"],["やりがい","—","Ý nghĩa, động lực trong công việc"],["形にする","かたちにする","Biến thành sản phẩm cụ thể"]],"follow":[["また開発に戻りたいと思いますか。","開発の知識は大切なので、勉強は続けます。でも、仕事としては、BrSEやPMの道に進みたいです。"],["BrSEに一番必要な能力は何だと思いますか。","相手の話を正しく理解して、わかりやすく伝える力だと思います。技術の知識も必要です。"]]},{"id":"BM04","set":"behavior","priority":"Medium","label":"なぜPHP・AWS・モバイルの案件か","q":"「PHP・AWS・モバイルの案件を希望する理由は何ですか。」","vn":"Vì sao bạn muốn làm dự án PHP, AWS, mobile?","eval":["Kỹ năng có khớp với dự án không.","Có hứng thú thực sự với công nghệ không."],"points":["Cả 3 là công nghệ đã làm thực tế","PHP 約2年, mobile 約3年6か月","AWS: đề xuất → 本番リリース + 5 chứng chỉ","Vị trí cần cả 3 rất hiếm → hấp dẫn"],"short":"3つとも、私が経験してきた技術だからです。PHPは約2年、モバイルは約3年6か月の開発経験があります。AWSは、今の案件で提案から本番リリースまで担当し、資格も5つ持っています。3つを全部活かせるポジションは少ないので、とても魅力を感じました。","model":"3つとも、私が経験してきた技術だからです。PHPは約2年、モバイルは約3年6か月の開発経験があります。AWSは、今の案件で提案から本番リリースまで担当し、資格も5つ持っています。3つを全部活かせるポジションは少ないので、とても魅力を感じました。","notes":["✅ Tất cả con số khớp CV.","Câu ngắn là đủ. Câu này thường được hỏi kèm T04."],"vocab":[["魅力","みりょく","Sức hấp dẫn"],["経験してきた","けいけんしてきた","Đã trải qua (đến nay)"]],"follow":[["3つの中で、一番自信があるのはどれですか。","AWSです。今の案件で、提案から本番リリースまで担当しました。"],["一番弱いのはどれですか。","PHPです。最後にコードを書いたのは2023年なので、今、Laravelの新しいバージョンを復習しています〔要確認〕。"]]},{"id":"BM05","set":"behavior","priority":"High","label":"リッケイと同じベトナム系なのに、なぜNTQか","q":"「リッケイも同じベトナム系のオフショア会社ですが、なぜ当社なのですか。」","vn":"Rikkei cũng là công ty offshore Việt Nam, tại sao lại chọn NTQ?","eval":["Lý do chuyển việc có rõ ràng không, hay chỉ \"muốn thay đổi\".","Bạn có so sánh và chọn NTQ có chủ đích không."],"points":["Cảm ơn Rikkei, không so sánh tốt xấu","Chọn theo nội dung công việc, không theo loại công ty","App mobile ngành giải trí + PHP + AWS → dùng hết kinh nghiệm","Con đường PM / オンサイトリーダー rõ ràng","Nhất quán với T03, T04"],"short":"会社の種類ではなく、仕事の内容で選びました。御社のポジションは、エンターテインメント業界のモバイルアプリ案件で、PHPとAWSも関係しています。私のモバイル開発の経験と、今のBrSE、AWSの経験を、全部活かせると思いました。","model":"リッケイでは、BrSEとして多くのことを学びました。とても感謝しています。\n御社を選んだ理由は、会社の種類ではなく、仕事の内容です。御社のポジションは、エンターテインメント業界のモバイルアプリ案件で、PHPとAWSも関係しています。私のモバイル開発の経験と、今のBrSE、AWSの経験を、全部活かせると思いました。\nまた、PMやオンサイトリーダーへのキャリアパスが、はっきりしている点にも魅力を感じました。","notes":["Nhấn mạnh \"chọn theo nội dung công việc, không theo loại công ty\".","Không so sánh tốt xấu giữa Rikkei và NTQ.","Phải nhất quán với T03 và T04."],"vocab":[["種類","しゅるい","Loại"],["キャリアパス","—","Con đường sự nghiệp"],["はっきりしている","—","Rõ ràng"]],"follow":[["当社で同じ仕事にならなかったら、どうしますか。","〔要確認〕例：まずは与えられた仕事で信頼を作りたいです。その後、モバイルやPMの経験を積みたいです。"],["給料が理由ではありませんか。","〔要確認〕例：条件も大切ですが、一番の理由は仕事の内容です。"]]},{"id":"BM06","set":"behavior","priority":"Medium","label":"転職の回数と理由","q":"「転職が何回かありますね。それぞれの理由を教えてください。」 / 「VietISは3か月で退職していますが、なぜですか。」","vn":"Bạn đã chuyển việc vài lần. Lý do mỗi lần là gì? / Vì sao nghỉ VietIS sau 3 tháng?","eval":["Có nguy cơ nghỉ việc sớm không.","Mỗi lần chuyển có lý do hợp lý và tích cực không."],"points":["4 công ty chính thức (không cần nói internship)","Magestore khoảng 1 năm 4 tháng → tập trung học tiếng Nhật","VietIS 3 tháng: lý do 〔要確認〕","AD Interactive khoảng 2 năm rưỡi (mobile); vào Rikkei: lý do 〔要確認〕","Mỗi lần là một bước tiến; lần này muốn gắn bó lâu dài"],"short":"","model":"正社員としての会社は、4社です。\nMagestoreでは、約1年4か月、PHPの開発を経験しました。その後、日本で働くために、日本語の勉強に集中しました。\nVietISには3か月いましたが、〔理由：要確認。例：日本のADインタラクティブから内定をいただき、日本で働くという目標を選びました〕。\nADインタラクティブでは約2年半、モバイル開発を中心に経験しました。リッケイには、〔理由：要確認〕入社しました。\nどの転職も、目標に近づくためのステップでした。今回は、長く働いて、PMを目指したいと考えています。","notes":["Lý do của từng lần chuyển việc chưa có trong hồ sơ [要確認]. Câu trả lời dưới đây là khung để bạn điền.","✅ Có trong hồ sơ: thời gian của từng công ty. Khoảng trống 2019/05–08 để tập trung học tiếng Nhật (Q14).","❓ Cần xác nhận: lý do nghỉ Magestore, VietIS, AD Interactive.","Không cần nói về internship (người phỏng vấn biết đó là thời sinh viên).","Câu kết 「今回は、長く働いて〜」 rất quan trọng để giảm lo ngại."],"vocab":[["正社員","せいしゃいん","Nhân viên chính thức"],["内定","ないてい","Nhận được offer"],["退職","たいしょく","Nghỉ việc"],["集中する","しゅうちゅうする","Tập trung"]],"follow":[["当社に入っても、すぐに辞めませんか。","はい、長く働きたいと考えています。御社でPMやオンサイトリーダーになることが目標です。"]]},{"id":"BM07","set":"behavior","priority":"Medium","label":"2019年5月〜8月の空白期間","q":"「2019年5月から8月まで、何をしていましたか。」","vn":"Từ tháng 5 đến tháng 8 năm 2019, bạn đã làm gì?","eval":["Lý do của khoảng trống có hợp lý không."],"points":["Tập trung học tiếng Nhật để làm việc ở Nhật","2019年9月 vào VietIS, 12月 bắt đầu làm ở Nhật","Trả lời ngắn, tự tin"],"short":"日本で働くために、日本語の勉強に集中していました。その後、2019年9月にVietISに入社し、12月から日本で働き始めました。","model":"日本で働くために、日本語の勉強に集中していました。その後、2019年9月にVietISに入社し、12月から日本で働き始めました。","notes":["✅ Có trong hồ sơ: tập trung học tiếng Nhật (Q14).","Trả lời ngắn, tự tin. Không cần giải thích thêm nếu không bị hỏi."],"vocab":[["空白期間","くうはくきかん","Khoảng trống (trong sự nghiệp)"],["働き始める","はたらきはじめる","Bắt đầu làm việc"]],"follow":[["その時、日本語のレベルはどのくらいでしたか。","〔要確認〕"]]},{"id":"BM08","set":"behavior","priority":"High","label":"一番大変だった経験・失敗した経験","q":"「今までで一番大変だった仕事を教えてください。」 / 「失敗した経験と、そこから学んだことを教えてください。」","vn":"Công việc khó khăn nhất từ trước đến nay? / Kinh nghiệm thất bại và bài học?","eval":["Cách đối mặt với khó khăn.","Có rút ra bài học không."],"points":["STAR: バイタルデバイス 2024/01–03, リーダー兼テックリード của お客様の5名チーム, 3 thành viên 新卒 người Nhật","課題: thời gian 3 tháng ngắn, thành viên ít kinh nghiệm","行動: giải thích toàn dự án, chia task nhỏ, hỗ trợ code, quản lý tiến độ đến release","結果 cụ thể 〔要確認〕","Bài học rút ra"],"short":"","model":"【状況】 2024年1月から3月まで、バイタルデバイスの案件で、お客様の5名チームのリーダー兼テックリードを担当しました。チームには、新卒で入社した日本人のメンバーが3名いました。\n【課題】 3か月の短い期間で、経験の少ないメンバーと一緒に、リリースまで進める必要がありました。〔大変だった点：要確認〕\n【行動】 まず、プロジェクトの全体を説明しました。次に、タスクを小さく分けて、メンバーに割り当てました。プログラミングで困っているときは、一緒にコードを見てサポートしました。進捗はリリースまで管理しました。\n【結果】 〔結果：要確認。例：予定どおりにリリースできました。〕\n【学んだこと】 新しいメンバーには、最初に全体を説明して、小さいタスクから任せることが大切だと学びました。","notes":["Cần một câu chuyện thật [要確認]. Dưới đây dùng dự án バイタルデバイス (có trong hồ sơ) làm khung, vì nó cho thấy năng lực leader và hướng dẫn thành viên.","✅ Có trong hồ sơ: leader kiêm tech lead, team 5 người phía khách hàng (「お客様の5名チーム」), 3 thành viên người Nhật mới tốt nghiệp（新卒）, chia task và phân công, quản lý tiến độ đến khi release (CV, Q12).","❓ 「お客様の5名チーム」 nghĩa là gì: thành viên là nhân viên của khách? Bạn làm tại văn phòng khách? (K34 trong file 08)","❓ Cần xác nhận: điều khó khăn cụ thể, kết quả. Hoặc chọn câu chuyện khác (sự cố production, dự án AWS).","Một người Việt làm tech lead hướng dẫn nhân viên mới người Nhật là câu chuyện rất có giá trị cho vị trí BrSE.","Câu hỏi \"thất bại\": chọn thất bại nhỏ, có bài học rõ, và đã cải thiện."],"vocab":[["新卒","しんそつ","Sinh viên mới tốt nghiệp"],["任せる","まかせる","Giao phó"],["学ぶ","まなぶ","Học được"],["予定どおり","よていどおり","Đúng kế hoạch"]],"follow":[["メンバーのレベルが違うとき、どう割り当てますか。","経験が少ないメンバーには、小さくて、はっきりしたタスクを任せます。難しいタスクは、経験のあるメンバーに任せて、レビューで一緒に確認します。"],["もう一度やるなら、何を変えますか。","〔要確認〕"]]},{"id":"BM09","set":"behavior","priority":"High","label":"日本語の勉強と、日本での経験","q":"「日本語は、どのように勉強しましたか。」 / 「日本では何年働いていますか。」","vn":"Bạn học tiếng Nhật thế nào? Đã làm việc ở Nhật bao nhiêu năm?","eval":["Tiếng Nhật có đủ cho họp và đàm phán không.","Có tiếp tục học không."],"points":["N2 đỗ năm 2021","Làm việc ở Nhật từ 2019年12月","Thường trú tại khách → họp và trao đổi bằng tiếng Nhật hằng ngày","Shadowing tiếng Nhật 20 phút mỗi ngày","Không phải người bản xứ → luôn xác nhận khi không hiểu"],"short":"日本語能力試験のN2は、2021年に合格しました。2019年12月から日本で働いていて、今はお客様先に常駐して、毎日日本語で打ち合わせをしています。今も毎日20分、日本語のシャドーイングを続けています。","model":"2019年12月から日本で働いています〔「もうすぐ7年」と言うか：要確認〕。日本語能力試験のN2は、2021年に合格しました。\n今はお客様先に常駐しているので、毎日日本語で打ち合わせや相談をしています。\n勉強は今も続けていて、毎日20分、日本語のシャドーイングをしています。\nネイティブではないので、わからない言葉があるときは、そのままにしないで、必ず確認するようにしています。","notes":["✅ Có trong hồ sơ: N2 năm 2021/07. Làm việc ở Nhật từ 2019/12. Thường trú tại khách. Shadowing mỗi ngày 20 phút (Q15).","❓ Cần xác nhận: số năm ở Nhật. Bạn nói khoảng 6 năm, nhưng 2019/12 đến 2026/11 là khoảng 7 năm. Hãy chọn cách nói thống nhất (nên nói mốc 「2019年12月から」 là an toàn nhất).","Câu 「わからないときは必ず確認する」 rất quan trọng. JD yêu cầu năng lực giao tiếp, nên việc cho thấy cách khắc phục điểm yếu (không phải người bản xứ) là điểm cộng.","N1: chưa có trong hồ sơ. Nếu bị hỏi 「N1は受けますか」, hãy trả lời theo dự định thật [要確認]."],"vocab":[["日本語能力試験","にほんごのうりょくしけん","Kỳ thi năng lực tiếng Nhật (JLPT)"],["合格","ごうかく","Đỗ"],["打ち合わせ","うちあわせ","Họp, trao đổi"],["続ける","つづける","Tiếp tục"]],"follow":[["敬語は大丈夫ですか。","ビジネスで使う基本的な敬語は使えます。お客様へのメールも、毎日書いています〔要確認〕。"],["北海道でも働いていましたか。","〔要確認：CV gốc có ghi 北海道や東京で生活・就業〕"],["英語はできますか。","毎日、英語のシャドーイングとTOEICの勉強を続けています〔レベル：要確認〕。"]]},{"id":"BM10","set":"behavior","priority":"High","label":"希望条件（年収・入社時期・働き方）","q":"「希望年収はどのくらいですか。」 / 「いつから入社できますか。」 / 「お客様先に常駐する働き方は大丈夫ですか。」","vn":"Mức lương mong muốn? Khi nào có thể vào làm? Có chấp nhận làm việc tại văn phòng khách hàng không?","eval":["Điều kiện có khớp với công ty không. Chỉ có 1 buổi phỏng vấn nên điều kiện cũng được xác nhận trong buổi đó."],"points":["Nêu lương hiện tại và mong muốn + 「御社の規定に従います」 〔要確認〕","入社可能時期 tính cả thời gian bàn giao 〔要確認〕","客先常駐: đã thường trú 5 ngày/tuần → không vấn đề","Dùng 御社 khi nói (CV ghi 貴社 là dạng viết)"],"short":"","model":"年収： 現在の年収は〔○○〕万円です。〔○○〕万円くらいを希望しますが、御社の規定に従います。\n入社時期： 今の仕事の引き継ぎがあるので、内定をいただいてから〔○か月〕後、〔○月〕から入社できます。\n働き方： 今もお客様先に週5日常駐しているので、お客様先での勤務も問題ありません。","notes":["Tất cả thông tin ở đây chưa có trong hồ sơ [要確認] (Q17 chưa trả lời).","JD: lương tối đa 800万円 (theo phân tích JD). Hãy chuẩn bị con số cụ thể và lý do.","CV ghi 「貴社の規定に従います」 ✅ (dạng viết). Khi nói trong phỏng vấn thì đổi thành 「御社の規定に従います」.","Bạn đã có kinh nghiệm thường trú tại khách ✅ (F3), nên điểm SES là điểm mạnh.","Thời gian nghỉ việc: thông thường ở Nhật là 1–2 tháng. Kiểm tra hợp đồng của Rikkei."],"vocab":[["年収","ねんしゅう","Thu nhập năm"],["規定に従う","きていにしたがう","Theo quy định"],["引き継ぎ","ひきつぎ","Bàn giao công việc"],["入社可能時期","にゅうしゃかのうじき","Thời gian có thể vào làm"]],"follow":[["正社員以外の雇用形態でも大丈夫ですか。","〔要確認〕"],["リモートワークの希望はありますか。","御社の規定に従います。"],["他社の選考状況はどうですか。","〔要確認〕"]]}]
+[
+  {
+    "id": "T01",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "自己紹介",
+    "q": "「まず、自己紹介をお願いします。」",
+    "vn": "Hãy giới thiệu bản thân. Thường là câu đầu tiên. Người phỏng vấn sẽ nghe tổng quan sự nghiệp và đánh giá tiếng Nhật của bạn.",
+    "eval": [
+      "Có tóm tắt sự nghiệp ngắn gọn được không (JD yêu cầu 簡潔に).",
+      "Kinh nghiệm có khớp với vị trí BrSE（PHP・AWS）không.",
+      "Ấn tượng đầu tiên về tiếng Nhật: phát âm, tốc độ, sự tự tin."
+    ],
+    "points": [
+      "Tên + 「ベトナム出身」",
+      "約8年 (インターン除く); làm ở Nhật từ 2019年12月 (không làm tròn số năm)",
+      "Giai đoạn dev: PHP (Magento, Laravel) + mobile Android/iOS",
+      "Hiện tại: BrSE từ 2024年10月, AWS移行・DX cho siêu thị, お客様先に常駐; ヒアリング・見積/提案・仕様説明・週次報告",
+      "Điểm nhấn: đề xuất EventBridge/Lambda/S3/Glue đến 本番リリース",
+      "Kết nối với 御社 + 「よろしくお願いいたします」; trong 90 giây"
+    ],
+    "short": "ゴ・バン・フイと申します。ベトナム出身です。ベトナムと日本のIT企業で、約8年間エンジニアとして働いてきました。2019年12月から日本で働いています。現在はリッケイで、BrSEとして、スーパーマーケット向け業務システムのAWS移行とDX案件を担当しています。本日はよろしくお願いいたします。",
+    "model": "ゴ・バン・フイと申します。本日はお時間をいただき、ありがとうございます。\nベトナムのハノイ工科大学で、情報通信技術を勉強しました。その後、ベトナムと日本のIT企業で、約8年間エンジニアとして働いています。2019年12月からは日本で働いています。\n前半は主に開発を担当しました。PHPのMagentoやLaravelを使ったWebシステムと、AndroidやiOSのモバイルアプリを開発しました。\n現在はリッケイで、2024年10月からBrSEをしています。スーパーマーケット向け業務システムのAWS移行と、DX案件を担当しています。お客様先に常駐して、要件のヒアリング、見積と提案、ベトナム開発チームへの仕様説明、週次の進捗報告をしています。一部の案件では、PMも担当しています。\nまた、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みをお客様に提案して、設計から本番リリースまで担当しました。\nこれまでのBrSE、PHP、AWS、モバイルの経験を、御社で活かしたいと考えています。本日はよろしくお願いいたします。",
+    "notes": [
+      "Thứ tự: tên → học vấn → tổng số năm → giai đoạn dev → hiện tại BrSE → điểm mạnh nhất (đề xuất AWS) → kết nối với NTQ.",
+      "Nói 約8年, không nói 10年. Không nói số năm ở Nhật bằng con số, chỉ nói mốc 「2019年12月から」.",
+      "Các con số trong bài đều khớp CV ✅.",
+      "Không liệt kê 5 chứng chỉ ở đây. Nói quá nhiều sẽ dài. Nếu được hỏi thì nói ở T17.",
+      "Ở đoạn hiện tại, nhấn vào 4 từ khóa của JD: ヒアリング, 提案, 仕様説明（オフショア）, 進捗報告."
+    ],
+    "vocab": [
+      ["出身", "しゅっしん", "Quê quán, xuất thân"],
+      ["業務システム", "ぎょうむシステム", "Hệ thống nghiệp vụ"],
+      ["移行", "いこう", "Chuyển đổi, migration"],
+      ["常駐", "じょうちゅう", "Thường trú (làm việc tại chỗ khách)"],
+      ["活かす", "いかす", "Tận dụng, phát huy"],
+      ["御社", "おんしゃ", "Quý công ty (khi nói)"]
+    ],
+    "follow": [
+      [
+        "大学では何を勉強しましたか。",
+        "情報通信技術学部で、ITの基礎を勉強しました。卒業の前から、インターンで開発もしていました。"
+      ],
+      [
+        "なぜ日本で働こうと思いましたか。",
+        "〔要確認：本当の理由〕例：日本のお客様と直接仕事をして、品質の高い開発を学びたいと思ったからです。"
+      ],
+      [
+        "AWSの資格は何を持っていますか。",
+        "Solutions Architect Professional、DevOps Engineer Professional、Security Specialty、SysOps Administrator Associate、Developer Associateの5つです。"
+      ]
+    ]
+  },
+  {
+    "id": "T02",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "職務経歴の説明",
+    "q": "「これまでの職務経歴を、簡単に説明してください。」",
+    "vn": "Hãy tóm tắt quá trình làm việc từ trước đến nay.",
+    "eval": [
+      "Có giải thích theo thứ tự thời gian một cách rõ ràng không.",
+      "Sự nghiệp có hướng phát triển không (dev → leader → BrSE).",
+      "Có nói đúng như CV không (họ đang cầm CV)."
+    ],
+    "points": [
+      "Kể theo thứ tự thời gian, mỗi công ty 1–2 câu",
+      "Magestore 2018: PHP Magento, POS, chức năng offline",
+      "ADインタラクティブ 2019/12〜: mobile (React Native chat, Flutter/Swift/Kotlin 歩行分析), serverless Lambda (災害情報サイト)",
+      "リッケイ 2022/06〜: Laravel BrSE兼開発 → mobile → leader お客様の5名チーム",
+      "2024/10〜: BrSE dự án AWS移行・DX",
+      "Thể hiện sự phát triển dev → leader → BrSE"
+    ],
+    "short": "2018年に、ベトナムのMagestoreでPHPのPOSシステムの開発を始めました。2019年12月から、日本のADインタラクティブで、主にモバイルアプリを開発しました。2022年6月からはリッケイで、LaravelのWeb開発とモバイル開発を担当しました。2024年10月からは、BrSEとしてAWS移行の案件を担当しています。",
+    "model": "時間の順に説明します。\n大学のときに、ベトナムの2つの会社でインターンをしました。\n卒業後、2018年1月からMagestoreで、PHPのMagentoを使ったPOSシステムを開発しました。オフラインでも使える機能などを担当しました。\n2019年9月からはVietISで、ReactとS3を使ったWebサービスを開発しました。\n2019年12月からは日本のADインタラクティブで働きました。React Nativeのチャットアプリや、Flutter、Swift、Kotlinの歩行分析アプリを開発しました。災害情報サイトでは、Lambdaを使ったサーバーレスの構成も経験しました。\n2022年6月からはリッケイで働いています。最初はLaravelのWebシステムで、BrSEと開発の両方を担当しました。その後、AndroidやFlutterのアプリを開発し、お客様の5名チームで、リーダーも経験しました。\n2024年10月からは、BrSEとして、スーパーマーケット向け業務システムのAWS移行とDX案件を担当しています。",
+    "notes": [
+      "Đây là \"bản đồ\" để người phỏng vấn biết sẽ hỏi sâu vào đâu. Mỗi công ty nói 1–2 câu, không đi vào chi tiết.",
+      "Nhấn vào sự phát triển: dev → BrSE兼開発 → leader → BrSE. Câu chuyện này hợp với con đường PM/オンサイトリーダー của JD.",
+      "Lý do chuyển việc chưa cần nói. Nếu được hỏi thì trả lời theo BM06.",
+      "Tất cả thời gian khớp CV ✅."
+    ],
+    "vocab": [
+      ["職務経歴", "しょくむけいれき", "Quá trình làm việc"],
+      ["時間の順に", "じかんのじゅんに", "Theo thứ tự thời gian"],
+      ["卒業後", "そつぎょうご", "Sau khi tốt nghiệp"],
+      ["構成", "こうせい", "Cấu trúc, kiến trúc"],
+      ["両方", "りょうほう", "Cả hai"]
+    ],
+    "follow": [
+      [
+        "一番印象に残っているプロジェクトは何ですか。",
+        "今のAWS移行の案件です。お客様にAWSの仕組みを提案して、本番リリースまで担当できたからです。"
+      ],
+      [
+        "リーダーの経験について教えてください。",
+        "2024年にバイタルデバイスの案件で、お客様の5名チームのリーダー兼テックリードを担当しました。新卒で入社した日本人メンバー3名のサポートもしました。"
+      ],
+      [
+        "インターンでは何をしましたか。",
+        "C#とASP.NETで業務システムを開発しました。DKTでは、ECプラットフォームの機能開発もしました。"
+      ]
+    ]
+  },
+  {
+    "id": "T03",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "転職理由",
+    "q": "「転職を考えている理由を教えてください。」",
+    "vn": "Vì sao bạn muốn rời Rikkei?",
+    "eval": [
+      "Lý do có tích cực không (không chê công ty cũ).",
+      "Lý do có nhất quán với động lực ứng tuyển (T04) không.",
+      "Bạn có bỏ việc nhanh nếu vào NTQ không."
+    ],
+    "points": [
+      "Cảm ơn công ty hiện tại, không chê Rikkei, không nói lương",
+      "Muốn làm BrSE cho app mobile, team offshore lớn hơn, hướng tới PM / オンサイトリーダー",
+      "Dự án hiện tại chủ yếu AWS移行 nghiệp vụ, ít dùng kinh nghiệm mobile/PHP (xác nhận đúng sự thật)",
+      "Vị trí NTQ dùng được cả mobile, PHP, AWS + quản lý offshore",
+      "Nhất quán với 志望動機 (T04, BM05)"
+    ],
+    "short": "今の会社では、BrSEとして、お客様対応とオフショアチームの管理を経験しました。今後は、モバイルアプリの案件で、より大きなチームをまとめて、PMやオンサイトリーダーを目指したいと考えています。そのため、転職を考えました。",
+    "model": "リッケイでは、BrSEとしてお客様先に常駐し、要件のヒアリングからベトナムチームの管理まで経験できました。とても感謝しています。\n今の案件は、スーパーマーケット向け業務システムのAWS移行が中心です。とても良い経験ですが、これまでのモバイル開発やPHPの経験を活かす機会は、あまり多くありません。\n今後は、モバイルアプリの案件で、BrSEとしてより大きなオフショアチームを担当し、将来はPMやオンサイトリーダーになりたいと考えています。\n御社のポジションは、モバイル、PHP、AWSのすべてが関係していて、オフショアチームの管理も担当できます。自分の経験を一番活かせると思い、転職を考えました。",
+    "notes": [
+      "Câu này phụ thuộc vào lý do thật của bạn [要確認]. Câu trả lời dưới đây chỉ dựa trên những gì có trong hồ sơ (mong muốn PM / オンサイトリーダー, kinh nghiệm mobile, PHP, AWS). Hãy sửa cho đúng sự thật.",
+      "Cấu trúc: cảm ơn công ty hiện tại → điều muốn làm tiếp → vì sao công ty hiện tại khó đáp ứng → vì sao NTQ đáp ứng được.",
+      "Tuyệt đối không chê Rikkei, không nói lương thấp, không nói quá bận.",
+      "Câu 「モバイル開発やPHPの経験を活かす機会は、あまり多くありません」: ❓ hãy xác nhận đúng với tình hình thực tế. Nếu 値引きアプリ là app mobile (Q7 chưa trả lời) thì cần sửa câu này.",
+      "Phải khớp T04 và BM05. Ba câu này thường bị hỏi liên tiếp.",
+      "Nếu lý do thật là lương hoặc vị trí: có thể nói 「より責任のある立場で働きたい」 (muốn làm ở vị trí có trách nhiệm lớn hơn)."
+    ],
+    "vocab": [
+      ["転職", "てんしょく", "Chuyển việc"],
+      ["感謝", "かんしゃ", "Biết ơn"],
+      ["機会", "きかい", "Cơ hội"],
+      ["目指す", "めざす", "Hướng tới"],
+      ["まとめる", "まとめる", "Dẫn dắt, tổng hợp"]
+    ],
+    "follow": [
+      [
+        "今の会社で、PMになることはできないのですか。",
+        "はい、今の会社でも可能性はあります。最近、本部長から、現在担当しているお客様の案件全体をまとめるオンサイトリーダーにならないかと、お話をいただきました。評価していただいたことには、とても感謝しています。今のお客様とは長く仕事をしていて、システムについても理解が深まりました。今後は、その経験を活かして、より大きなプロジェクトや、新しいシステムの立ち上げに挑戦したいと考えています。御社では、これまでのモバイル開発やPHP、AWSの経験を活かしながら、BrSEとして経験を広げ、将来はPMとしてプロジェクト全体をまとめたいと考えています。"
+      ],
+      ["今の会社に相談しましたか。", "〔要確認〕"],
+      [
+        "今の案件はいつまでですか。引き継ぎは大丈夫ですか。",
+        "〔要確認：入社可能時期〕例：引き継ぎの期間を考えて、〔○月〕から入社できます。"
+      ]
+    ]
+  },
+  {
+    "id": "T04",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "志望動機（なぜNTQか）",
+    "q": "「当社を志望した理由を教えてください。」",
+    "vn": "Vì sao bạn ứng tuyển vào NTQ Japan?",
+    "eval": [
+      "Bạn có hiểu công việc của vị trí này không (đã đọc JD chưa).",
+      "Kinh nghiệm của bạn có khớp không.",
+      "Bạn có muốn gắn bó lâu dài không."
+    ],
+    "points": [
+      "Lý do 1: nội dung công việc (app mobile ngành giải trí, 要件調整〜オフショア管理〜AWS移行支援) khớp kinh nghiệm",
+      "Bằng chứng: thường trú tại khách, ヒアリング → 仕様説明 → 進捗報告",
+      "動画配信アプリ liên quan ngành giải trí (chỉ nói phạm vi layout tablet)",
+      "Lý do 2: キャリアパス PM / オンサイトリーダー",
+      "NTQ Solution 日本法人 làm cầu nối VN–JP; dùng 「御社」, không dùng 貴社"
+    ],
+    "short": "御社のBrSEのポジションでは、エンターテインメント業界のモバイルアプリ案件で、要件の調整からオフショアチームの管理、AWS移行の支援まで担当できると知りました。私のBrSE、PHP、AWS、モバイルの経験を、すべて活かせると思い、応募しました。",
+    "model": "理由は大きく2つあります。\n1つ目は、仕事の内容が私の経験と合っていることです。御社のポジションでは、エンターテインメント業界のモバイルアプリ案件で、要件の調整からオフショアチームの管理、AWS移行の支援まで担当できると知りました。私は今、お客様先に常駐して、要件のヒアリングから、ベトナム開発チームへの仕様説明、進捗報告まで担当しています。また、以前は動画配信アプリの開発も担当しました。\n2つ目は、キャリアパスです。御社では、将来PMやオンサイトリーダーを目指せると知りました。私も、将来はプロジェクト全体をまとめられるようになりたいと考えています。\n御社は、NTQ Solutionの日本法人として、日本のお客様とベトナムの開発チームをつないでいます。ベトナムと日本の両方で働いてきた私の経験を、この仕事で活かしたいと思い、応募しました。",
+    "notes": [
+      "Cấu trúc: 2 lý do (công việc khớp kinh nghiệm + con đường sự nghiệp) → kết nối với mô hình của NTQ.",
+      "「動画配信アプリ」 = 新映像アプリ (2023/02–04, Flutter, layout bản tablet) ✅. Đây là điểm liên quan tốt nhất với \"ngành giải trí\". Nhưng đừng nói quá: bạn chỉ làm layout bản tablet.",
+      "Nên thêm 1 điều cụ thể về NTQ (ví dụ dịch vụ, khách hàng, giá trị công ty) sau khi đọc trang web chính thức của NTQ [要確認]. Câu trả lời có thông tin riêng về công ty sẽ thuyết phục hơn nhiều.",
+      "Nội dung này khớp mục 志望の動機 trong CV đã gửi ✅. Người phỏng vấn sẽ so sánh với CV."
+    ],
+    "vocab": [
+      ["志望", "しぼう", "Nguyện vọng"],
+      ["応募", "おうぼ", "Ứng tuyển"],
+      ["調整", "ちょうせい", "Điều chỉnh, phối hợp"],
+      ["支援", "しえん", "Hỗ trợ"],
+      ["日本法人", "にほんほうじん", "Pháp nhân Nhật Bản (công ty con ở Nhật)"],
+      ["動画配信", "どうがはいしん", "Phát video (streaming)"]
+    ],
+    "follow": [
+      [
+        "当社のことを、どのくらい知っていますか。",
+        "東京に来てからヒエウさんと知り合い、御社の社員の方々と食事をしたり、一緒に出かけたりしました。皆さんが気さくで、社員同士のつながりがあり、成長の機会も多い会社だと感じました。ヒエウさんから新しいプロジェクトの話を聞いて、応募しました。"
+      ],
+      [
+        "他の会社にも応募していますか。",
+        "〔要確認〕例：はい、何社か応募しています。でも、仕事の内容が一番合っているのは御社です。"
+      ],
+      [
+        "エンターテインメント業界に興味がありますか。",
+        "はい。以前、映画やアニメを配信するアプリの開発に参加しました。多くの人が毎日使うサービスに関わりたいです。"
+      ]
+    ]
+  },
+  {
+    "id": "T05",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "現在のBrSE業務",
+    "q": "「現在のBrSEとしての仕事内容を、具体的に教えてください。」",
+    "vn": "Công việc BrSE hiện tại của bạn cụ thể là gì?",
+    "eval": [
+      "Bạn là BrSE thực thụ (làm việc với khách, truyền đạt spec, quản lý) hay chỉ là phiên dịch.",
+      "Phạm vi công việc so với JD: hearing, điều chỉnh spec, truyền đạt, tiến độ, báo cáo, đề xuất, AWS migration."
+    ],
+    "points": [
+      "Mở đầu 「大きく4つあります」",
+      "お客様対応: ヒアリング, 見積・提案書, 週次報告, リリース判定会 → 承認",
+      "チーム管理: 仕様説明, タスク割り当て, Backlog 進捗管理, 成果物確認 → báo khách",
+      "設計: AWSインフラ設計・設計レビュー",
+      "運用・障害対応: làm 窓口 giữa khách và team",
+      "8 hệ thống, một phần BrSE兼PM, 週5日常駐"
+    ],
+    "short": "スーパーマーケット向け業務システムのAWS移行とDX案件で、BrSEをしています。お客様先に週5日常駐しています。主な仕事は、要件のヒアリング、見積と提案、ベトナム開発チームへの仕様説明とタスク管理、週次の進捗報告です。本番で問題が起きたときの窓口も担当しています。",
+    "model": "仕事は大きく4つあります。\n1つ目は、お客様対応です。要件をヒアリングして整理し、見積と提案書を作って提出します。毎週、進捗を報告しています。リリースの前には、判定会で資料を説明して、お客様からリリースの承認をいただきます。\n2つ目は、チームの管理です。ベトナムの開発チームに要件と仕様を説明して、タスクを割り当てます。Backlogで進捗を管理し、成果物を確認してから、お客様に結果を報告します。\n3つ目は、設計です。各システムのAWSインフラ設計と、設計レビューを担当しています。\n4つ目は、運用と障害対応です。本番で問題が起きたときは、私がお客様と開発チームの間に入って対応します。\n担当しているシステムは8つで、一部の案件ではPMも担当しています。",
+    "notes": [
+      "4 nhóm này khớp mục 担当業務 trong CV (お客様対応／チーム管理／設計・構築／運用・障害対応) ✅.",
+      "Chọn 4 nhóm để người nghe dễ theo dõi. Nói 「大きく4つあります」 trước.",
+      "Đây là câu quan trọng nhất của buổi phỏng vấn. Hãy luyện đến mức nói tự nhiên.",
+      "Sau câu này, người phỏng vấn sẽ hỏi sâu: team bao nhiêu người (T06), PM ở案件 nào (T07), báo giá thế nào, 判定会 là gì."
+    ],
+    "vocab": [
+      ["見積", "みつもり", "Báo giá, ước lượng"],
+      ["提案書", "ていあんしょ", "Tài liệu đề xuất"],
+      ["判定会", "はんていかい", "Họp quyết định (release hay không)"],
+      ["承認", "しょうにん", "Phê duyệt"],
+      ["成果物", "せいかぶつ", "Sản phẩm bàn giao"],
+      ["窓口", "まどぐち", "Đầu mối liên lạc"]
+    ],
+    "follow": [
+      [
+        "リリース判定会では、何を説明しましたか。",
+        "テストの結果、残っている課題、リリースの手順などの資料を作って説明しました〔資料の内容：要確認〕。お客様からリリースの承認をいただきました。"
+      ],
+      [
+        "見積はどのように作りますか。",
+        "要件を機能ごとに分けて、開発チームと一緒に工数を出します〔方法：要確認〕。前提条件もはっきり書いて、お客様に説明します。"
+      ],
+      [
+        "1日の流れを教えてください。",
+        "〔要確認〕例：朝、チームの進捗を確認します。日中はお客様と打ち合わせをして、質問や課題をチームに伝えます。"
+      ]
+    ]
+  },
+  {
+    "id": "T06",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "チームの人数と自分の役割",
+    "q": "「何名のチームを担当していましたか。その中で、あなたの役割は何でしたか。」",
+    "vn": "Bạn phụ trách team bao nhiêu người? Vai trò của bạn trong team là gì?",
+    "eval": [
+      "Bạn có đáp ứng yêu cầu 10名以上 không.",
+      "Bạn có nói thật không (họ sẽ hỏi tiếp \"phía VN mấy người, phía Nhật mấy người\").",
+      "Bạn hiểu rõ phạm vi quản lý của mình không."
+    ],
+    "points": [
+      "Phía Nhật có 4 người",
+      "Trực tiếp phối hợp với 6 người phía Việt Nam, gồm cả leader và BrSE. Chưa rõ tổng số người phía Việt Nam.",
+      "Việc của bạn: 仕様説明, タスク割り当て, 進捗管理, 成果物確認",
+      "Không nói 「10名を管理しました」; không nhận 人事評価 nếu không làm",
+      "Với team 10名以上: chia vai trò với leader / tech lead phía VN"
+    ],
+    "short": "日本側は4名です。ベトナム側では、リーダーとBrSEを含む6名と直接やり取りしています。私は日本側のBrSEとして、仕様の説明、タスクの割り当て、進捗管理、成果物の確認を担当しています。",
+    "model": "日本側は4名です。ベトナム側全体の人数は把握していませんが、私が直接やり取りしているのは、リーダーとBrSEを含めて6名です。\n私は日本側のBrSEとして、お客様の要件や仕様をベトナム側に説明し、タスクを割り当てています。Backlogで進捗を管理し、成果物を確認してから、お客様に報告しています。",
+    "notes": [
+      "Skill sheet D23 ghi 「チーム10名（ベトナム開発チームを含む）」. Khi phỏng vấn, nói rõ phía Nhật có 4 người và phía Việt Nam có 6 người mình trực tiếp phối hợp, gồm cả leader và BrSE. Chưa rõ tổng số người phía Việt Nam.",
+      "✅ Vai trò (Q1): giải thích spec, giao task, quản lý tiến độ, kiểm tra sản phẩm và báo cáo khách.",
+      "❓ Cần xác nhận nếu được hỏi về trách nhiệm đánh giá nhân sự.",
+      "Không bao giờ nói 「10名を管理しました」 nếu thực tế không phải vậy. Người phỏng vấn ở NTQ hiểu rất rõ mô hình offshore và sẽ hỏi chi tiết."
+    ],
+    "vocab": [
+      ["全体", "ぜんたい", "Toàn bộ"],
+      ["割り当て", "わりあて", "Phân công"],
+      ["指示", "しじ", "Chỉ thị, hướng dẫn"],
+      ["人事評価", "じんじひょうか", "Đánh giá nhân sự"],
+      ["役割を分ける", "やくわりをわける", "Chia vai trò"]
+    ],
+    "follow": [
+      [
+        "日本側のメンバーは何名ですか。",
+        "日本側は4名です。"
+      ],
+      [
+        "ベトナム側にリーダーはいますか。",
+        "はい、ベトナム側にはリーダーがいて、BrSEも別にいます。ベトナム側全体の人数は把握していませんが、私が直接やり取りしているのは、リーダーとBrSEを含めて6名です。"
+      ],
+      [
+        "10名以上のチームを管理した経験はありますか。",
+        "〔実際の経験による〕例：10名以上を一人で直接管理した経験はまだありません。今の案件では、ベトナム側の6名と直接やり取りし、仕様の説明や進捗管理を担当しています。"
+      ]
+    ]
+  },
+  {
+    "id": "T07",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "BrSE兼PMの経験",
+    "q": "「BrSE兼PMの案件では、PMとして何をしましたか。」",
+    "vn": "Ở các案件 bạn kiêm PM, bạn đã làm gì với vai trò PM?",
+    "eval": [
+      "Bạn có kinh nghiệm PM thực sự không (con đường PM trong JD).",
+      "Phạm vi: lịch trình, tiến độ, vấn đề, rủi ro, chất lượng, chi phí."
+    ],
+    "points": [
+      "Kiêm BrSE và PM ở 2 dự án. Ví dụ: đề xuất hạ tầng AWS để liên kết dữ liệu giữa các hệ thống bằng Glue, Lambda và EventBridge.",
+      "Backlog: フェーズ, ガントチャート, phát hiện chậm trễ sớm",
+      "週次報告 + tài liệu và giải thích tại リリース判定会",
+      "Ở案件 không làm PM: 他ベンダー調整, giao tiếp với khách, điều tra sự cố production",
+      "Nói thật về ngân sách / lợi nhuận 〔要確認〕"
+    ],
+    "short": "2つの案件でBrSE兼PMを担当しました。そのうち1つは、AWSのGlue、Lambda、EventBridgeを使ったシステム間のデータ連携案件です。PMとして、Backlogでスケジュールと進捗を管理し、お客様への報告やリリース判定会での説明も行いました。",
+    "model": "2つの案件でBrSE兼PMを担当しました。そのうち1つは、システム間でデータを連携する仕組みを作る案件です。AWSのGlue、Lambda、EventBridgeを使った新しい構成をお客様に提案し、設計から本番リリースまで担当しました。\nPMとしては、Backlogのガントチャートでスケジュールと進捗を管理し、遅れがあれば早めに対応を決めました。また、毎週お客様に進捗を報告し、リリース判定会では、自分で作成した資料を使って説明しました。",
+    "notes": [
+      "✅ Có trong hồ sơ: BrSE兼PM ở một số案件 (Q3). Backlog, Gantt, quản lý theo phase (Q2). Báo cáo tuần. 判定会. Ở案件 khác: phối hợp vendor khác, giao tiếp với khách, điều tra sự cố production (Q3).",
+      "❓ Cần bổ sung thông tin về dự án thứ hai nếu được hỏi. Xác nhận thêm việc quản lý vấn đề và rủi ro trên Backlog (F6) và phạm vi quản lý ngân sách.",
+      "Nếu không quản lý ngân sách, hãy nói thật: 「予算の管理は会社の上司が担当していました。私は見積を作成しました。」 [要確認]."
+    ],
+    "vocab": [
+      ["兼", "けん", "Kiêm"],
+      ["工程 / フェーズ", "こうてい", "Công đoạn, giai đoạn"],
+      ["遅れ", "おくれ", "Chậm, trễ"],
+      ["予算", "よさん", "Ngân sách"],
+      ["ベンダー", "—", "Nhà cung cấp (công ty IT khác)"]
+    ],
+    "follow": [
+      [
+        "課題やリスクも管理しましたか。",
+        "〔要確認 F6〕例：はい、Backlogで課題を登録して、担当者と期限を決めて管理しました。"
+      ],
+      ["予算や利益の管理もしましたか。", "〔要確認〕"],
+      ["PMとして一番大変だったことは何ですか。", "〔要確認：具体例〕"]
+    ]
+  },
+  {
+    "id": "T08",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "AWS移行案件での担当範囲",
+    "q": "「AWS移行の案件で、あなたが担当した範囲を教えてください。」",
+    "vn": "Trong dự án chuyển lên AWS, bạn phụ trách phần nào?",
+    "eval": [
+      "Bạn có phân biệt được việc của cả dự án và việc của bản thân không (độ trung thực).",
+      "Bạn có kinh nghiệm hỗ trợ migration (công việc của JD) không."
+    ],
+    "points": [
+      "Nêu 3 mảng: MDM → RDS for Oracle, SAP PI → DataSpider, 周辺業務システム → クラウド",
+      "Nói rõ 2 mảng đầu là プロジェクト全体, không phải phần của bạn",
+      "Phần của bạn: 周辺業務システム (EXE/Excel) → クラウド; ヒアリング, 見積・提案, AWSインフラ設計・レビュー",
+      "DataSpider 新規連携: 要件整理 → マッピング変更 → 検証環境テスト → 本番デプロイ",
+      "JP1: cùng đội vận hành của khách điều tra lỗi job"
+    ],
+    "short": "MDMのRDS for Oracleへの移行と、SAP PIからDataSpiderへの移行は、プロジェクト全体の作業です。私の担当は、EXEやExcelで運用していた周辺業務システムを、クラウドに移行することです。各システムのAWSインフラ設計と設計レビュー、見積と提案、進捗報告を担当しました。",
+    "model": "このプロジェクトでは、大きく3つの移行がありました。営業基幹マスタ、つまりMDMのRDS for Oracleへの移行、データ連携基盤のSAP PIからDataSpiderへの移行、そして周辺業務システムのクラウドへの移行です。\n最初の2つは、プロジェクト全体の作業で、私の担当ではありません。\n私の担当は、周辺業務システムの移行です。EXEやExcelで運用していたシステムを、クラウドに移行しました。お客様から要件をヒアリングして、見積と提案書を作り、各システムのAWSインフラ設計と設計レビューを担当しました。\n移行の後も、DataSpiderで新しいデータ連携を開発しました。お客様と、どのシステムのどのデータを連携するかを整理して、マッピングを変更し、検証環境でテストしてから、本番にデプロイしました。\nまた、JP1のジョブでエラーが起きたときは、お客様の運用チームと一緒に原因を調査しました。",
+    "notes": [
+      "✅ Có trong hồ sơ: phân chia phạm vi (Q4), phụ trách chuyển 周辺業務システム, thiết kế hạ tầng AWS và review thiết kế, phát triển liên kết mới trên DataSpider, hỗ trợ điều tra lỗi JP1 (Q4, CV).",
+      "❓ Cần xác nhận: các hệ thống 周辺 chạy trên dịch vụ AWS nào (EC2, ECS, Lambda...?). Kết nối on-prem và AWS bằng gì (VPN, Direct Connect?). Đây là câu hỏi tiếp theo chắc chắn sẽ gặp. Xem 03 §5.",
+      "Việc chủ động nói \"không phải phần của tôi\" làm tăng độ tin cậy. Người phỏng vấn sẽ tin các phần khác hơn.",
+      "Nếu bị hỏi sâu về DB migration: 「DBの移行作業は担当していませんが、方法は知識として理解しています」 rồi giải thích theo TQ09 [知識]."
+    ],
+    "vocab": [
+      [
+        "周辺業務システム",
+        "しゅうへんぎょうむシステム",
+        "Hệ thống nghiệp vụ xung quanh (vệ tinh)"
+      ],
+      ["運用", "うんよう", "Vận hành"],
+      ["データ連携", "データれんけい", "Liên kết dữ liệu"],
+      ["設計レビュー", "せっけいレビュー", "Review thiết kế"],
+      ["原因", "げんいん", "Nguyên nhân"]
+    ],
+    "follow": [
+      ["周辺業務システムは、AWSのどのサービスで動いていますか。", "〔要確認〕"],
+      ["オンプレとAWSは、どうつないでいますか。", "〔要確認〕"],
+      [
+        "なぜSAP PIからDataSpiderに変えたのですか。",
+        "プロジェクト全体の判断でした。目的は、連携処理の効率化と保守性の向上だと聞いています（CVに記載）。"
+      ]
+    ]
+  },
+  {
+    "id": "T09",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "技術提案の経験（EventBridge・Lambda・S3・Glue）",
+    "q": "「お客様に技術提案をした経験を教えてください。」",
+    "vn": "Hãy kể về kinh nghiệm đề xuất kỹ thuật cho khách hàng.",
+    "eval": [
+      "Tính chủ động: tự phát hiện vấn đề và đề xuất (yêu cầu bắt buộc của JD).",
+      "Năng lực thiết kế AWS / serverless (mục 歓迎).",
+      "Kết quả có cụ thể không."
+    ],
+    "points": [
+      "STAR – 状況: khách liên kết dữ liệu bằng JP1 + DataSpider",
+      "課題 cụ thể (vì sao đề xuất) 〔要確認〕",
+      "行動: đề xuất EventBridge・Lambda・S3・Glue, thiết kế hạ tầng, 本番リリース, giải thích luồng dữ liệu thật",
+      "Thông báo lỗi job qua Teams và メール",
+      "結果: một phần chạy không lỗi từ giữa 2025; khách tin tưởng → thêm案件",
+      "Nói đúng ai viết code Lambda 〔要確認〕"
+    ],
+    "short": "お客様のシステムは、JP1とDataSpiderでデータ連携をしていました。私は、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みを提案し、設計から本番リリースまで担当しました。エラーのときにTeamsとメールで通知する仕組みも作りました。一部は2025年の中頃から、エラーなく動いています。",
+    "model": "【状況】 お客様のシステムでは、JP1とDataSpiderを使って、データ連携をしていました。\n【課題】 〔課題：要確認。例：新しいデータ連携が必要になり、〜という問題がありました。〕\n【行動】 そこで、AWSのEventBridge、Lambda、S3、Glueを使ったデータ連携の仕組みを、お客様に提案しました。流れは、〔データの流れ：要確認〕です。私はインフラの設計を担当して、本番環境にリリースしました。また、ジョブでエラーが起きたとき、すぐに気づけるように、Teamsとメールで通知する仕組みも作りました。\n【結果】 この仕組みの一部は、2025年の中頃から現在まで、エラーなく動いています。お客様からも信頼をいただき、その後も新しい案件をいただいています。",
+    "notes": [
+      "Đây là bằng chứng mạnh nhất cho mục 歓迎 \"phát triển/vận hành bằng Lambda\". Nhưng chi tiết kỹ thuật (luồng dữ liệu, ai viết code Lambda, ngôn ngữ, cách gửi thông báo) chưa được xác nhận (F5). Hãy điền các chỗ 〔要確認〕 trước buổi phỏng vấn.",
+      "✅ Có trong hồ sơ: đề xuất EventBridge, Lambda, S3, Glue. Thiết kế hạ tầng. Release production. Thông báo lỗi qua Teams và email. Một phần chạy không lỗi từ giữa 2025 (Q5, Q8).",
+      "❓ Cần xác nhận (F5):",
+      "Mẫu A (theo lịch): EventBridge（スケジュール）→ Lambda → Glue（データ変換）→ S3",
+      "Mẫu B (theo sự kiện): S3にファイルが置かれる → EventBridge（ルール）→ Lambda／Glue → 連携先",
+      "Nếu bạn chỉ thiết kế và deploy, không viết code, hãy nói: 「Lambdaのコードは開発チームが書き、私は設計とデプロイ、レビューを担当しました。」 Câu này vẫn rất tốt cho vị trí BrSE."
+    ],
+    "vocab": [
+      ["仕組み", "しくみ", "Cơ chế, hệ thống"],
+      ["本番リリース", "ほんばんリリース", "Release lên production"],
+      ["通知", "つうち", "Thông báo"],
+      ["稼働", "かどう", "Vận hành, chạy"],
+      ["信頼", "しんらい", "Tin tưởng"]
+    ],
+    "follow": [
+      [
+        "なぜAWSのサービスを選びましたか。",
+        "〔実際の理由：要確認〕知識としての理由：サーバーの管理が不要で、使った分だけ料金がかかるからです。また、エラーの監視と通知も作りやすいです。"
+      ],
+      ["Lambdaのコードは、自分で書きましたか。", "〔要確認 F5〕"],
+      [
+        "通知はどうやって送っていますか。",
+        "〔要確認 F5〕知識として：例えば、Glueのジョブが失敗したイベントをEventBridgeで受けて、SNSでメールを送ります。Teamsには、LambdaからWebhookで送る方法があります。"
+      ]
+    ]
+  },
+  {
+    "id": "T10",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "要件ヒアリングの進め方",
+    "q": "「要件ヒアリングは、どのように進めていますか。」",
+    "vn": "Bạn tiến hành hearing yêu cầu như thế nào?",
+    "eval": [
+      "Bạn có quy trình hearing không (chuẩn bị → hỏi → tổng hợp → xác nhận).",
+      "Bạn có hiểu mục đích của khách, không chỉ chức năng không."
+    ],
+    "points": [
+      "Quy trình 3 bước: chuẩn bị → hỏi → tổng hợp và xác nhận lại với khách",
+      "Hỏi hiện trạng: 業務の流れ, システム, 困っていること",
+      "Hỏi 「なぜ必要か」 (mục đích), không chỉ 「何をしたいか」",
+      "Không hiểu thì hỏi ngay tại chỗ",
+      "Ví dụ thật: chuyển hệ thống EXE/Excel lên cloud; điều tra và đề xuất để làm rõ yêu cầu"
+    ],
+    "short": "まず、今の業務とシステムの使い方を確認します。次に、お客様が困っていることと、目的を聞きます。わからない点は、その場で質問します。必要なときは、私が調査して、案を出します。最後に、内容をまとめて、お客様に確認していただきます。",
+    "model": "ヒアリングは、3つのステップで進めています。\nまず、事前に質問を準備します〔要確認〕。今の業務の流れ、使っているシステム、困っていることを確認できるようにします。\n次に、ヒアリングでは、お客様の目的を聞きます。「何をしたいか」だけではなく、「なぜ必要か」も確認します。わからない点は、その場で質問します。\n最後に、聞いた内容を整理して、お客様に確認していただきます〔方法：要確認〕。\n例えば、EXEやExcelで運用していたシステムをクラウドに移行したときは、今の使い方と困っていることを聞いてから、移行の方法を提案しました。要件がはっきりしないときは、私が調査して案を出し、要件を明確にしました。",
+    "notes": [
+      "✅ Có trong hồ sơ: hearing và phân tích yêu cầu. \"Đóng góp làm rõ yêu cầu bằng đề xuất và điều tra\" (CV ※).",
+      "❓ Cần xác nhận: có chuẩn bị danh sách câu hỏi trước không. Có gửi biên bản họp (議事録) không. Xác nhận lại với khách bằng cách nào.",
+      "Điểm mấu chốt: 「何を」だけでなく「なぜ」を聞く. Đây là điều người phỏng vấn muốn nghe từ một BrSE."
+    ],
+    "vocab": [
+      ["要件", "ようけん", "Yêu cầu"],
+      ["事前に", "じぜんに", "Trước (khi)"],
+      ["目的", "もくてき", "Mục đích"],
+      ["整理", "せいり", "Sắp xếp, tổng hợp"],
+      ["明確にする", "めいかくにする", "Làm rõ"],
+      ["議事録", "ぎじろく", "Biên bản họp"]
+    ],
+    "follow": [
+      [
+        "お客様が専門用語を使ったとき、わからなかったらどうしますか。",
+        "その場で確認します。「〜というのは、〜という意味でよろしいでしょうか」と聞きます。わからないまま進めないようにしています。"
+      ],
+      [
+        "ヒアリングの内容は、どこに残していますか。",
+        "〔要確認〕例：議事録を作って、お客様とチームに共有しています。"
+      ],
+      [
+        "業務を知らないお客様の業界の場合は、どうしますか。",
+        "事前に業界の基本を調べます。ヒアリングでは、実際の業務の流れを見せていただくようにお願いします。"
+      ]
+    ]
+  },
+  {
+    "id": "T11",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "あいまいな要件への対応",
+    "q": "「お客様の要件があいまいなとき、どうしますか。」",
+    "vn": "Khi yêu cầu của khách mơ hồ, bạn làm gì?",
+    "eval": [
+      "Bạn có để yêu cầu mơ hồ trôi qua không (rủi ro lớn nhất của offshore).",
+      "Bạn có chủ động đề xuất phương án không."
+    ],
+    "points": [
+      "Không bắt đầu phát triển khi yêu cầu còn mơ hồ",
+      "Xác nhận mục đích, tình huống sử dụng; chia thành các mục cụ thể",
+      "Đưa khoảng 2 phương án để khách chọn",
+      "Phần chưa quyết: ghi 前提条件 + thỏa thuận hạn quyết định",
+      "Ví dụ STAR: liên kết DataSpider mới (連携元/連携先, データ項目 → マッピング → 検証環境 → デプロイ)"
+    ],
+    "short": "あいまいなまま、開発を始めないようにしています。まず、目的と使う場面を確認します。それでも決まらない場合は、私が案を2つくらい作って、お客様に選んでいただきます。決まらない部分は、前提条件として書いて、いつまでに決めるかも合意します。",
+    "model": "【状況】 お客様から、新しいデータ連携をしたいという依頼がありました。最初は、どのシステムのどのデータを連携するのか、はっきりしていませんでした〔要確認〕。\n【行動】 そこで、連携元と連携先のシステム、データの項目を、お客様と一つずつ整理しました。整理した内容でDataSpiderのマッピングを変更し、検証環境でテストしました。\n【結果】 テストで確認してから、本番にデプロイしました。\nこのように、あいまいな要件は、具体的な項目にして確認することが大切だと考えています。決められない部分は、前提条件として書いて、いつまでに決めるかもお客様と合意しています〔要確認〕。",
+    "notes": [
+      "✅ Có trong hồ sơ: phát triển liên kết mới trên DataSpider (làm rõ hệ thống và dữ liệu cần liên kết với khách → đổi mapping → test trên 検証環境 → deploy) (Q4, CV).",
+      "❓ Cần xác nhận: ban đầu yêu cầu có thật sự mơ hồ không. Có dùng 前提条件 (điều kiện tiền đề) và hạn chót quyết định không.",
+      "Kỹ thuật BrSE nên nhớ: 5W1H, đưa 2 phương án cho khách chọn, ghi 前提条件 (仮置き), đặt hạn chót cho câu trả lời của khách."
+    ],
+    "vocab": [
+      ["あいまい", "—", "Mơ hồ"],
+      ["連携元／連携先", "れんけいもと／れんけいさき", "Nguồn / đích liên kết"],
+      ["項目", "こうもく", "Mục, trường dữ liệu"],
+      ["前提条件", "ぜんていじょうけん", "Điều kiện tiền đề"],
+      ["合意", "ごうい", "Thống nhất, đồng ý"]
+    ],
+    "follow": [
+      [
+        "お客様がなかなか決めてくれないときは？",
+        "決まらないと、スケジュールにどんな影響があるかを説明します。そのうえで、期限を決めて回答をお願いします。"
+      ],
+      [
+        "開発チームが先に進みたいと言ったら？",
+        "決まっている部分から先に進めます。決まっていない部分は、前提条件として書いて、後で変わる可能性があることをチームに伝えます。"
+      ]
+    ]
+  },
+  {
+    "id": "T12",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "仕様の伝え方・誤解を防ぐ工夫",
+    "q": "「仕様をベトナムの開発チームに、どう伝えていますか。誤解を防ぐ工夫はありますか。」",
+    "vn": "Bạn truyền đạt spec cho team phát triển ở Việt Nam thế nào? Có cách nào để tránh hiểu sai không?",
+    "eval": [
+      "Kỹ năng cốt lõi của BrSE: không chỉ dịch mà còn truyền đạt ý nghĩa.",
+      "Cách bạn kiểm tra mức độ hiểu của team."
+    ],
+    "points": [
+      "Không chỉ dịch: giải thích cả 背景 và 目的",
+      "Cho thành viên nói lại phần đã hiểu, sửa 認識のずれ ngay",
+      "Không để 不明点: gom câu hỏi, xác nhận khách sớm",
+      "Nội dung khó / gấp: bạn đứng giữa giải thích trực tiếp",
+      "(Nếu có) dùng hình màn hình, ví dụ dữ liệu, QA表"
+    ],
+    "short": "お客様の言葉をそのまま翻訳するのではなく、背景と目的も一緒に説明しています。説明の後で、メンバーに理解した内容を話してもらい、ずれがあればその場で直します。不明点は、早めにお客様に確認します。",
+    "model": "お客様の言葉をそのまま翻訳して渡すのではなく、背景と目的も一緒に説明しています。具体的には、3つのことに気をつけています。\n1つ目は、「なぜこの機能が必要か」を説明することです。目的がわかると、メンバーも正しく判断できます。\n2つ目は、説明の後で、メンバーに理解した内容を話してもらうことです〔要確認〕。ずれがあれば、その場で直します。\n3つ目は、不明点を残さないことです。メンバーからの質問はまとめて、お客様に早めに確認します〔方法：要確認〕。\n説明が難しい内容や、急ぎの問題は、私が間に入って直接説明しています。",
+    "notes": [
+      "✅ Có trong hồ sơ: giải thích yêu cầu và spec cho team VN (Q1). Những gì khó giải thích cho team VN đều đi qua bạn (Q9).",
+      "❓ Cần xác nhận: có bảo thành viên giải thích lại không. Có dùng bảng Q&A (QA表) không. Giải thích bằng tiếng Việt hay tiếng Nhật, bằng tài liệu gì.",
+      "Nếu bạn dùng ví dụ dữ liệu, ảnh màn hình để giải thích, hãy thêm vào. Rất thuyết phục."
+    ],
+    "vocab": [
+      ["背景", "はいけい", "Bối cảnh"],
+      ["誤解", "ごかい", "Hiểu lầm"],
+      ["認識のずれ", "にんしきのずれ", "Hiểu khác nhau"],
+      ["不明点", "ふめいてん", "Điểm chưa rõ"],
+      ["間に入る", "あいだにはいる", "Đứng giữa (làm cầu nối)"]
+    ],
+    "follow": [
+      ["仕様書は誰が書きますか。", "〔要確認〕"],
+      [
+        "翻訳ツールは使いますか。",
+        "〔要確認〕例：参考に使うこともありますが、大事な部分は自分で確認して説明します。"
+      ],
+      ["QA表は使っていますか。", "〔要確認〕"]
+    ]
+  },
+  {
+    "id": "T13",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "進捗管理と報告",
+    "q": "「進捗は、どのように管理していますか。お客様にはどう報告していますか。」",
+    "vn": "Bạn quản lý tiến độ thế nào? Báo cáo cho khách ra sao?",
+    "eval": [
+      "Công cụ, tần suất, cách phát hiện chậm trễ sớm.",
+      "Nội dung báo cáo cho khách có rõ ràng không."
+    ],
+    "points": [
+      "Backlog: chia フェーズ, xem ガントチャート",
+      "Bạn giao task, team cập nhật trạng thái trên Backlog",
+      "Phát hiện sớm task có nguy cơ trễ → hỏi lý do → quyết định 対策",
+      "週次報告: 進捗, 課題, 来週の予定",
+      "Vấn đề lớn: không đợi báo cáo tuần, báo ngay (報連相)"
+    ],
+    "short": "Backlogで管理しています。プロジェクトをフェーズに分けて、ガントチャートでスケジュールを確認します。お客様には、毎週、進捗を報告しています。問題があれば、週次報告を待たないで、すぐに相談します。",
+    "model": "進捗はBacklogで管理しています。プロジェクトをフェーズに分けて、ガントチャートでスケジュールを確認します。\nチームのタスクは私が割り当てて、Backlogで状況を更新してもらいます〔要確認〕。遅れそうなタスクがあれば、早めに理由を確認して、対策を決めます。\nお客様には、毎週、進捗を報告しています。報告では、進捗、課題、次の週の予定を説明します〔報告の内容：要確認〕。\n大きな問題があるときは、週次報告を待たないで、すぐにお客様に相談しています。",
+    "notes": [
+      "✅ Có trong hồ sơ: Backlog, Gantt, phase (Q2). Báo cáo tuần (CV). Giao task trực tiếp, theo dõi tiến độ (Q1).",
+      "❓ Cần xác nhận: có họp ngắn hằng ngày với team không. Báo cáo tuần gồm mục gì, dùng định dạng gì (Excel, PowerPoint, Backlog?).",
+      "Câu 「週次報告を待たないで、すぐに相談」 thể hiện 報連相 (báo cáo, liên lạc, thảo luận). Đây là điều người Nhật đánh giá cao."
+    ],
+    "vocab": [
+      ["進捗", "しんちょく", "Tiến độ"],
+      ["週次報告", "しゅうじほうこく", "Báo cáo hằng tuần"],
+      ["課題", "かだい", "Vấn đề tồn đọng"],
+      ["対策", "たいさく", "Biện pháp đối phó"],
+      ["報連相", "ほうれんそう", "Báo cáo, liên lạc, thảo luận"]
+    ],
+    "follow": [
+      [
+        "毎日の進捗はどう確認しますか。",
+        "〔要確認〕例：毎朝、短いミーティングで確認します。"
+      ],
+      [
+        "タスクの割り当ては、どう決めますか。",
+        "メンバーのスキルと、今のタスクの量を見て決めます〔要確認〕。大きいタスクは、小さく分けてから割り当てます。"
+      ],
+      [
+        "進捗が遅れているのに「大丈夫です」と言われたら？",
+        "実際の成果物を見て確認します（詳細はSC04）。"
+      ]
+    ]
+  },
+  {
+    "id": "T14",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "本番障害への対応",
+    "q": "「本番環境で障害が起きたとき、どう対応しましたか。」",
+    "vn": "Khi có sự cố trên môi trường production, bạn đã xử lý thế nào?",
+    "eval": [
+      "Thứ tự xử lý đúng không: phạm vi ảnh hưởng → báo cáo đầu tiên → khôi phục → nguyên nhân → phòng tái phát.",
+      "Có bình tĩnh và giao tiếp tốt với khách không."
+    ],
+    "points": [
+      "Thứ tự: 影響範囲 → 第一報 → 暫定対応（復旧）→ 原因調査・恒久対応 → 再発防止",
+      "Ưu tiên khôi phục trước khi tìm nguyên nhân gốc",
+      "Ví dụ thật (lỗi job JP1, cùng đội vận hành của khách), chi tiết 〔要確認〕",
+      "Bạn là 窓口 giữa khách và team",
+      "Thông báo lỗi Teams/メール giúp phát hiện sớm"
+    ],
+    "short": "まず、影響の範囲を確認して、お客様にすぐ第一報を入れます。次に、ログを確認して原因を調査します。原因がわかったら、まず暫定対応で復旧して、その後、恒久対応と再発防止策を決めます。",
+    "model": "【状況】 〔時期と内容：要確認。例：2025年〇月に、JP1のジョブでエラーが起きて、データが連携されませんでした。〕\n【課題】 〔影響：要確認。例：店舗の業務に影響が出る可能性がありました。〕\n【行動】 まず、影響の範囲を確認して、お客様に第一報を入れました。次に、お客様の運用チームと一緒に、ジョブのログを確認して原因を調査しました。〔原因と対応：要確認〕\n【結果】 〔結果：要確認。例：〇時間で復旧しました。〕その後、再発防止策をお客様に報告しました。\n障害のときは、早く正確に報告することが一番大切だと考えています。",
+    "notes": [
+      "Hồ sơ ghi bạn hỗ trợ vận hành, điều tra và khôi phục sự cố, là đầu mối khi có vấn đề production. Nhưng chưa có ví dụ sự cố cụ thể [要確認]. Câu hỏi STAR cần một câu chuyện thật.",
+      "✅ Có trong hồ sơ: hỗ trợ vận hành sau go-live, điều tra và khôi phục sự cố (CV). Hỗ trợ đội vận hành của khách điều tra lỗi JP1 (Q4). Vấn đề gấp trên production đều đi qua bạn (Q9). Xây dựng thông báo lỗi qua Teams/email (Q5).",
+      "❓ Cần xác nhận: một sự cố cụ thể (khi nào, hiện tượng gì, nguyên nhân, xử lý, thời gian khôi phục, biện pháp phòng tái phát).",
+      "Thứ tự 5 bước: 影響範囲 → 第一報 → 暫定対応（復旧）→ 原因調査・恒久対応 → 再発防止. Ưu tiên khôi phục trước, tìm nguyên nhân gốc sau.",
+      "Liên kết: cơ chế thông báo lỗi bạn đã xây dựng chính là một biện pháp phát hiện sớm. Hãy nói điều này."
+    ],
+    "vocab": [
+      ["障害", "しょうがい", "Sự cố"],
+      ["影響範囲", "えいきょうはんい", "Phạm vi ảnh hưởng"],
+      ["第一報", "だいいっぽう", "Báo cáo đầu tiên"],
+      ["暫定対応", "ざんていたいおう", "Xử lý tạm thời"],
+      ["恒久対応", "こうきゅうたいおう", "Xử lý triệt để"],
+      ["再発防止", "さいはつぼうし", "Phòng tái phát"]
+    ],
+    "follow": [
+      [
+        "原因が、ベトナムチームのミスだったらどうしますか。",
+        "お客様には、チームとして謝罪して報告します。チームの中では、人を責めるのではなく、仕組みで防ぐ方法を考えます（例：レビューやテストの追加）。"
+      ],
+      ["夜や休日に障害が起きたら？", "〔要確認：現在の運用体制〕"],
+      [
+        "障害を減らすために、何をしましたか。",
+        "エラーのときにTeamsとメールで通知する仕組みを作りました。早く気づくことができます。"
+      ]
+    ]
+  },
+  {
+    "id": "T15",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "オフショア開発の難しさ",
+    "q": "「オフショア開発で、一番難しいことは何ですか。」",
+    "vn": "Điều khó nhất trong phát triển offshore là gì?",
+    "eval": [
+      "Bạn có hiểu thực tế offshore không, hay chỉ trả lời chung chung.",
+      "Bạn đã làm gì để giải quyết khó khăn đó."
+    ],
+    "points": [
+      "Khó nhất: truyền đạt 「書いていない期待」 của khách",
+      "Khách Nhật coi trọng chất lượng chi tiết, tính dễ dùng",
+      "Hậu quả: 「仕様どおりなのにイメージと違う」",
+      "Cách làm: giải thích 背景・目的, xác nhận 不明点 sớm, bạn đứng giữa khi khó / gấp",
+      "Không nói tiêu cực về người Việt; có thể nêu 時差2時間, văn hóa báo cáo"
+    ],
+    "short": "一番難しいのは、仕様書に書いていない、お客様の期待を伝えることだと思います。そのため、背景や目的も一緒に説明して、不明点は早めにお客様に確認するようにしています。",
+    "model": "一番難しいのは、お客様の「書いていない期待」を、チームに正しく伝えることだと思います。\n日本のお客様は、細かい品質や使いやすさを大切にします。でも、仕様書に書いていないことは、オフショアのチームには伝わりにくいです。その結果、「仕様どおりに作ったのに、お客様のイメージと違う」ということが起きます。\nそのため、私は背景や目的も一緒に説明して、不明点は早めにお客様に確認するようにしています。また、説明が難しい内容や急ぎの問題は、私が間に入って対応しています。",
+    "notes": [
+      "Đây là câu hỏi về sự hiểu biết, không cần câu chuyện cụ thể. Nhưng nếu có ví dụ thật, hãy thêm 1 câu.",
+      "Có thể nêu thêm: chênh lệch múi giờ (2 tiếng), khác biệt văn hóa báo cáo (người Việt hay nói 「大丈夫です」 dù chưa xong). Đừng nói tiêu cực về người Việt Nam. Hãy nói như một \"đặc điểm cần quản lý\"."
+    ],
+    "vocab": [
+      ["期待", "きたい", "Kỳ vọng"],
+      ["伝わる", "つたわる", "Được truyền đạt"],
+      ["使いやすさ", "つかいやすさ", "Tính dễ sử dụng"],
+      ["時差", "じさ", "Chênh lệch múi giờ"],
+      ["文化の違い", "ぶんかのちがい", "Khác biệt văn hóa"]
+    ],
+    "follow": [
+      [
+        "日本とベトナムの働き方の違いは何だと思いますか。",
+        "日本では、早めの報告と細かい確認が大切にされます。ベトナムでは、まず進めてから相談することが多いと思います。BrSEは、その間をつなぐ役割だと思います。"
+      ],
+      [
+        "品質を上げるために、何をしていますか。",
+        "成果物を確認してから、お客様に報告しています。詳しくはSC10の内容です。"
+      ]
+    ]
+  },
+  {
+    "id": "T16",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "強み",
+    "q": "「あなたの強みは何ですか。」",
+    "vn": "Điểm mạnh của bạn là gì?",
+    "eval": [
+      "Điểm mạnh có liên quan đến công việc BrSE không.",
+      "Có bằng chứng (kết quả) không."
+    ],
+    "points": [
+      "Điểm mạnh 1: 橋渡し giữa khách và offshore (常駐 週5日)",
+      "Bằng chứng: khách tin tưởng → DX案件 毎年4〜5件 (không nói số tiền)",
+      "Điểm mạnh 2: 課題を見つけて提案する力 (AWS serverless → 本番リリース)",
+      "Học liên tục: năm 2026 lấy 2 chứng chỉ AWS"
+    ],
+    "short": "私の強みは、お客様とオフショアチームの橋渡しです。お客様先に常駐して、要望を聞いて整理し、ベトナムの開発チームにわかりやすく説明しています。その結果、お客様から信頼をいただき、周辺業務のDX案件を毎年4〜5件いただいています。",
+    "model": "私の強みは2つあります。\n1つ目は、お客様とオフショアチームの橋渡しです。お客様先に週5日常駐して、要望を聞いて整理し、ベトナムの開発チームにわかりやすく説明しています。本番で問題が起きたときも、すぐに間に入って対応しています。その結果、お客様から信頼をいただき、DX案件を毎年4〜5件いただいています。\n2つ目は、課題を見つけて提案する力です。お客様のデータ連携に対して、AWSのサーバーレスの仕組みを提案し、本番リリースまで担当しました。\n新しい技術の勉強も続けていて、2026年にはAWSの資格を2つ取りました。",
+    "notes": [
+      "✅ Có trong hồ sơ: thường trú 5 ngày/tuần (F3). Sự tin tưởng của khách → 4–5 dự án DX/năm (Q9). Đề xuất AWS (Q5). Năm 2026 lấy SAP và Security Specialty ✅.",
+      "Không nói số tiền (khoảng 2億円) theo quyết định F4.",
+      "Khớp mục 自己PR trong CV ✅."
+    ],
+    "vocab": [
+      ["強み", "つよみ", "Điểm mạnh"],
+      ["橋渡し", "はしわたし", "Làm cầu nối"],
+      ["要望", "ようぼう", "Mong muốn, yêu cầu"],
+      ["提案力", "ていあんりょく", "Năng lực đề xuất"],
+      ["案件", "あんけん", "Dự án, vụ việc"]
+    ],
+    "follow": [
+      [
+        "周りの人からは、どんな人だと言われますか。",
+        "〔要確認〕例：「相談しやすい」「最後まで責任を持つ」と言われることが多いです。"
+      ],
+      [
+        "その強みを、当社でどう活かしますか。",
+        "お客様の要望を整理して、オフショアチームにわかりやすく伝えることで、手戻りを減らしたいです。"
+      ]
+    ]
+  },
+  {
+    "id": "T17",
+    "set": "top20",
+    "priority": "High",
+    "label": "実務で使ったAWSサービス",
+    "q": "「実務で使ったAWSサービスを教えてください。資格の知識とは分けて話してください。」",
+    "vn": "Hãy kể các dịch vụ AWS bạn đã dùng thực tế, tách riêng phần kiến thức học qua chứng chỉ.",
+    "eval": [
+      "Kinh nghiệm thực tế và kiến thức chứng chỉ có bị lẫn lộn không.",
+      "Mức độ sâu thực tế."
+    ],
+    "points": [
+      "Tách rõ 実務 và 知識",
+      "実務: EventBridge, Lambda, S3, Glue (đề xuất → 本番); AWSインフラ設計・レビュー",
+      "RDS for Oracle: dự án dùng, nhưng DB移行 không phải phần của bạn",
+      "Trước đây: AppSync + S3 (歩行分析), Lambda + API Gateway + S3, CodeCommit / CodeDeploy (災害情報サイト)",
+      "VPC / bảo mật: học qua chứng chỉ và môi trường AWS cá nhân",
+      "5 chứng chỉ còn hiệu lực; SAA đã hết hạn"
+    ],
+    "short": "実務で使ったのは、EventBridge、Lambda、S3、Glueです。データ連携の仕組みを提案して、設計から本番リリースまで担当しました。以前は、AppSyncとS3をモバイルアプリで使い、LambdaとAPI Gatewayにも、APIをデプロイしました。VPCやIAMの細かい設計は、主に資格の勉強と、個人のAWS環境で学びました。",
+    "model": "実務と知識に分けて説明します。\n実務では、今の案件で、EventBridge、Lambda、S3、Glueを使ったデータ連携を提案し、設計から本番リリースまで担当しました。また、各システムのAWSインフラ設計と、設計レビューもしています。RDS for Oracleもプロジェクトで使っていますが、DBの移行作業は私の担当ではありませんでした。\n前の会社では、歩行分析アプリで、AppSyncでデータを同期し、S3からセンサーの新しいバージョンをダウンロードしました。災害情報サイトでは、ReactのアプリをS3に、PythonのAPIをLambdaとAPI Gatewayにデプロイしました。ソースの管理とデプロイには、CodeCommitとCodeDeployを使いました。\nそれ以外の、例えばVPCのネットワーク設計や、セキュリティのサービスは、資格の勉強と、個人のAWS環境での練習で学びました。",
+    "notes": [
+      "✅ Có trong hồ sơ: tất cả dịch vụ trên đều có trong CV, kèm dự án.",
+      "Câu 「DBの移行作業は私の担当ではありませんでした」 rất quan trọng (R3).",
+      "Câu cuối thể hiện sự trung thực, đồng thời cho thấy có kiến thức rộng [知識].",
+      "❓ Cần xác nhận: trong \"thiết kế hạ tầng AWS\" của các hệ thống, bạn đã thiết kế VPC, Security Group, IAM role thực tế chưa? Nếu đã thiết kế, hãy đưa vào phần 実務."
+    ],
+    "vocab": [
+      ["実務", "じつむ", "Công việc thực tế"],
+      ["知識", "ちしき", "Kiến thức"],
+      ["同期", "どうき", "Đồng bộ"],
+      ["個人の環境", "こじんのかんきょう", "Môi trường cá nhân"]
+    ],
+    "follow": [
+      [
+        "資格がたくさんありますが、実務とどうつながっていますか。",
+        "資格の勉強で、AWS全体の設計の考え方を学びました。今の案件で、サービスを選ぶときや、設計レビューのときに役に立っています。"
+      ],
+      [
+        "Solutions Architect Associateは持っていますか。",
+        "2021年に取得しましたが、有効期限が切れています。今は上位のProfessionalを持っています。"
+      ],
+      [
+        "個人のAWS環境では、何を作りましたか。",
+        "個人で作った資格の学習システム（Exam Practice Platform）を、Terraformで環境を作って、AWS CodeBuildで自動でデプロイしました〔構成：要確認〕。"
+      ]
+    ]
+  },
+  {
+    "id": "T18",
+    "set": "top20",
+    "priority": "High",
+    "label": "PHP・Laravelの経験",
+    "q": "「PHPの経験は何年ですか。最後にコードを書いたのはいつですか。」",
+    "vn": "Bạn có bao nhiêu năm PHP? Lần cuối viết code là khi nào?",
+    "eval": [
+      "Đủ mức 基礎知識 PHP của JD không.",
+      "Có thể trao đổi kỹ thuật với team offshore và khách không."
+    ],
+    "points": [
+      "Tổng 約2年",
+      "Magento 1・2 約1年4か月 (Magestore, POS)",
+      "Laravel 約8か月 (2022/06–2023/01, BrSE兼開発, 店頭端末 và 太陽光発電所AI保安)",
+      "Nói thật: code lần cuối 2023年1月",
+      "Hiện vẫn đọc code, trao đổi spec / 見積 với team"
+    ],
+    "short": "PHPの経験は約2年です。Magestoreで、Magentoを約1年4か月、リッケイで、Laravelを約8か月使いました。最後にコードを書いたのは、2023年1月です。今は管理の仕事が中心ですが、コードを読んで、仕様や見積について開発チームと話すことはできます。",
+    "model": "PHPの経験は、合わせて約2年です。\n最初の会社のMagestoreで、Magento 1と2を使ったPOSシステムを、約1年4か月開発しました。オフラインでも使える機能などを担当しました。\nリッケイでは、2022年6月から2023年1月まで、Laravelで2つのWebシステムを開発しました。店舗のタブレットで使うシステムと、太陽光発電所の保安システムです。この時は、BrSEと開発の両方を担当しました。\n最後にコードを書いたのは、2023年1月です。今はBrSEの仕事が中心ですが、コードを読んで、仕様や見積について開発チームと話すことはできます。",
+    "notes": [
+      "✅ Có trong hồ sơ: PHP khoảng 2 năm (skill sheet Q20). Magento 2018/01–2019/04. Laravel 2022/06–2023/01. Code lần cuối 2023/01 (Q6).",
+      "Nói thật về khoảng trống (từ 2023 không code PHP). JD chỉ yêu cầu 基礎知識, nên điều này không phải vấn đề lớn.",
+      "❓ Cần xác nhận: trong 2 dự án Laravel, bạn đã dùng chức năng gì (Eloquent, migration, authentication, API, queue?). Nên nhớ 1–2 chức năng cụ thể đã làm.",
+      "Kiến thức PHP/Laravel cơ bản để trả lời câu hỏi tiếp theo: xem file 04."
+    ],
+    "vocab": [
+      ["合わせて", "あわせて", "Tổng cộng"],
+      ["保安", "ほあん", "Bảo an, an toàn"],
+      ["店舗", "てんぽ", "Cửa hàng"],
+      ["中心", "ちゅうしん", "Trọng tâm"]
+    ],
+    "follow": [
+      ["Laravelでは、どんな機能を作りましたか。", "〔要確認〕"],
+      ["PHPのバージョンは何でしたか。", "〔要確認〕"],
+      [
+        "今、Laravelのコードをレビューできますか。",
+        "はい、基本的なレビューはできます。N+1の問題や、バリデーション、SQLインジェクションの対策などを確認します。"
+      ]
+    ]
+  },
+  {
+    "id": "T19",
+    "set": "top20",
+    "priority": "High",
+    "label": "モバイル開発の経験",
+    "q": "「モバイル開発の経験を教えてください。」",
+    "vn": "Hãy kể về kinh nghiệm phát triển mobile.",
+    "eval": [
+      "Đủ kiến thức mobile cho dự án app ngành giải trí không.",
+      "Đã làm cả native và cross-platform không."
+    ],
+    "points": [
+      "Tổng 約3年6か月",
+      "Native: Android Java/Kotlin (位置情報アプリ, タッチでメール), iOS Swift (歩行分析)",
+      "Cross-platform: Flutter (動画配信: chỉ layout tablet; 歩行分析 với AppSync), React Native (chat, push)",
+      "Leader お客様の5名チーム (Android, 2024)",
+      "App cá nhân trên Google Play / App Store"
+    ],
+    "short": "モバイル開発は約3年6か月です。AndroidはJavaとKotlin、iOSはSwiftを使いました。クロスプラットフォームは、FlutterとReact Nativeの経験があります。動画配信アプリでは、Flutterでタブレット版のレイアウトを担当しました。個人でも、アプリをGoogle PlayとApp Storeに公開しています。",
+    "model": "モバイル開発は、合わせて約3年6か月です。\nネイティブでは、AndroidのJavaとKotlinの経験があります。位置情報アプリや、ICカードを使ったときに保護者に通知するアプリを開発しました。iOSのSwiftは、歩行分析アプリで使いました。\nクロスプラットフォームでは、FlutterとReact Nativeの経験があります。Flutterでは、映画やアニメを配信するアプリで、タブレット版のレイアウトを担当しました。歩行分析アプリでは、AWSのAppSyncでサーバーとデータを同期しました。React Nativeでは、チャットアプリで、プッシュ通知やグループチャットの機能を開発しました。\nまた、2024年には、Androidアプリの案件で、お客様の5名チームのリーダーも担当しました。\n個人では、数独のアプリをGoogle PlayとApp Storeに公開しています。",
+    "notes": [
+      "✅ Có trong hồ sơ: tất cả các dự án mobile (CV). Tổng thời gian khoảng 3 năm 6 tháng (tính từ thời gian dự án).",
+      "Liên kết với ngành giải trí: 新映像アプリ (phát phim, drama, anime). Nhưng phạm vi chỉ là layout bản tablet ✅. Đừng nói như thể bạn làm cả app.",
+      "Swift chỉ khoảng 5 tháng (skill sheet). Nếu bị hỏi sâu về iOS native, hãy nói thật mức độ."
+    ],
+    "vocab": [
+      ["ネイティブ", "—", "Native"],
+      ["位置情報", "いちじょうほう", "Thông tin vị trí"],
+      ["保護者", "ほごしゃ", "Phụ huynh"],
+      ["公開", "こうかい", "Công khai, phát hành"],
+      ["配信", "はいしん", "Phát (video, nội dung)"]
+    ],
+    "follow": [
+      [
+        "動画配信アプリでは、動画の再生も担当しましたか。",
+        "いいえ、私はタブレット版のレイアウトを担当しました〔要確認〕。"
+      ],
+      [
+        "FlutterとReact Nativeでは、どちらが好きですか。",
+        "どちらも良い点があります。案件の条件、例えばチームのスキルや必要な機能で選ぶべきだと思います（TQ14）。"
+      ],
+      [
+        "iOSの審査で困ったことはありますか。",
+        "〔要確認：個人アプリの公開経験〕"
+      ]
+    ]
+  },
+  {
+    "id": "T20",
+    "set": "top20",
+    "priority": "Very High",
+    "label": "逆質問（何か質問はありますか）",
+    "q": "「最後に、何か質問はありますか。」",
+    "vn": "Cuối cùng, bạn có câu hỏi nào không?",
+    "eval": [
+      "Mức độ quan tâm đến công việc.",
+      "Bạn có suy nghĩ về việc sẽ làm sau khi vào công ty không.",
+      "Không hỏi gì = điểm trừ."
+    ],
+    "points": [
+      "Chuẩn bị 2–3 câu hỏi",
+      "Hỏi về team dự án (số người VN/JP), BrSE có trực tiếp làm việc với khách không",
+      "Hỏi về kỹ thuật app (native / cross), kỳ vọng 3 tháng đầu, điều kiện lên PM",
+      "Không hỏi điều đã có trong JD, không hỏi lương / nghỉ phép đầu tiên",
+      "Mở đầu lịch sự 「〜させていただいてもよろしいでしょうか」, kết thúc cảm ơn"
+    ],
+    "short": "",
+    "model": "1. 配属予定のプロジェクトでは、ベトナム側と日本側は、それぞれ何名くらいのチームですか。\n2. お客様とのやり取りは、BrSEが直接担当しますか。それとも、PMや営業の方と一緒に担当しますか。\n3. モバイルアプリは、ネイティブとクロスプラットフォームの、どちらで開発していますか。\n4. 入社してから最初の3か月で、どんなことを期待されていますか。\n5. PMやオンサイトリーダーになるためには、どんな経験が必要ですか。\n6. 勤務場所は、御社のオフィスですか。それとも、お客様先ですか。",
+    "notes": [
+      "Không hỏi những điều đã ghi trong JD (lương tối đa, số ngày WFH). Không hỏi về lương, nghỉ phép, làm thêm giờ đầu tiên.",
+      "Nếu người phỏng vấn đã trả lời câu hỏi của bạn trong buổi phỏng vấn, hãy nói: 「〜については先ほど伺ったので、別の質問をさせてください。」"
+    ],
+    "vocab": [
+      ["配属", "はいぞく", "Phân bổ (vào bộ phận, dự án)"],
+      ["勤務場所", "きんむばしょ", "Nơi làm việc"],
+      ["期待", "きたい", "Kỳ vọng"],
+      ["伺う", "うかがう", "Nghe, hỏi (khiêm nhường)"]
+    ],
+    "follow": []
+  },
+  {
+    "id": "TQ01",
+    "set": "tech",
+    "priority": "Very High",
+    "label": "EC2とLambdaの違い・Lambdaの制限",
+    "q": "「EC2とLambdaの違いと、使い分けを教えてください。Lambdaの制限は何ですか。」",
+    "vn": "EC2 khác Lambda thế nào, khi nào dùng cái nào? Lambda có giới hạn gì?",
+    "eval": ["Hiểu bản chất serverless. Biết giới hạn khi thiết kế."],
+    "points": [
+      "EC2 = 仮想サーバー, tự quản lý OS / パッチ; hợp với xử lý chạy lâu",
+      "Lambda = serverless, chạy khi có イベント, 従量課金",
+      "Giới hạn: tối đa 15分, コールドスタート, 同時実行数",
+      "Xử lý > 15 phút: Glue / ECS Fargate / Step Functions",
+      "Liên kết kinh nghiệm thực tế (データ連携)"
+    ],
+    "short": "EC2は仮想サーバーで、OSの管理は自分で行います。Lambdaはサーバーレスで、イベントが来たときだけコードが動き、使った分だけ料金がかかります。ただ、Lambdaは1回の実行が最大15分という制限があります。",
+    "model": "EC2は仮想サーバーです。OSの管理やパッチの適用は、自分で行います。長い時間動く処理や、細かい設定が必要なシステムに向いています。\nLambdaはサーバーレスで、イベントが来たときだけコードが動きます。サーバーの管理は不要で、使った分だけ料金がかかります。短い処理や、イベントで動く処理に向いています。\nLambdaの制限は、1回の実行が最大15分であること、最初の実行が遅くなるコールドスタートがあること、同時に実行できる数に上限があることです。\n私の案件では、データ連携の処理で、Lambdaを使いました〔Lambdaの役割：要確認〕。",
+    "notes": [
+      "Cách trả lời: so sánh (quản lý / tính phí / phù hợp với gì) → giới hạn → kinh nghiệm của bạn. Câu cuối biến kiến thức thành kinh nghiệm [実務]."
+    ],
+    "vocab": [
+      ["仮想サーバー", "かそうサーバー", "Server ảo"],
+      ["適用", "てきよう", "Áp dụng"],
+      ["向いている", "むいている", "Phù hợp"],
+      ["上限", "じょうげん", "Giới hạn trên"]
+    ],
+    "follow": [
+      [
+        "15分を超える処理はどうしますか。",
+        "Glueや、ECSのFargateを使います。処理を分けて、Step Functionsでつなぐ方法もあります。"
+      ],
+      [
+        "LambdaからRDSに接続するときの注意点は？",
+        "同時に多くの接続が作られるので、RDS Proxyを使います。"
+      ],
+      [
+        "コールドスタートの対策は？",
+        "プロビジョニングされた同時実行を使います。パッケージを小さくすることも大切です。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ02",
+    "set": "tech",
+    "priority": "High",
+    "label": "サーバーレスのメリット・デメリット",
+    "q": "「サーバーレスのメリットとデメリットを教えてください。」",
+    "vn": "Ưu và nhược điểm của serverless.",
+    "eval": ["Kiến thức serverless (mục 歓迎). Có nhìn được cả hai mặt không."],
+    "points": [
+      "Ưu: không quản lý server, tự scale, 従量課金",
+      "Nhược: giới hạn thời gian chạy, コールドスタート",
+      "Nhược: khó nhìn toàn bộ luồng khi nhiều dịch vụ",
+      "Tải cao liên tục có thể đắt hơn EC2",
+      "Cách khắc phục từ kinh nghiệm: thông báo lỗi Teams / メール"
+    ],
+    "short": "メリットは、サーバーの管理が不要で、自動でスケールし、使った分だけ料金がかかることです。デメリットは、実行時間の制限やコールドスタートがあることと、処理の流れ全体が見えにくくなることです。",
+    "model": "メリットは3つあります。サーバーの管理が不要なこと、アクセスに合わせて自動でスケールすること、使った分だけ料金がかかることです。\nデメリットは、Lambdaの15分のような実行時間の制限や、コールドスタートがあることです。また、サービスが多くなると、処理の流れ全体が見えにくくなります。\nそのため、私の案件では、ジョブのエラーをTeamsとメールで通知して、すぐに気づけるようにしました。",
+    "notes": [
+      "Nói 3 ưu + 2–3 nhược. Đưa cách khắc phục nhược điểm bằng kinh nghiệm thực tế (thông báo lỗi) [実務]. Bổ sung nếu bị hỏi: khi tải lớn liên tục có thể đắt hơn EC2, vendor lock-in."
+    ],
+    "vocab": [
+      ["不要", "ふよう", "Không cần"],
+      ["見えにくい", "みえにくい", "Khó nhìn thấy"],
+      ["気づく", "きづく", "Nhận ra"]
+    ],
+    "follow": [
+      [
+        "サーバーレスが向いていないのは、どんなケースですか。",
+        "ずっと高い負荷が続く処理や、長い時間かかる処理です。その場合は、EC2やECSのほうが安いこともあります。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ03",
+    "set": "tech",
+    "priority": "High",
+    "label": "EventBridgeとイベント駆動",
+    "q": "「EventBridgeとは何ですか。なぜ使いましたか。」",
+    "vn": "EventBridge là gì, vì sao bạn dùng?",
+    "eval": [
+      "Có hiểu dịch vụ mình đã đề xuất không (độ tin cậy của kinh nghiệm)."
+    ],
+    "points": [
+      "EventBridge nhận イベント, dùng ルール chuyển đến ターゲット (Lambda, SNS...)",
+      "Có thể chạy theo スケジュール",
+      "Event-driven → 疎結合",
+      "Vai trò thật trong luồng của bạn 〔要確認〕",
+      "Retry / DLQ khi lỗi"
+    ],
+    "short": "EventBridgeは、イベントを受け取って、ルールに合うイベントを、Lambdaなどのターゲットに送るサービスです。スケジュールで処理を動かすこともできます。私の案件では、データ連携の処理を動かすきっかけとして使いました〔要確認〕。",
+    "model": "EventBridgeは、AWSのサービスやアプリから来るイベントを受け取って、ルールに合うものを、LambdaやSNSなどのターゲットに送るサービスです。決まった時間に処理を動かすこともできます。\nイベント駆動にすると、システム同士が疎結合になるので、片方を変えても、もう片方への影響が少なくなります。\n私の案件では、〔役割：要確認。例：決まった時間にデータ連携を始めるため〕と、ジョブが失敗したことを検知して通知するために使いました〔要確認〕。",
+    "notes": [
+      "❓ Hãy xác nhận vai trò thực tế của EventBridge trong luồng của bạn (chạy theo lịch, bắt sự kiện S3, hay bắt lỗi Glue)."
+    ],
+    "vocab": [
+      ["ルール", "—", "Quy tắc"],
+      ["ターゲット", "—", "Đích"],
+      ["片方", "かたほう", "Một bên"],
+      ["検知", "けんち", "Phát hiện"]
+    ],
+    "follow": [
+      [
+        "JP1のスケジュールと何が違いますか。",
+        "JP1はサーバーに入れて使うツールです。EventBridgeはサーバーレスなので、サーバーの管理が不要です。"
+      ],
+      [
+        "イベントが失敗したらどうなりますか。",
+        "EventBridgeは再試行します。それでも失敗したイベントは、DLQに送ることができます。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ04",
+    "set": "tech",
+    "priority": "High",
+    "label": "VPC・サブネット・セキュリティグループ",
+    "q": "「VPC、サブネット、セキュリティグループについて説明してください。」",
+    "vn": "Giải thích VPC, subnet, security group.",
+    "eval": ["Kiến thức cơ bản của thiết kế hạ tầng."],
+    "points": [
+      "VPC = mạng riêng trên AWS",
+      "Subnet nằm trong 1 AZ; public (có route đến IGW) / private (đặt DB)",
+      "Security Group: theo instance, chỉ allow, ステートフル",
+      "Network ACL: theo subnet, allow + deny, ステートレス",
+      "Private ra internet qua NAT Gateway; S3 dùng VPC endpoint"
+    ],
+    "short": "VPCは、AWSの中の自分専用のネットワークです。サブネットは、VPCを分けたもので、インターネットに出られるパブリックサブネットと、出られないプライベートサブネットがあります。セキュリティグループは、サーバーごとのファイアウォールです。",
+    "model": "VPCは、AWSの中の自分専用のネットワークです。\nサブネットはVPCを分けたもので、1つのAZの中に作ります。インターネットゲートウェイへの経路があるのがパブリックサブネット、ないのがプライベートサブネットです。データベースは、プライベートサブネットに置きます。\nセキュリティグループは、インスタンスごとのファイアウォールです。許可のルールだけを書きます。ステートフルなので、戻りの通信は自動で許可されます。\nネットワークACLはサブネットごとで、許可と拒否を書けます。ステートレスなので、戻りの通信も許可する必要があります。",
+    "notes": [
+      "[知識]. ❓ Nếu khi thiết kế hạ tầng bạn đã thiết kế VPC / SG, hãy thêm 1 câu kinh nghiệm thực tế."
+    ],
+    "vocab": [
+      ["専用", "せんよう", "Dành riêng"],
+      ["許可／拒否", "きょか／きょひ", "Cho phép / từ chối"],
+      ["戻りの通信", "もどりのつうしん", "Kết nối chiều về"]
+    ],
+    "follow": [
+      [
+        "プライベートサブネットからインターネットに出るには？",
+        "パブリックサブネットにNATゲートウェイを置きます。S3だけなら、VPCエンドポイントを使うと安くなります。"
+      ],
+      [
+        "オンプレとAWSをつなぐ方法は？",
+        "インターネット経由のSite-to-Site VPNと、専用線のDirect Connectがあります。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ05",
+    "set": "tech",
+    "priority": "High",
+    "label": "IAMロールと最小権限",
+    "q": "「IAMユーザーとIAMロールの違いは何ですか。最小権限とは何ですか。」",
+    "vn": "IAM user khác IAM role? Least privilege là gì?",
+    "eval": ["Kiến thức bảo mật cơ bản (bạn có Security Specialty)."],
+    "points": [
+      "IAM user: thông tin xác thực dài hạn",
+      "IAM role: thông tin tạm thời (STS), an toàn hơn; dùng cho Lambda / EC2",
+      "最小権限 + ví dụ cụ thể (Lambda chỉ đọc 1 bucket)",
+      "Không ghi access key trong code; mật khẩu trong Secrets Manager",
+      "Deny rõ ràng luôn được ưu tiên"
+    ],
+    "short": "IAMユーザーは、長く使う認証情報を持ちます。IAMロールは、一時的な認証情報を使うので、より安全です。LambdaやEC2には、ロールで権限を与えます。最小権限は、必要な権限だけを与えることです。",
+    "model": "IAMユーザーは、人やアプリのためのアカウントで、パスワードやアクセスキーなど、長く使う認証情報を持ちます。\nIAMロールは、一時的な認証情報を使います。期限があるので、ユーザーのアクセスキーより安全です。LambdaやEC2がAWSのサービスを使うときは、ロールで権限を与えます。\n最小権限は、仕事に必要な権限だけを与えることです。例えば、S3のファイルを読むだけのLambdaには、そのバケットの読み取り権限だけを与えます。\nまた、アクセスキーをコードに書かないこと、パスワードはSecrets Managerで管理することも大切です。",
+    "notes": ["[知識]. Ví dụ Lambda dễ liên kết với kinh nghiệm thực tế."],
+    "vocab": [
+      ["権限を与える", "けんげんをあたえる", "Cấp quyền"],
+      ["期限", "きげん", "Hạn"],
+      ["読み取り", "よみとり", "Đọc"]
+    ],
+    "follow": [
+      ["ポリシーで許可と拒否がぶつかったら？", "明示的な拒否が優先されます。"],
+      [
+        "別のAWSアカウントのリソースを使うには？",
+        "相手のアカウントにロールを作って、そのロールを引き受けます（AssumeRole）。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ06",
+    "set": "tech",
+    "priority": "High",
+    "label": "RDSのマルチAZ・リードレプリカ・バックアップ",
+    "q": "「RDSのマルチAZとリードレプリカの違いは何ですか。バックアップはどうなっていますか。」",
+    "vn": "Multi-AZ khác read replica? Backup thế nào?",
+    "eval": ["Kiến thức RDS (CV có RDS for Oracle)."],
+    "points": [
+      "マルチAZ: high availability, standby đồng bộ ở AZ khác, failover tự động, không dùng để đọc",
+      "リードレプリカ: bất đồng bộ, dùng để đọc, có thể 昇格",
+      "Oracle: read replica có điều kiện license",
+      "Backup tự động tối đa 35日, khôi phục về thời điểm bất kỳ; snapshot thủ công giữ đến khi xóa"
+    ],
+    "short": "マルチAZは、高可用性のための機能です。別のAZに同期でスタンバイを作り、障害のときに自動で切り替わります。リードレプリカは、読み取りの負荷を分けるための機能で、非同期でコピーします。",
+    "model": "マルチAZは、高可用性のための機能です。別のAZに、同期でスタンバイを作ります。プライマリに障害があると、自動でスタンバイに切り替わります。普通の構成では、スタンバイは読み取りに使えません。\nリードレプリカは、読み取りの負荷を分けるための機能です。非同期でコピーするので、少し遅れることがあります。必要なら、プライマリに昇格できます。Oracleの場合は、ライセンスの条件があります。\nバックアップは、自動バックアップで最大35日間保存できて、その期間の好きな時点に戻せます。手動のスナップショットは、削除するまで残ります。",
+    "notes": [
+      "[知識]. Nếu bị hỏi \"dự án của bạn có dùng Multi-AZ không\" → [要確認]. Hãy chú ý: việc chuyển MDM là phần của cả dự án."
+    ],
+    "vocab": [
+      ["昇格", "しょうかく", "Nâng cấp (thành DB chính)"],
+      ["時点", "じてん", "Thời điểm"],
+      ["削除", "さくじょ", "Xóa"]
+    ],
+    "follow": [
+      [
+        "RPOとRTOとは？",
+        "RPOは、どの時点までのデータを戻せるか、RTOは、どのくらいの時間で復旧するかの目標です。"
+      ],
+      [
+        "別のリージョンに備えるには？",
+        "スナップショットを別のリージョンにコピーするか、クロスリージョンのリードレプリカを使います。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ07",
+    "set": "tech",
+    "priority": "High",
+    "label": "CloudWatchとCloudTrailの違い",
+    "q": "「CloudWatchとCloudTrailの違いは何ですか。」",
+    "vn": "CloudWatch khác CloudTrail thế nào?",
+    "eval": ["Kiến thức giám sát và kiểm toán, liên quan đến điều tra sự cố."],
+    "points": [
+      "CloudWatch: giám sát trạng thái (メトリクス, ログ, アラーム → SNS)",
+      "CloudTrail: ghi ai, khi nào, gọi API nào (監査)",
+      "Khi sự cố: xem CloudWatch trước, nghi thay đổi cấu hình thì xem CloudTrail",
+      "Đặt thời gian lưu log (chi phí)"
+    ],
+    "short": "CloudWatchは、システムの状態を監視するサービスです。メトリクスやログを見て、アラームを設定できます。CloudTrailは、誰が、いつ、どのAPIを使ったかを記録するサービスです。",
+    "model": "CloudWatchは、システムの状態を監視するサービスです。CPUやエラーの数などのメトリクスや、アプリのログを確認できます。閾値を超えたら、アラームでSNSに通知できます。\nCloudTrailは、誰が、いつ、どのAPIを使ったかを記録するサービスです。設定を変えた人を調べるときや、監査のときに使います。\n障害のときは、まずCloudWatchのログとメトリクスで何が起きたかを確認して、設定の変更が原因かもしれないときは、CloudTrailで確認します。",
+    "notes": [
+      "Câu cuối cho thấy bạn biết dùng cả hai trong quy trình điều tra sự cố. Đây là điểm ăn tiền."
+    ],
+    "vocab": [
+      ["状態", "じょうたい", "Trạng thái"],
+      ["記録", "きろく", "Ghi lại"],
+      ["超える", "こえる", "Vượt quá"]
+    ],
+    "follow": [
+      [
+        "ログをたくさん保存すると、何が問題ですか。",
+        "コストが上がります。保存期間を決めて、古いログはS3に移します。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ08",
+    "set": "tech",
+    "priority": "Very High",
+    "label": "オンプレからAWSへの移行の進め方",
+    "q": "「オンプレミスからAWSへの移行は、どんな手順で進めますか。」",
+    "vn": "Các bước chuyển từ on-premise lên AWS.",
+    "eval": [
+      "Công việc của JD (hỗ trợ AWS migration). Có hiểu toàn bộ quy trình không."
+    ],
+    "points": [
+      "5 bước: 現状調査 → 移行方針 → AWS構成設計・移行計画 → テスト・リハーサル → 本番切替・監視",
+      "移行方針 theo từng hệ thống (7R: rehost / replatform / refactor...)",
+      "Có 手順書 và kế hoạch 切り戻し",
+      "Kinh nghiệm của bạn: hệ thống EXE/Excel → cloud; ヒアリング, 見積・提案, 設計・レビュー, 判定会",
+      "Quan trọng nhất: khảo sát hiện trạng (liên kết / job ẩn)"
+    ],
+    "short": "まず、今のシステムを調査して、システムごとに移行の方針を決めます。次に、AWSの構成を設計して、移行の手順と切り戻しの計画を作ります。テストとリハーサルをしてから、本番を切り替えて、その後は監視をします。",
+    "model": "大きく5つのステップで進めます。\n1つ目は、現状の調査です。サーバー、データ、他のシステムとの連携を確認します。\n2つ目は、移行の方針を決めることです。そのまま移すか、マネージドサービスに変えるか、作り直すかを、システムごとに決めます。\n3つ目は、AWSの構成の設計と、移行の計画です。手順書と切り戻しの計画も作ります。\n4つ目は、テストとリハーサルです。\n5つ目は、本番の切り替えと、その後の監視です。\n今の案件では、EXEやExcelで運用していたシステムをクラウドに移行しました。私は、ヒアリング、見積と提案、AWSインフラ設計とレビュー、リリース判定会での説明を担当しました。",
+    "notes": [
+      "Kiến thức (5 bước) + kinh nghiệm (phạm vi bạn đã làm). Nếu được hỏi 7R, hãy giải thích bằng bảng ở 2.8. Chuyển MDM lên RDS for Oracle là ví dụ của Replatform."
+    ],
+    "vocab": [
+      ["手順書", "てじゅんしょ", "Tài liệu quy trình"],
+      ["作り直す", "つくりなおす", "Làm lại"],
+      ["方針", "ほうしん", "Phương châm, chiến lược"]
+    ],
+    "follow": [
+      [
+        "移行で一番大切なことは何ですか。",
+        "現状の調査だと思います。見えていない連携やジョブがあると、移行の後に問題になります。"
+      ],
+      [
+        "7Rとは何ですか。",
+        "移行の方針の種類です。例えば、そのまま移すリホスト、マネージドサービスに変えるリプラットフォーム、作り直すリファクタなどがあります。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ09",
+    "set": "tech",
+    "priority": "High",
+    "label": "Oracleの移行方法・データ確認・切り戻し",
+    "q": "「OracleのDBをRDS for Oracleに移行する方法を教えてください。データの整合性と、切り戻しはどうしますか。」",
+    "vn": "Cách chuyển DB Oracle lên RDS for Oracle? Kiểm tra tính nhất quán dữ liệu và rollback thế nào?",
+    "eval": [
+      "Kiến thức DB migration. Có tách thực tế và kiến thức không (điều này quan trọng nhất)."
+    ],
+    "points": [
+      "Câu đầu: DB移行 của MDM là プロジェクト全体, không phải phần của bạn → trả lời bằng 知識",
+      "Oracle Data Pump: đơn giản, nhưng dữ liệu lớn thì 停止時間 dài",
+      "AWS DMS: copy toàn bộ rồi 差分同期 → 停止時間 ngắn",
+      "整合性: so sánh 件数, 合計金額, chức năng validation của DMS",
+      "切り戻し: giữ DB cũ, quyết định điều kiện và thủ tục trước khi cutover"
+    ],
+    "short": "MDMのDB移行は、プロジェクト全体の作業で、私は担当していません。知識としては、Oracle Data Pumpでエクスポートとインポートをする方法と、AWS DMSで全体をコピーしてから、差分を同期する方法があります。",
+    "model": "まず、MDMのDB移行は、プロジェクト全体の作業で、私の担当ではありませんでした。知識として説明します。\n方法は主に2つあります。1つ目は、Oracle Data Pumpでエクスポートして、RDSにインポートする方法です。シンプルですが、データが大きいと停止時間が長くなります。2つ目は、AWS DMSで全体をコピーしてから、変更の差分を同期する方法です。停止時間を短くできます。\nデータの整合性は、テーブルごとの件数や、金額の合計を比べて確認します。DMSにもデータ検証の機能があります。\n切り戻しのために、古いDBはしばらく残しておきます。どんな問題が起きたら戻すかという条件と、戻す手順を、切替の前に決めておきます。",
+    "notes": [
+      "Câu đầu tiên rất quan trọng (tách phạm vi). Sau đó chỉ trả lời bằng kiến thức [知識].",
+      "Oracle → RDS for Oracle là migration cùng loại DB, nên không cần đổi schema (không cần SCT). RMAN không dùng được với RDS thông thường (chỉ RDS Custom).",
+      "DMS full load + CDC: cần bật supplemental logging ở DB nguồn."
+    ],
+    "vocab": [
+      ["整合性", "せいごうせい", "Tính nhất quán"],
+      ["差分", "さぶん", "Phần chênh lệch"],
+      ["件数", "けんすう", "Số bản ghi"],
+      ["合計", "ごうけい", "Tổng"],
+      ["停止時間", "ていしじかん", "Thời gian dừng"]
+    ],
+    "follow": [
+      [
+        "担当していないのに、なぜ知っていますか。",
+        "資格の勉強と、プロジェクトのメンバーから話を聞いて学びました〔要確認〕。"
+      ],
+      [
+        "停止時間を短くするには？",
+        "DMSで差分を同期して、最後の切替だけ短い時間で行います。リハーサルで時間を測ることも大切です。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ10",
+    "set": "tech",
+    "priority": "High",
+    "label": "MVCとLaravelのリクエストの流れ",
+    "q": "「MVCとは何ですか。Laravelでリクエストが処理される流れを説明してください。」",
+    "vn": "MVC là gì? Giải thích luồng xử lý request trong Laravel.",
+    "eval": [
+      "Kiến thức PHP cơ bản nhất. Bạn có thực sự đã dùng Laravel không."
+    ],
+    "points": [
+      "MVC: Model (dữ liệu, logic), View (hiển thị), Controller (nhận request, nối Model và View)",
+      "Ưu điểm: tách vai trò, dễ bảo trì",
+      "Luồng Laravel: index.php → middleware → routing → controller → Eloquent model → Blade / JSON",
+      "Kinh nghiệm thật: 2 dự án Laravel",
+      "Controller lớn → tách Service class"
+    ],
+    "short": "MVCは、Model、View、Controllerに役割を分ける設計です。Laravelでは、リクエストが来ると、ルーティングでコントローラーが決まり、ミドルウェアでログインなどをチェックします。コントローラーがモデルでデータを取得して、ビューやJSONを返します。",
+    "model": "MVCは、役割を3つに分ける設計です。Modelはデータと業務のロジック、Viewは画面の表示、Controllerはリクエストを受けて、ModelとViewをつなぐ役割です。役割が分かれているので、保守しやすくなります。\nLaravelでは、まずpublicのindex.phpがリクエストを受けて、アプリを起動します。次に、ミドルウェアで、ログインやCSRFトークンなどをチェックします。ルーティングで、どのコントローラーを使うかが決まります。コントローラーは、Eloquentのモデルでデータを取得して、BladeのビューやJSONを返します。\n私は、店頭端末システムと太陽光発電所の保安システムで、Laravelを使いました。",
+    "notes": [
+      "Đi theo thứ tự luồng: index.php → middleware → routing → controller → model → view / JSON. Câu cuối liên kết với kinh nghiệm [実務]. ❓ Nếu nhớ chức năng cụ thể đã làm, hãy thêm vào."
+    ],
+    "vocab": [
+      ["役割を分ける", "やくわりをわける", "Chia vai trò"],
+      ["保守", "ほしゅ", "Bảo trì"],
+      ["取得", "しゅとく", "Lấy (dữ liệu)"]
+    ],
+    "follow": [
+      [
+        "コントローラーが大きくなったら？",
+        "業務のロジックを、サービスクラスに分けます。"
+      ],
+      [
+        "web.phpとapi.phpの違いは？",
+        "web.phpは画面のためで、セッションやCSRFのチェックがあります。api.phpはAPIのためで、ステートレスです。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ11",
+    "set": "tech",
+    "priority": "High",
+    "label": "N+1問題とインデックス",
+    "q": "「N+1問題とは何ですか。インデックスについても教えてください。」",
+    "vn": "Vấn đề N+1 là gì? Giải thích về index.",
+    "eval": [
+      "Có nhận ra vấn đề hiệu năng hay gặp khi review code offshore không."
+    ],
+    "points": [
+      "N+1: ví dụ 100 đơn hàng → 101 query",
+      "Khắc phục: with() (Eager Loading)",
+      "Index = mục lục, tăng tốc WHERE / JOIN / ORDER BY",
+      "Nhược: INSERT / UPDATE chậm hơn, tốn dung lượng",
+      "Không dùng được khi có hàm trên cột / LIKE không khớp phần đầu; kiểm tra bằng EXPLAIN",
+      "Góc nhìn BrSE: điểm kiểm tra khi review sản phẩm offshore"
+    ],
+    "short": "N+1問題は、一覧を取得したあと、ループの中で関連するデータを1件ずつ取得するので、SQLがたくさん実行される問題です。Laravelでは、withでまとめて取得します。インデックスは、本の目次のようなもので、検索を速くします。ただ、登録や更新は少し遅くなります。",
+    "model": "N+1問題は、例えば注文を100件取得したあと、ループの中でお客様の情報を1件ずつ取得すると、SQLが101回実行される問題です。Laravelでは、withを使って、関連するデータをまとめて取得します。これをEager Loadingと言います。\nインデックスは、本の目次のようなもので、WHEREやJOINの検索を速くします。ただ、データの登録や更新は少し遅くなり、容量も使います。また、列に関数を使ったり、前方一致ではないLIKEを使ったりすると、インデックスが使われません。EXPLAINで確認できます。\nオフショアの成果物を確認するときも、N+1と、インデックスがあるかは、よく見るポイントです。",
+    "notes": [
+      "Dùng ví dụ con số (100 đơn hàng → 101 query) giúp dễ hiểu. Câu cuối liên kết với vai trò BrSE."
+    ],
+    "vocab": [
+      ["一覧", "いちらん", "Danh sách"],
+      ["関連する", "かんれんする", "Liên quan"],
+      ["目次", "もくじ", "Mục lục"],
+      ["前方一致", "ぜんぽういっち", "Khớp phần đầu chuỗi"]
+    ],
+    "follow": [
+      [
+        "複合インデックスで気をつけることは？",
+        "列の順番です。左の列から使わないと、インデックスが使われません。"
+      ],
+      [
+        "インデックスをたくさん作ってもいいですか。",
+        "よくないです。更新が遅くなるので、よく検索する列だけに作ります。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ12",
+    "set": "tech",
+    "priority": "High",
+    "label": "SQLインジェクション・XSS・CSRFの対策",
+    "q": "「SQLインジェクション、XSS、CSRFとは何ですか。対策を教えてください。」",
+    "vn": "SQL injection, XSS, CSRF là gì? Cách chống?",
+    "eval": ["Kiến thức bảo mật web cơ bản. Khách Nhật rất coi trọng bảo mật."],
+    "points": [
+      "SQLインジェクション: chống bằng プレースホルダー / binding; cẩn thận DB::raw",
+      "XSS: escape khi output (Blade {{ }})",
+      "CSRF: CSRF token (@csrf)",
+      "Mỗi loại: là tấn công gì → chống thế nào → Laravel làm gì",
+      "(Thêm) kiểm tra quyền bằng Policy, hash mật khẩu"
+    ],
+    "short": "SQLインジェクションは、入力にSQLを入れてデータベースを操作する攻撃で、プレースホルダーで防ぎます。XSSは、画面にスクリプトを入れる攻撃で、出力のときにエスケープします。CSRFは、ログインの状態を悪用して、意図しないリクエストを送る攻撃で、CSRFトークンで防ぎます。",
+    "model": "1つ目のSQLインジェクションは、入力の値にSQLを入れて、データベースを不正に操作する攻撃です。プレースホルダーを使って防ぎます。LaravelのEloquentやクエリビルダーは、自動でバインドしてくれますが、DB::rawに入力の値をそのまま入れないように注意します。\n2つ目のXSSは、画面にスクリプトを入れて、他のユーザーのブラウザで実行させる攻撃です。出力のときにエスケープして防ぎます。Bladeの二重の波かっこは、自動でエスケープします。\n3つ目のCSRFは、ログインしているユーザーに、意図しないリクエストを送らせる攻撃です。CSRFトークンで防ぎます。Laravelでは、フォームに@csrfを書きます。",
+    "notes": [
+      "Cấu trúc mỗi loại: \"là tấn công gì → chống thế nào → trong Laravel thì làm gì\". Nếu bị hỏi thêm, có thể nói về lỗi phân quyền (đổi ID để xem dữ liệu người khác) và OWASP Top 10."
+    ],
+    "vocab": [
+      ["攻撃", "こうげき", "Tấn công"],
+      ["不正に", "ふせいに", "Trái phép"],
+      ["悪用", "あくよう", "Lạm dụng"],
+      ["意図しない", "いとしない", "Ngoài ý muốn"]
+    ],
+    "follow": [
+      [
+        "他に気をつける脆弱性は？",
+        "権限のチェックです。URLのIDを変えるだけで、他の人のデータが見えないように、ポリシーで確認します。"
+      ],
+      [
+        "パスワードはどう保存しますか。",
+        "ハッシュにして保存します。Laravelでは、Hashを使います。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ13",
+    "set": "tech",
+    "priority": "High",
+    "label": "REST APIの設計とアプリの認証",
+    "q": "「REST APIを設計するとき、気をつけることは何ですか。モバイルアプリの認証はどうしますか。」",
+    "vn": "Lưu ý khi thiết kế REST API? Xác thực cho app mobile thế nào?",
+    "eval": ["Dự án app mobile luôn cần API. Kiến thức cần cho thiết kế spec."],
+    "points": [
+      "URL = tên resource, thao tác bằng HTTP method",
+      "Thống nhất status code và định dạng lỗi; version, phân trang",
+      "OpenAPI viết trước → team app và server làm song song, giảm hiểu sai (góc nhìn BrSE)",
+      "Xác thực: access token + refresh token, gửi trong header Authorization",
+      "Lưu token trong Keychain (iOS) / Keystore (Android)"
+    ],
+    "short": "URLはリソースの名前にして、操作はHTTPメソッドで分けます。ステータスコードとエラーの形式もそろえます。認証は、ログインのあとにトークンを発行して、アプリはそのトークンをヘッダーに付けて送ります。",
+    "model": "REST APIでは、URLをリソースの名前にして、取得はGET、登録はPOSTのように、操作をHTTPメソッドで分けます。ステータスコードとエラーの形式をそろえることも大切です。また、APIのバージョンや、一覧のページングも、最初に決めておきます。\nオフショア開発では、OpenAPIでAPIの仕様書を先に作ると、アプリのチームとサーバーのチームが、同時に開発できて、誤解も減ります。\nモバイルアプリの認証は、ログインのあとに、サーバーがアクセストークンとリフレッシュトークンを発行します。アプリは、アクセストークンをヘッダーに付けて、APIを呼びます。トークンは、iOSならKeychain、AndroidならKeystoreに安全に保存します。",
+    "notes": [
+      "Đoạn giữa (OpenAPI giúp làm song song và giảm hiểu sai) là góc nhìn BrSE. Đây là điểm khác biệt so với một dev thông thường."
+    ],
+    "vocab": [
+      ["そろえる", "—", "Thống nhất"],
+      ["仕様書", "しようしょ", "Tài liệu spec"],
+      ["同時に", "どうじに", "Đồng thời"],
+      ["安全に", "あんぜんに", "An toàn"]
+    ],
+    "follow": [
+      [
+        "401と403の違いは？",
+        "401は、認証されていないときです。403は、認証はされているけど、権限がないときです。"
+      ],
+      [
+        "トークンの期限が切れたら？",
+        "リフレッシュトークンで、新しいアクセストークンを取得します。リフレッシュトークンも切れたら、もう一度ログインしてもらいます。"
+      ],
+      [
+        "GETとPOSTの違いは？",
+        "GETはデータの取得で、何回実行しても結果が同じです。POSTはデータの登録で、実行するたびに新しいデータが作られます。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ14",
+    "set": "tech",
+    "priority": "High",
+    "label": "ネイティブとクロスプラットフォームの違い",
+    "q": "「ネイティブとクロスプラットフォームの違いと、どう選ぶかを教えてください。」",
+    "vn": "Native khác cross-platform thế nào, chọn ra sao?",
+    "eval": [
+      "Có thể tư vấn lựa chọn công nghệ cho khách không. Bạn đã làm cả hai loại."
+    ],
+    "points": [
+      "Native: hiệu năng cao nhất, dùng chức năng máy dễ, nhưng 2 codebase tốn chi phí",
+      "Cross-platform: 1 codebase, nhanh, rẻ; cần plugin, xử lý rất nặng có thể kém hơn",
+      "Tiêu chí chọn: hiệu năng, chức năng máy, kỹ năng team, ngân sách / lịch",
+      "Kinh nghiệm cả hai: Java / Kotlin / Swift và Flutter / React Native"
+    ],
+    "short": "ネイティブは、SwiftやKotlinでOSごとに開発するので、性能が高く、端末の機能も使いやすいです。クロスプラットフォームは、FlutterやReact Nativeで1つのコードから両方のアプリを作れるので、早く、安く開発できます。性能の要件、使う端末の機能、チームのスキル、予算で選びます。",
+    "model": "ネイティブは、iOSはSwift、AndroidはKotlinで、OSごとに開発します。性能が一番高く、カメラやBLEなどの端末の機能も使いやすいです。でも、コードが2つになるので、コストと時間がかかります。\nクロスプラットフォームは、FlutterやReact Nativeで、1つのコードから両方のアプリを作れます。早く、安く開発できます。ただ、端末の特別な機能はプラグインが必要で、とても重い処理では、ネイティブに負けることがあります。\n選ぶときは、性能の要件、使う端末の機能、チームのスキル、予算とスケジュールで決めます。\n私は、ネイティブではJavaとKotlin、Swift、クロスプラットフォームではFlutterとReact Nativeの経験があります。",
+    "notes": [
+      "So sánh → tiêu chí chọn → kinh nghiệm của bạn. Nếu bị hỏi \"app ngành giải trí nên chọn gì\", hãy nói 「要件によります」 kèm tiêu chí (DRM, chất lượng phát video, ngân sách) [知識]."
+    ],
+    "vocab": [
+      ["性能", "せいのう", "Hiệu năng"],
+      ["予算", "よさん", "Ngân sách"],
+      ["負ける", "まける", "Thua"]
+    ],
+    "follow": [
+      [
+        "FlutterとReact Nativeの違いは？",
+        "Flutterは、Dartで書いて、自分のエンジンで画面を描くので、両方のOSで同じ見た目になります。React Nativeは、JavaScriptで書いて、OSの部品を使います。Webのエンジニアには、React Nativeのほうが入りやすいです。"
+      ],
+      [
+        "新しい案件ならどちらを勧めますか。",
+        "要件によります。例えば、予算が限られていて、両方のOSを早く出したい場合は、Flutterを勧めます。"
+      ]
+    ]
+  },
+  {
+    "id": "TQ15",
+    "set": "tech",
+    "priority": "Medium",
+    "label": "プッシュ通知の仕組み",
+    "q": "「プッシュ通知の仕組みを説明してください。」",
+    "vn": "Giải thích cơ chế push notification.",
+    "eval": ["Có hiểu luồng hệ thống không. Có kinh nghiệm thực tế không."],
+    "points": [
+      "Xin quyền thông báo → OS cấp device token (APNs / FCM)",
+      "App đăng ký token lên server",
+      "Server gửi qua APNs / FCM → máy hiển thị thông báo",
+      "Token có thể thay đổi; Android 13 trở lên cần quyền",
+      "Kinh nghiệm: push trong app chat React Native"
+    ],
+    "short": "アプリが通知の許可をもらうと、OSがデバイストークンを発行します。アプリは、そのトークンをサーバーに登録します。サーバーは、iOSならAPNs、AndroidならFCMにメッセージを送り、端末に通知が表示されます。",
+    "model": "まず、アプリがユーザーに、通知の許可をお願いします。許可されると、iOSはAPNs、AndroidはFCMから、デバイストークンが発行されます。\nアプリは、そのトークンをサーバーに登録します。通知を送るときは、サーバーがAPNsやFCMにメッセージを送り、端末に通知が表示されます。\n注意点は、トークンが変わることがあるので、サーバーの情報を更新することです。また、Android 13からは、通知の許可が必要になりました。\n私は、React Nativeのチャットアプリで、新しいメッセージが届いたときのプッシュ通知を開発しました〔使ったサービス：要確認〕。",
+    "notes": [
+      "✅ App chat có chức năng hiển thị push notification khi có tin nhắn mới (CV). ❓ Đã dùng dịch vụ gì (Firebase? SNS?) [要確認]."
+    ],
+    "vocab": [
+      ["許可", "きょか", "Cho phép"],
+      ["登録", "とうろく", "Đăng ký"],
+      ["届く", "とどく", "Đến, được gửi đến"]
+    ],
+    "follow": [
+      [
+        "通知が届かないとき、何を確認しますか。",
+        "ユーザーが通知を許可しているか、トークンが正しく登録されているか、サーバーからの送信でエラーが出ていないかを確認します。"
+      ],
+      [
+        "AWSで通知を送るなら？",
+        "Amazon SNSのモバイルプッシュで、APNsやFCMに送ることができます。"
+      ]
+    ]
+  },
+  {
+    "id": "SC01",
+    "set": "scenario",
+    "priority": "Very High",
+    "label": "開発者が期限に間に合わない",
+    "q": "「開発者が、期限までにタスクを終わらせられないとわかりました。どうしますか。」",
+    "vn": "Bạn biết một developer sẽ không hoàn thành task trước hạn. Bạn làm gì?",
+    "eval": [
+      "Có tìm nguyên nhân trước không (không trách ngay).",
+      "Có phương án cụ thể không.",
+      "Có báo cáo khách sớm và đúng lúc không."
+    ],
+    "points": [
+      "Hỏi lý do chậm và thời gian còn cần (không trách ngay)",
+      "Kiểm tra ảnh hưởng đến lịch tổng thể / release",
+      "対策: chia task, nhờ người hỗ trợ, đổi ưu tiên, hỏi ngay điểm spec chưa rõ",
+      "Báo sớm 上司 và khách, kèm phương án (không đợi báo cáo tuần)",
+      "再発防止: xem lại cách 見積, theo dõi tiến độ hằng ngày"
+    ],
+    "short": "まず、遅れの理由と、あとどのくらいかかるかを、本人に確認します。そのうえで、タスクを分ける、他のメンバーに手伝ってもらう、優先順位を変えるなどの対策を考えます。お客様への影響がある場合は、早めに報告して、対策の案と一緒に相談します。",
+    "model": "4つのステップで対応します。\n1つ目は、事実の確認です。仕様がわからないのか、技術的に難しいのか、見積が少なかったのか、理由を本人に聞きます。\n2つ目は、影響の確認です。そのタスクが遅れると、全体のスケジュールやリリースに影響があるかを確認します。\n3つ目は、対策です。タスクを分けて他のメンバーと一緒に進める、仕様の不明点をすぐにお客様に確認する、優先順位の低いタスクを後にする、などを考えます。\n4つ目は、報告です。リリースに影響がある場合は、週次報告を待たないで、上司とお客様に早めに報告します。そのとき、対策の案も一緒に出します。\nその後、見積の方法や、毎日の進捗確認を見直して、同じことが起きないようにします。",
+    "notes": [
+      "Thứ tự: sự thật → ảnh hưởng → biện pháp → báo cáo → phòng tái phát. Câu 「週次報告を待たないで、早めに」 là 報連相, điều người Nhật coi trọng nhất. Khi báo cáo, luôn kèm phương án."
+    ],
+    "vocab": [
+      ["間に合う", "まにあう", "Kịp"],
+      ["事実", "じじつ", "Sự thật"],
+      ["手伝う", "てつだう", "Giúp đỡ"],
+      ["見直す", "みなおす", "Xem xét lại"]
+    ],
+    "follow": [
+      [
+        "メンバーを増やせない場合は？",
+        "優先順位をお客様と相談して、大事な機能から先にリリースする案を出します。"
+      ],
+      [
+        "本人のスキルが足りない場合は？",
+        "経験のあるメンバーとペアにして進めます。次からは、スキルに合ったタスクを割り当てます。"
+      ]
+    ]
+  },
+  {
+    "id": "SC02",
+    "set": "scenario",
+    "priority": "Very High",
+    "label": "開発中にお客様が要件を変えた",
+    "q": "「開発の途中で、お客様が要件を変えたいと言いました。どうしますか。」",
+    "vn": "Đang phát triển thì khách muốn đổi yêu cầu. Bạn làm gì?",
+    "eval": [
+      "Có nhận lời ngay không (nguy hiểm).",
+      "Có phân tích ảnh hưởng và thỏa thuận chính thức không.",
+      "Có giữ được quan hệ với khách không."
+    ],
+    "points": [
+      "Không nhận lời ngay; xác nhận nội dung và lý do thay đổi",
+      "Cùng team phân tích ảnh hưởng: 工数, スケジュール, 品質",
+      "Đưa phương án: thêm chi phí / lịch, hoán đổi chức năng, làm ở lần release sau",
+      "Thỏa thuận → 文書に残す, cập nhật spec và lịch, giải thích cho team",
+      "Không nhận thay đổi chỉ bằng 口頭"
+    ],
+    "short": "すぐに「できます」とは言わないで、まず変更の内容と理由を確認します。次に、チームと一緒に、工数、スケジュール、品質への影響を確認して、お客様に説明します。そのうえで、追加の費用やスケジュールの変更、他の機能との入れ替えなどの案を出して、合意します。",
+    "model": "まず、変更の内容と、変更したい理由を確認します。理由がわかると、もっと良い方法を提案できることもあります。\n次に、チームと一緒に、工数、スケジュール、品質への影響を見積もります。\nその結果をお客様に説明して、案を出します。例えば、追加の費用とスケジュールの変更、他の機能の優先順位を下げて入れ替える、次のリリースで対応する、などです。\nお客様と合意できたら、変更の内容を文書に残して、仕様書とスケジュールを更新し、チームに説明します。口頭だけで変更を受けないようにしています。",
+    "notes": [
+      "Từ khóa: 影響分析, 案を出す, 文書に残す. Không phản đối thay đổi; xử lý thay đổi bằng quy trình. Ghi nhớ khác biệt giữa 請負 và 準委任 (2.6)."
+    ],
+    "vocab": [
+      ["入れ替える", "いれかえる", "Hoán đổi"],
+      ["口頭", "こうとう", "Bằng lời nói"],
+      ["更新", "こうしん", "Cập nhật"],
+      ["影響", "えいきょう", "Ảnh hưởng"]
+    ],
+    "follow": [
+      [
+        "小さい変更でも、毎回このようにしますか。",
+        "小さい変更は、まとめて管理して、影響がないことを確認してから進めます。でも、記録は必ず残します。"
+      ],
+      [
+        "お客様が費用を払いたくないと言ったら？",
+        "SC08と同じように、範囲や優先順位を調整する案を出します。"
+      ]
+    ]
+  },
+  {
+    "id": "SC03",
+    "set": "scenario",
+    "priority": "Very High",
+    "label": "オフショアが日本語の仕様を誤解した",
+    "q": "「オフショアの開発者が、日本語の仕様を誤解して、違うものを作ってしまいました。どうしますか。」",
+    "vn": "Developer offshore hiểu sai spec tiếng Nhật và làm sai. Bạn làm gì?",
+    "eval": [
+      "Xử lý trước mắt (sửa, ảnh hưởng, báo cáo).",
+      "Tìm nguyên nhân gốc (không chỉ đổ lỗi cho người).",
+      "Cải tiến quy trình truyền đạt (điểm cốt lõi của BrSE)."
+    ],
+    "points": [
+      "Xử lý ngay: phạm vi đã làm sai, công sửa, ảnh hưởng lịch, báo khách nếu cần",
+      "Giải thích lại spec đúng kèm bối cảnh",
+      "Tìm nguyên nhân: spec mơ hồ? giải thích thiếu? thiếu cơ chế xác nhận?",
+      "Cải tiến: cho thành viên giải thích lại, dùng hình / ví dụ dữ liệu, làm nhỏ cho xem sớm",
+      "「伝え方の問題でもある」 (trách nhiệm của BrSE)"
+    ],
+    "short": "まず、どこまで違うものを作ったかと、修正にどのくらいかかるかを確認します。正しい仕様を、もう一度説明して、必要ならお客様にも報告します。そのあと、なぜ誤解が起きたかを考えて、伝え方を改善します。",
+    "model": "まず、すぐにできる対応をします。どこまで違うものを作ったか、修正にどのくらいかかるか、スケジュールに影響があるかを確認します。正しい仕様を、もう一度、背景と一緒に説明します。スケジュールに影響がある場合は、お客様にも報告します。\n次に、原因を考えます。仕様書の書き方があいまいだったのか、私の説明が足りなかったのか、確認の方法がなかったのかを確認します。\n最後に、改善です。例えば、説明の後でメンバーに理解した内容を話してもらう、画面のイメージやデータの例を使う、早い段階で小さく作って見せてもらう、などです。\n誤解は、メンバーだけの問題ではなく、伝え方の問題でもあると考えています。",
+    "notes": [
+      "Câu cuối 「伝え方の問題でもある」 thể hiện tinh thần trách nhiệm của BrSE. Đây là câu người phỏng vấn muốn nghe. ❓ Nếu có trường hợp thật, hãy kể bằng STAR."
+    ],
+    "vocab": [
+      ["誤解", "ごかい", "Hiểu lầm"],
+      ["修正", "しゅうせい", "Sửa"],
+      ["伝え方", "つたえかた", "Cách truyền đạt"],
+      ["早い段階", "はやいだんかい", "Giai đoạn sớm"],
+      ["手戻り", "てもどり", "Làm lại (rework)"]
+    ],
+    "follow": [
+      [
+        "修正の費用は、誰が負担しますか。",
+        "誤解の原因が私たちにある場合は、社内で対応します。お客様の仕様があいまいだった場合は、上司と相談して、お客様と話します。"
+      ]
+    ]
+  },
+  {
+    "id": "SC04",
+    "set": "scenario",
+    "priority": "High",
+    "label": "オフショアの進捗報告が正しくない",
+    "q": "「オフショアチームの進捗報告が、実際と違っていました。どうしますか。」",
+    "vn": "Báo cáo tiến độ của team offshore khác với thực tế. Bạn làm gì?",
+    "eval": [
+      "Hiểu văn hóa (khó báo tin xấu).",
+      "Có cách đo tiến độ khách quan không.",
+      "Có trách phạt không (không nên)."
+    ],
+    "points": [
+      "Xác nhận bằng 成果物 / test thực tế, không chỉ con số %",
+      "Nếu ảnh hưởng thì báo đúng tình hình cho khách ngay",
+      "Hỏi lý do, không trách",
+      "Tạo không khí dễ báo tin xấu",
+      "Đổi cách đo: task nhỏ, định nghĩa 「完了」 rõ ràng"
+    ],
+    "short": "報告の数字だけでなく、実際の成果物やテストの結果で確認するようにします。また、なぜ正しく報告できなかったかを、責めないで聞きます。問題を早く言ってくれたほうが助かると伝えて、報告しやすい雰囲気を作ります。",
+    "model": "まず、実際の状況を確認します。報告の数字ではなく、成果物や動く画面、テストの結果で確認します。お客様への報告に影響がある場合は、正しい状況をすぐに伝えます。\n次に、理由を聞きます。責めるのではなく、なぜ実際と違う報告になったかを聞きます。「遅れていると言いにくかった」ということもあると思います。\nそのうえで、2つのことをします。1つ目は、報告しやすい雰囲気を作ることです。問題を早く言ってくれたほうが助かる、と伝えます。2つ目は、進捗の測り方を変えることです。タスクを小さく分けて、「完了」の意味を、テストまで終わった状態とはっきり決めます。",
+    "notes": [
+      "Hiện tượng 90%症候群 và văn hóa ngại báo tin xấu là điển hình của offshore. Là người Việt, bạn hiểu điều này và có thể giải thích bằng tiếng Việt (điểm mạnh)."
+    ],
+    "vocab": [
+      ["責める", "せめる", "Trách móc"],
+      ["雰囲気", "ふんいき", "Bầu không khí"],
+      ["測る", "はかる", "Đo"],
+      ["言いにくい", "いいにくい", "Khó nói"]
+    ],
+    "follow": [
+      [
+        "同じメンバーが何度も同じことをしたら？",
+        "本人と1対1で話して、理由を確認します。必要なら、ベトナム側のリーダーや上司とも相談します。"
+      ]
+    ]
+  },
+  {
+    "id": "SC05",
+    "set": "scenario",
+    "priority": "Very High",
+    "label": "リリース後に本番障害が起きた",
+    "q": "「リリースの後、本番環境で障害が起きました。どう対応しますか。」",
+    "vn": "Sau khi release, có sự cố trên production. Bạn xử lý thế nào?",
+    "eval": [
+      "Thứ tự xử lý (ưu tiên khôi phục).",
+      "Giao tiếp với khách (báo cáo đầu tiên sớm, cập nhật định kỳ).",
+      "Phòng tái phát."
+    ],
+    "points": [
+      "5 bước: 影響確認 → 第一報 → 復旧（切り戻し / 暫定対応）→ 原因調査・恒久対応 → 再発防止",
+      "Báo 第一報 dù chưa biết nguyên nhân, sau đó cập nhật định kỳ",
+      "Ưu tiên khôi phục dịch vụ trước",
+      "Lập 障害報告書, cải tiến test / review / giám sát",
+      "Kinh nghiệm: bạn đang là 窓口 khi có sự cố"
+    ],
+    "short": "まず、影響の範囲を確認して、お客様にすぐ第一報を入れます。次に、切り戻しや暫定対応で、早く復旧させることを優先します。復旧したら、原因を調査して、恒久対応と再発防止策をまとめて、お客様に報告します。",
+    "model": "5つのステップで対応します。\n1つ目は、影響の確認です。どの機能で、どのくらいのユーザーに影響があるかを確認します。\n2つ目は、第一報です。原因がわからなくても、まずお客様に、何が起きているか、今何をしているかを伝えます。その後も、決まった時間ごとに状況を報告します。\n3つ目は、復旧です。原因の調査より、まずサービスを戻すことを優先します。切り戻しや、暫定対応を考えます。\n4つ目は、原因の調査と恒久対応です。開発チームと一緒に、ログを確認して原因を調べます。\n5つ目は、再発防止です。障害報告書をまとめて、テストやレビュー、監視の方法を改善します。\n今の案件でも、本番で問題が起きたときは、私がお客様と開発チームの間に入って対応しています。",
+    "notes": [
+      "✅ Bạn đang là đầu mối khi có sự cố production (Q9, CV). ❓ Một sự cố thật (xem T14). 「原因がわからなくても第一報」 và 「調査より復旧を優先」 là hai điểm quan trọng."
+    ],
+    "vocab": [
+      ["復旧", "ふっきゅう", "Khôi phục"],
+      ["優先する", "ゆうせんする", "Ưu tiên"],
+      ["障害報告書", "しょうがいほうこくしょ", "Báo cáo sự cố"],
+      ["状況", "じょうきょう", "Tình trạng"]
+    ],
+    "follow": [
+      [
+        "切り戻すかどうかは、誰が決めますか。",
+        "事前に決めた条件で判断します。最後は、お客様と上司に確認して決めます。"
+      ],
+      [
+        "お客様がとても怒っていたら？",
+        "まず、ご迷惑をおかけしたことを謝ります。言い訳をしないで、事実と、今している対応を、落ち着いて説明します。"
+      ]
+    ]
+  },
+  {
+    "id": "SC06",
+    "set": "scenario",
+    "priority": "High",
+    "label": "お客様が提案を断った",
+    "q": "「あなたの提案を、お客様が断りました。どうしますか。」",
+    "vn": "Khách từ chối đề xuất của bạn. Bạn làm gì?",
+    "eval": [
+      "Lắng nghe lý do, không cố ép.",
+      "Đưa phương án khác, tôn trọng quyết định của khách."
+    ],
+    "points": [
+      "Hỏi lý do bị từ chối một cách lịch sự (chi phí / rủi ro / quy định nội bộ)",
+      "Sửa phương án theo lý do: thử nhỏ, làm từng bước, kèm cách rollback",
+      "Nếu vẫn khó: tôn trọng quyết định của khách",
+      "Ghi lại đề xuất để bàn lại khi tình hình thay đổi"
+    ],
+    "short": "まず、断られた理由を、丁寧に聞きます。費用、リスク、社内のルールなど、理由によって対応が変わるからです。理由に合わせて案を直して、もう一度提案します。それでも難しい場合は、お客様の判断を尊重します。",
+    "model": "まず、断られた理由を、丁寧に聞きます。費用が高いのか、リスクが心配なのか、社内のルールに合わないのか、理由によって対応が変わります。\n理由がわかったら、それに合わせて案を直します。例えば、費用が理由なら、小さい範囲で試してみる案、リスクが理由なら、段階的に進める案や、切り戻しの方法を一緒に出します。\nそれでも難しい場合は、お客様の判断を尊重して、今の方法で進めます。ただ、提案した内容は記録に残しておいて、状況が変わったときに、また相談できるようにします。",
+    "notes": [
+      "❓ Đề xuất AWS của bạn có lần nào bị từ chối hoặc bị sửa không? Nếu có, hãy kể bằng STAR. Đây sẽ là câu trả lời rất mạnh."
+    ],
+    "vocab": [
+      ["断る", "ことわる", "Từ chối"],
+      ["丁寧に", "ていねいに", "Lịch sự, cẩn thận"],
+      ["段階的に", "だんかいてきに", "Từng bước"],
+      ["尊重する", "そんちょうする", "Tôn trọng"]
+    ],
+    "follow": [
+      [
+        "提案を通すために、気をつけていることは？",
+        "お客様のメリットを、数字や具体的な例で説明することです。リスクと、その対策も一緒に説明します。"
+      ]
+    ]
+  },
+  {
+    "id": "SC07",
+    "set": "scenario",
+    "priority": "Medium",
+    "label": "メンバー同士が実装の方法で対立",
+    "q": "「2人のメンバーが、実装の方法で意見が合いません。どうしますか。」",
+    "vn": "Hai thành viên bất đồng về cách implement. Bạn làm gì?",
+    "eval": [
+      "Có quyết định dựa trên tiêu chí khách quan không.",
+      "Có tôn trọng cả hai bên, giữ được tinh thần team không."
+    ],
+    "points": [
+      "Nghe hết ý kiến của cả hai",
+      "Quyết định theo tiêu chí: yêu cầu, chất lượng, lịch, 保守性",
+      "Nhờ tech lead / thử nhỏ để so sánh; liên quan spec thì hỏi khách",
+      "Giải thích lý do cho cả team, ghi nhận điểm tốt của ý kiến không được chọn"
+    ],
+    "short": "まず、2人の意見を、それぞれ最後まで聞きます。次に、要件、品質、スケジュール、保守のしやすさなどの基準で比べて決めます。決めたら理由を説明して、チームに共有します。人ではなく、基準で判断することが大切だと思います。",
+    "model": "まず、2人の意見を、それぞれ最後まで聞きます。どちらにも、良い理由があることが多いです。\n次に、判断の基準を決めます。お客様の要件に合っているか、品質、スケジュール、あとで保守しやすいか、などです。必要なら、テックリードにも入ってもらいます。判断が難しい場合は、小さく試して比べます。\nお客様の仕様に関わる場合は、お客様にも確認します。\n決めたら、選んだ理由をチームに説明します。選ばれなかった意見も、良い点はきちんと認めます。",
+    "notes": [
+      "Từ khóa: 基準 (tiêu chí), 小さく試す, 理由を説明, 認める (ghi nhận)."
+    ],
+    "vocab": [
+      ["対立", "たいりつ", "Đối lập, bất đồng"],
+      ["基準", "きじゅん", "Tiêu chí"],
+      ["認める", "みとめる", "Công nhận"]
+    ],
+    "follow": [
+      [
+        "あなたの意見と違ったら？",
+        "自分の意見も、同じ基準で比べます。メンバーの意見のほうが良ければ、そちらを選びます。"
+      ]
+    ]
+  },
+  {
+    "id": "SC08",
+    "set": "scenario",
+    "priority": "High",
+    "label": "予算なしで急ぎの機能を依頼された",
+    "q": "「お客様が、追加の予算なしで、急ぎの機能を依頼してきました。どうしますか。」",
+    "vn": "Khách yêu cầu chức năng gấp mà không thêm ngân sách. Bạn làm gì?",
+    "eval": [
+      "Có hứa suông không.",
+      "Có thương lượng phạm vi và ưu tiên được không, có giữ quan hệ không."
+    ],
+    "points": [
+      "Không trả lời ngay 「できます」 / 「できません」",
+      "Hỏi vì sao gấp, phần nào quan trọng nhất",
+      "Ước lượng công số và ảnh hưởng đến lịch",
+      "3 phương án: hoán đổi với chức năng ưu tiên thấp, làm trước phần cần thiết, thêm chi phí / lịch",
+      "Bàn với 上司 (phạm vi hợp đồng), thỏa thuận với khách, lưu văn bản"
+    ],
+    "short": "すぐに「できます」とも「できません」とも言わないで、まず、なぜ急ぐのか、何が一番大切かを聞きます。工数を見積もって影響を説明し、他の機能と入れ替える、必要な部分だけ先に作る、などの案を出します。最後は、上司とも相談して、お客様と合意します。",
+    "model": "まず、お客様の気持ちを理解するために、なぜ急いでいるのか、どの部分が一番大切かを聞きます。\n次に、チームと一緒に工数を見積もって、今のスケジュールへの影響を確認します。\nそのうえで、いくつかの案を出します。1つ目は、優先順位の低い機能と入れ替える案です。2つ目は、本当に必要な部分だけを先に作って、残りは次のリリースにする案です。3つ目は、どうしても全部必要な場合は、追加の費用やスケジュールを相談する案です。\n契約の範囲にも関わるので、上司とも相談して、最後はお客様と合意します。決まった内容は、文書に残します。",
+    "notes": [
+      "Không trả lời ngay \"được\" hoặc \"không được\". Có 3 phương án (đổi chỗ / làm trước phần cần thiết / thêm phí). Với hợp đồng 準委任 (SES), đây là vấn đề ưu tiên trong phạm vi nguồn lực. Với 請負 thì là thay đổi hợp đồng (2.6)."
+    ],
+    "vocab": [
+      ["依頼", "いらい", "Yêu cầu, nhờ"],
+      ["契約の範囲", "けいやくのはんい", "Phạm vi hợp đồng"],
+      ["どうしても", "—", "Dù thế nào cũng"]
+    ],
+    "follow": [
+      [
+        "関係が悪くならないように、どうしますか。",
+        "「できない」ではなく、「こうすればできます」という言い方で、案を出すようにしています。"
+      ]
+    ]
+  },
+  {
+    "id": "SC09",
+    "set": "scenario",
+    "priority": "Very High",
+    "label": "10名以上のチームを新しく担当する",
+    "q": "「当社では、10名以上のオフショアチームを担当してもらいます。どのように管理しますか。」",
+    "vn": "Ở NTQ bạn sẽ phụ trách team offshore 10+ người. Bạn quản lý thế nào?",
+    "eval": [
+      "Đáp ứng yêu cầu cốt lõi của JD.",
+      "Có kế hoạch cụ thể cho team lớn hơn hiện tại không."
+    ],
+    "points": [
+      "1–2 tuần đầu: nắm kỹ năng, vai trò, vấn đề hiện tại",
+      "Chia vai trò với leader / tech lead phía VN",
+      "BrSE tập trung toàn cảnh: 進捗, 課題・リスク, điều phối với khách",
+      "Đặt quy tắc họp, báo cáo, quản lý câu hỏi từ đầu",
+      "Liên kết kinh nghiệm thật: team 10名, leader お客様の5名チーム"
+    ],
+    "short": "10名以上の場合は、私一人で全員を細かく見るのは難しいので、ベトナム側のリーダーと役割を分けます。技術はテックリード、毎日の進捗は各チームのリーダーが見て、私は全体の進捗、課題、リスク、お客様との調整に集中します。会議や報告のルールも、最初に決めます。",
+    "model": "まず、最初の1〜2週間で、メンバーのスキルと役割、今の課題を確認します。\n10名以上のチームでは、私一人で全員の作業を細かく見るのは難しいです。そのため、ベトナム側のリーダーやテックリードと、役割を分けます。技術の判断はテックリード、毎日の進捗の確認は各チームのリーダーにお願いして、私は、全体の進捗、課題とリスク、お客様との調整に集中します。\nまた、会議と報告のルールを最初に決めます。例えば、毎日の短いミーティング、週次のお客様への報告、質問の管理の方法などです。\n今の案件では、チーム10名の中で、ベトナムチームへの仕様の説明と、進捗の管理をしています。また、以前はお客様の5名チームのリーダーとして、タスクの分解と割り当ても経験しました。この経験を活かして、より大きいチームでも管理できると考えています。",
+    "notes": [
+      "Câu cuối liên kết với kinh nghiệm thật ✅ (team 10 người, leader 5 người). Ý chính khi quản lý team lớn: phân quyền cho leader, quy tắc giao tiếp, BrSE tập trung vào toàn cảnh."
+    ],
+    "vocab": [
+      ["細かく", "こまかく", "Chi tiết"],
+      ["集中する", "しゅうちゅうする", "Tập trung"],
+      ["体制", "たいせい", "Cơ cấu tổ chức"],
+      ["ルールを決める", "ルールをきめる", "Đặt quy tắc"]
+    ],
+    "follow": [
+      [
+        "ベトナム側にリーダーがいない場合は？",
+        "経験のあるメンバーを、サブリーダーとしてお願いします。最初は私が一緒に進めて、少しずつ任せます。"
+      ],
+      [
+        "最初の1か月で何をしますか。",
+        "お客様の業務とシステムを理解すること、チームのメンバーと信頼関係を作ること、報告のルールを決めることです。"
+      ]
+    ]
+  },
+  {
+    "id": "SC10",
+    "set": "scenario",
+    "priority": "High",
+    "label": "受入テストで不具合が多く、お客様が不満",
+    "q": "「お客様の受入テストで不具合がたくさん見つかって、お客様が不満を持っています。どうしますか。」",
+    "vn": "Khách tìm thấy nhiều bug trong test nghiệm thu và không hài lòng. Bạn làm gì?",
+    "eval": [
+      "Xử lý trước mắt (xin lỗi, kế hoạch sửa).",
+      "Phân tích nguyên nhân, cải thiện chất lượng."
+    ],
+    "points": [
+      "Xin lỗi khách trước",
+      "Danh sách bug, mức ưu tiên, kế hoạch sửa, trình bày nhanh",
+      "Phân tích nguyên nhân theo loại: hiểu sai spec / thiếu test / khác môi trường",
+      "Cải tiến: chia sẻ テスト観点 trước, tăng review, BrSE kiểm tra trước khi giao",
+      "Kinh nghiệm: kiểm tra 成果物 trước khi báo khách"
+    ],
+    "short": "まず、お客様に謝って、不具合の一覧と優先順位、修正の計画を早く出します。次に、なぜテストで見つけられなかったかを分析します。そのうえで、テストの観点をお客様と共有したり、お客様に出す前に私が確認したりして、品質を上げます。",
+    "model": "まず、お客様にご迷惑をおかけしたことを謝ります。そのうえで、不具合を一覧にして、優先順位と修正の計画を、できるだけ早く説明します。\n次に、原因を分析します。仕様の誤解なのか、テストが足りなかったのか、環境の違いなのかを、不具合ごとに分けて確認します。\n最後に、改善です。例えば、テストの観点を事前にお客様と共有する、レビューを増やす、お客様に出す前に、私が受入の目線で確認する、などです。\n今の案件でも、成果物は私が確認してから、お客様に報告するようにしています。",
+    "notes": [
+      "✅ Kiểm tra sản phẩm rồi mới báo khách (Q1). Phân tích theo loại nguyên nhân là cách làm của BrSE / PM."
+    ],
+    "vocab": [
+      ["不具合", "ふぐあい", "Lỗi (bug)"],
+      ["受入テスト", "うけいれテスト", "Test nghiệm thu"],
+      ["観点", "かんてん", "Góc nhìn"],
+      ["目線", "めせん", "Góc nhìn (của ai đó)"],
+      [
+        "ご迷惑をおかけする",
+        "ごめいわくをおかけする",
+        "Gây phiền phức (kính ngữ)"
+      ]
+    ],
+    "follow": [
+      [
+        "品質の指標は何を使いますか。",
+        "不具合の数と、その原因の種類を見ます。同じ種類の不具合が多い場合は、そこを重点的に改善します〔要確認〕。"
+      ]
+    ]
+  },
+  {
+    "id": "BM01",
+    "set": "behavior",
+    "priority": "High",
+    "label": "弱み",
+    "q": "「あなたの弱みは何ですか。」",
+    "vn": "Điểm yếu của bạn là gì?",
+    "eval": [
+      "Có tự nhận thức được bản thân không.",
+      "Có đang cải thiện không.",
+      "Điểm yếu có ảnh hưởng nghiêm trọng đến công việc BrSE không."
+    ],
+    "points": [
+      "Điểm yếu: đôi khi chuẩn bị quá lâu (khớp CV)",
+      "Có ví dụ cụ thể 〔要確認〕",
+      "Cải thiện: đặt 優先順位 và 期限 trước, làm phần quan trọng trước",
+      "Kết quả: cân bằng tốc độ và chất lượng",
+      "Không chọn điểm yếu nguy hiểm cho BrSE (giao tiếp, hay quên)"
+    ],
+    "short": "準備に時間をかけすぎることがある点です。失敗しないように、細かいところまで確認したくなります。今は、最初に優先順位と期限を決めて、大事なところから進めるようにしています。",
+    "model": "私の弱みは、準備に時間をかけすぎることがある点です。失敗しないように、細かいところまで確認したくなります。\n例えば、〔具体例：要確認〕。\nそこで今は、作業を始める前に、優先順位と期限を決めるようにしています。大事なところから先に進めて、細かいところは後で確認します。そのおかげで、スピードと品質のバランスが取れるようになってきました。",
+    "notes": [
+      "✅ Khớp 【短所】 trong CV đã gửi.",
+      "Cấu trúc: điểm yếu → ví dụ → cách cải thiện → hiện tại đã tốt hơn.",
+      "Không chọn điểm yếu nguy hiểm cho BrSE (ví dụ: \"không giỏi giao tiếp\", \"hay quên\").",
+      "❓ Cần xác nhận: một ví dụ cụ thể."
+    ],
+    "vocab": [
+      ["弱み", "よわみ", "Điểm yếu"],
+      ["優先順位", "ゆうせんじゅんい", "Thứ tự ưu tiên"],
+      ["期限", "きげん", "Hạn chót"],
+      ["バランスを取る", "バランスをとる", "Cân bằng"]
+    ],
+    "follow": [
+      ["その弱みで、失敗したことはありますか。", "〔要確認〕"],
+      [
+        "他にも弱みはありますか。",
+        "打ち解けるまでに時間がかかることです。そのため、新しいチームでは、自分から話しかけるようにしています。（Từ phần 短所 trong CV gốc）"
+      ]
+    ]
+  },
+  {
+    "id": "BM02",
+    "set": "behavior",
+    "priority": "High",
+    "label": "5年後のキャリアプラン",
+    "q": "「5年後、どんな仕事をしていたいですか。」",
+    "vn": "5 năm sau bạn muốn làm công việc gì?",
+    "eval": [
+      "Kế hoạch có khớp với con đường PM / オンサイトリーダー của JD không.",
+      "Có muốn gắn bó lâu dài với NTQ không."
+    ],
+    "points": [
+      "1–2 năm: trở thành BrSE được tin tưởng, quản lý ổn định team offshore 10名以上",
+      "3–5 năm: PM / オンサイトリーダー, chịu trách nhiệm 品質・コスト・納期",
+      "Cách đạt: thêm kinh nghiệm 見積, リスク管理",
+      "Thể hiện muốn gắn bó lâu dài với NTQ"
+    ],
+    "short": "5年後は、PMやオンサイトリーダーとして、プロジェクト全体をまとめられるようになりたいです。そのために、まずは御社のBrSEとして、お客様から信頼される人になりたいです。",
+    "model": "まず1〜2年は、御社のプロジェクトで、BrSEとして信頼される人になりたいです。お客様の業務を理解して、10名以上のオフショアチームを安定して管理できるようになりたいです。\n3〜5年後は、PMやオンサイトリーダーとして、プロジェクト全体の品質、コスト、納期に責任を持てるようになりたいです。\nそのために、今のBrSEの経験に加えて、見積やリスク管理の経験を増やしたいと考えています。",
+    "notes": [
+      "Khớp JD: キャリアパスはPM・オンサイトリーダー ✅. Khớp câu cuối của 志望動機 trong CV ✅.",
+      "Chia theo giai đoạn (1–2 năm, 3–5 năm). Người phỏng vấn Nhật thích kế hoạch cụ thể.",
+      "Không nói \"muốn mở công ty riêng\" hay \"muốn về Việt Nam\"."
+    ],
+    "vocab": [
+      ["品質", "ひんしつ", "Chất lượng"],
+      ["納期", "のうき", "Thời hạn giao hàng"],
+      ["責任を持つ", "せきにんをもつ", "Chịu trách nhiệm"],
+      ["安定して", "あんていして", "Ổn định"]
+    ],
+    "follow": [
+      ["PMになるために、今何か勉強していますか。", "〔要確認〕"],
+      [
+        "技術の道（アーキテクト）には興味がありませんか。",
+        "技術も好きです。AWSの資格も続けて勉強しています。でも、技術がわかるPMとして、お客様とチームをつなぎたいと考えています。"
+      ]
+    ]
+  },
+  {
+    "id": "BM03",
+    "set": "behavior",
+    "priority": "High",
+    "label": "なぜBrSEになったか",
+    "q": "「開発者からBrSEになった理由は何ですか。」",
+    "vn": "Vì sao bạn chuyển từ developer sang BrSE?",
+    "eval": [
+      "Chọn BrSE vì mong muốn thật, hay chỉ vì công ty giao.",
+      "Có hiểu bản chất công việc BrSE không."
+    ],
+    "points": [
+      "Từ khi làm dev đã muốn làm 上流 (nghe yêu cầu trực tiếp, quyết định spec)",
+      "2022: BrSE兼開発 Laravel → thấy phù hợp",
+      "Người Việt + tiếng Nhật + kinh nghiệm dev → giải thích kỹ thuật dễ hiểu cho team",
+      "Làm BrSE từ 2024"
+    ],
+    "short": "開発をしているときから、お客様の要件を直接聞いて、仕様を決める仕事に興味がありました。日本語ができて、開発の経験もある私なら、お客様とベトナムチームの間を、正しくつなげると思いました。",
+    "model": "開発をしているときから、お客様の要件を直接聞いて、仕様を決める上流の仕事に興味がありました。\n2022年に、Laravelの案件で、BrSEと開発の両方を担当しました。その時、お客様の要望をチームに伝えて、一緒に形にする仕事に、やりがいを感じました〔要確認〕。\n私はベトナム人で、日本語ができて、開発の経験もあります。技術的な内容も、チームにわかりやすく説明できます。この強みを一番活かせるのがBrSEだと思い、2024年からBrSEとして働いています。",
+    "notes": [
+      "✅ Có trong hồ sơ: mong muốn làm 上流工程 và làm trực tiếp với khách (mục 本人希望 trong CV gốc). BrSE兼開発 năm 2022 (Q6).",
+      "❓ Cần xác nhận: cảm nhận \"やりがい\" là đúng không. Năm 2024 bạn tự chọn chuyển sang BrSE hay công ty giao."
+    ],
+    "vocab": [
+      [
+        "上流工程",
+        "じょうりゅうこうてい",
+        "Công đoạn thượng nguồn (yêu cầu, thiết kế)"
+      ],
+      ["やりがい", "—", "Ý nghĩa, động lực trong công việc"],
+      ["形にする", "かたちにする", "Biến thành sản phẩm cụ thể"]
+    ],
+    "follow": [
+      [
+        "また開発に戻りたいと思いますか。",
+        "開発の知識は大切なので、勉強は続けます。でも、仕事としては、BrSEやPMの道に進みたいです。"
+      ],
+      [
+        "BrSEに一番必要な能力は何だと思いますか。",
+        "相手の話を正しく理解して、わかりやすく伝える力だと思います。技術の知識も必要です。"
+      ]
+    ]
+  },
+  {
+    "id": "BM04",
+    "set": "behavior",
+    "priority": "Medium",
+    "label": "なぜPHP・AWS・モバイルの案件か",
+    "q": "「PHP・AWS・モバイルの案件を希望する理由は何ですか。」",
+    "vn": "Vì sao bạn muốn làm dự án PHP, AWS, mobile?",
+    "eval": [
+      "Kỹ năng có khớp với dự án không.",
+      "Có hứng thú thực sự với công nghệ không."
+    ],
+    "points": [
+      "Cả 3 là công nghệ đã làm thực tế",
+      "PHP 約2年, mobile 約3年6か月",
+      "AWS: đề xuất → 本番リリース + 5 chứng chỉ",
+      "Vị trí cần cả 3 rất hiếm → hấp dẫn"
+    ],
+    "short": "3つとも、私が経験してきた技術だからです。PHPは約2年、モバイルは約3年6か月の開発経験があります。AWSは、今の案件で提案から本番リリースまで担当し、資格も5つ持っています。3つを全部活かせるポジションは少ないので、とても魅力を感じました。",
+    "model": "3つとも、私が経験してきた技術だからです。PHPは約2年、モバイルは約3年6か月の開発経験があります。AWSは、今の案件で提案から本番リリースまで担当し、資格も5つ持っています。3つを全部活かせるポジションは少ないので、とても魅力を感じました。",
+    "notes": [
+      "✅ Tất cả con số khớp CV.",
+      "Câu ngắn là đủ. Câu này thường được hỏi kèm T04."
+    ],
+    "vocab": [
+      ["魅力", "みりょく", "Sức hấp dẫn"],
+      ["経験してきた", "けいけんしてきた", "Đã trải qua (đến nay)"]
+    ],
+    "follow": [
+      [
+        "3つの中で、一番自信があるのはどれですか。",
+        "AWSです。今の案件で、提案から本番リリースまで担当しました。"
+      ],
+      [
+        "一番弱いのはどれですか。",
+        "PHPです。最後にコードを書いたのは2023年なので、今、Laravelの新しいバージョンを復習しています〔要確認〕。"
+      ]
+    ]
+  },
+  {
+    "id": "BM05",
+    "set": "behavior",
+    "priority": "High",
+    "label": "リッケイと同じベトナム系なのに、なぜNTQか",
+    "q": "「リッケイも同じベトナム系のオフショア会社ですが、なぜ当社なのですか。」",
+    "vn": "Rikkei cũng là công ty offshore Việt Nam, tại sao lại chọn NTQ?",
+    "eval": [
+      "Lý do chuyển việc có rõ ràng không, hay chỉ \"muốn thay đổi\".",
+      "Bạn có so sánh và chọn NTQ có chủ đích không."
+    ],
+    "points": [
+      "Cảm ơn Rikkei, không so sánh tốt xấu",
+      "Chọn theo nội dung công việc, không theo loại công ty",
+      "App mobile ngành giải trí + PHP + AWS → dùng hết kinh nghiệm",
+      "Con đường PM / オンサイトリーダー rõ ràng",
+      "Nhất quán với T03, T04"
+    ],
+    "short": "会社の種類ではなく、仕事の内容で選びました。御社のポジションは、エンターテインメント業界のモバイルアプリ案件で、PHPとAWSも関係しています。私のモバイル開発の経験と、今のBrSE、AWSの経験を、全部活かせると思いました。",
+    "model": "リッケイでは、BrSEとして多くのことを学びました。とても感謝しています。\n御社を選んだ理由は、会社の種類ではなく、仕事の内容です。御社のポジションは、エンターテインメント業界のモバイルアプリ案件で、PHPとAWSも関係しています。私のモバイル開発の経験と、今のBrSE、AWSの経験を、全部活かせると思いました。\nまた、PMやオンサイトリーダーへのキャリアパスが、はっきりしている点にも魅力を感じました。",
+    "notes": [
+      "Nhấn mạnh \"chọn theo nội dung công việc, không theo loại công ty\".",
+      "Không so sánh tốt xấu giữa Rikkei và NTQ.",
+      "Phải nhất quán với T03 và T04."
+    ],
+    "vocab": [
+      ["種類", "しゅるい", "Loại"],
+      ["キャリアパス", "—", "Con đường sự nghiệp"],
+      ["はっきりしている", "—", "Rõ ràng"]
+    ],
+    "follow": [
+      [
+        "当社で同じ仕事にならなかったら、どうしますか。",
+        "〔要確認〕例：まずは与えられた仕事で信頼を作りたいです。その後、モバイルやPMの経験を積みたいです。"
+      ],
+      [
+        "給料が理由ではありませんか。",
+        "〔要確認〕例：条件も大切ですが、一番の理由は仕事の内容です。"
+      ]
+    ]
+  },
+  {
+    "id": "BM06",
+    "set": "behavior",
+    "priority": "Medium",
+    "label": "転職の回数と理由",
+    "q": "「転職が何回かありますね。それぞれの理由を教えてください。」 / 「VietISは3か月で退職していますが、なぜですか。」",
+    "vn": "Bạn đã chuyển việc vài lần. Lý do mỗi lần là gì? / Vì sao nghỉ VietIS sau 3 tháng?",
+    "eval": [
+      "Có nguy cơ nghỉ việc sớm không.",
+      "Mỗi lần chuyển có lý do hợp lý và tích cực không."
+    ],
+    "points": [
+      "4 công ty chính thức (không cần nói internship)",
+      "Magestore khoảng 1 năm 4 tháng → tập trung học tiếng Nhật",
+      "VietIS 3 tháng: lý do 〔要確認〕",
+      "AD Interactive khoảng 2 năm rưỡi (mobile); vào Rikkei: lý do 〔要確認〕",
+      "Mỗi lần là một bước tiến; lần này muốn gắn bó lâu dài"
+    ],
+    "short": "",
+    "model": "正社員としての会社は、4社です。\nMagestoreでは、約1年4か月、PHPの開発を経験しました。その後、日本で働くために、日本語の勉強に集中しました。\nVietISには3か月いましたが、〔理由：要確認。例：日本のADインタラクティブから内定をいただき、日本で働くという目標を選びました〕。\nADインタラクティブでは約2年半、モバイル開発を中心に経験しました。リッケイには、〔理由：要確認〕入社しました。\nどの転職も、目標に近づくためのステップでした。今回は、長く働いて、PMを目指したいと考えています。",
+    "notes": [
+      "Lý do của từng lần chuyển việc chưa có trong hồ sơ [要確認]. Câu trả lời dưới đây là khung để bạn điền.",
+      "✅ Có trong hồ sơ: thời gian của từng công ty. Khoảng trống 2019/05–08 để tập trung học tiếng Nhật (Q14).",
+      "❓ Cần xác nhận: lý do nghỉ Magestore, VietIS, AD Interactive.",
+      "Không cần nói về internship (người phỏng vấn biết đó là thời sinh viên).",
+      "Câu kết 「今回は、長く働いて〜」 rất quan trọng để giảm lo ngại."
+    ],
+    "vocab": [
+      ["正社員", "せいしゃいん", "Nhân viên chính thức"],
+      ["内定", "ないてい", "Nhận được offer"],
+      ["退職", "たいしょく", "Nghỉ việc"],
+      ["集中する", "しゅうちゅうする", "Tập trung"]
+    ],
+    "follow": [
+      [
+        "当社に入っても、すぐに辞めませんか。",
+        "はい、長く働きたいと考えています。御社でPMやオンサイトリーダーになることが目標です。"
+      ]
+    ]
+  },
+  {
+    "id": "BM07",
+    "set": "behavior",
+    "priority": "Medium",
+    "label": "2019年5月〜8月の空白期間",
+    "q": "「2019年5月から8月まで、何をしていましたか。」",
+    "vn": "Từ tháng 5 đến tháng 8 năm 2019, bạn đã làm gì?",
+    "eval": ["Lý do của khoảng trống có hợp lý không."],
+    "points": [
+      "Tập trung học tiếng Nhật để làm việc ở Nhật",
+      "2019年9月 vào VietIS, 12月 bắt đầu làm ở Nhật",
+      "Trả lời ngắn, tự tin"
+    ],
+    "short": "日本で働くために、日本語の勉強に集中していました。その後、2019年9月にVietISに入社し、12月から日本で働き始めました。",
+    "model": "日本で働くために、日本語の勉強に集中していました。その後、2019年9月にVietISに入社し、12月から日本で働き始めました。",
+    "notes": [
+      "✅ Có trong hồ sơ: tập trung học tiếng Nhật (Q14).",
+      "Trả lời ngắn, tự tin. Không cần giải thích thêm nếu không bị hỏi."
+    ],
+    "vocab": [
+      ["空白期間", "くうはくきかん", "Khoảng trống (trong sự nghiệp)"],
+      ["働き始める", "はたらきはじめる", "Bắt đầu làm việc"]
+    ],
+    "follow": [["その時、日本語のレベルはどのくらいでしたか。", "〔要確認〕"]]
+  },
+  {
+    "id": "BM08",
+    "set": "behavior",
+    "priority": "High",
+    "label": "一番大変だった経験・失敗した経験",
+    "q": "「今までで一番大変だった仕事を教えてください。」 / 「失敗した経験と、そこから学んだことを教えてください。」",
+    "vn": "Công việc khó khăn nhất từ trước đến nay? / Kinh nghiệm thất bại và bài học?",
+    "eval": ["Cách đối mặt với khó khăn.", "Có rút ra bài học không."],
+    "points": [
+      "STAR: バイタルデバイス 2024/01–03, リーダー兼テックリード của お客様の5名チーム, 3 thành viên 新卒 người Nhật",
+      "課題: thời gian 3 tháng ngắn, thành viên ít kinh nghiệm",
+      "行動: giải thích toàn dự án, chia task nhỏ, hỗ trợ code, quản lý tiến độ đến release",
+      "結果 cụ thể 〔要確認〕",
+      "Bài học rút ra"
+    ],
+    "short": "",
+    "model": "【状況】 2024年1月から3月まで、バイタルデバイスの案件で、お客様の5名チームのリーダー兼テックリードを担当しました。チームには、新卒で入社した日本人のメンバーが3名いました。\n【課題】 3か月の短い期間で、経験の少ないメンバーと一緒に、リリースまで進める必要がありました。〔大変だった点：要確認〕\n【行動】 まず、プロジェクトの全体を説明しました。次に、タスクを小さく分けて、メンバーに割り当てました。プログラミングで困っているときは、一緒にコードを見てサポートしました。進捗はリリースまで管理しました。\n【結果】 〔結果：要確認。例：予定どおりにリリースできました。〕\n【学んだこと】 新しいメンバーには、最初に全体を説明して、小さいタスクから任せることが大切だと学びました。",
+    "notes": [
+      "Cần một câu chuyện thật [要確認]. Dưới đây dùng dự án バイタルデバイス (có trong hồ sơ) làm khung, vì nó cho thấy năng lực leader và hướng dẫn thành viên.",
+      "✅ Có trong hồ sơ: leader kiêm tech lead, team 5 người phía khách hàng (「お客様の5名チーム」), 3 thành viên người Nhật mới tốt nghiệp（新卒）, chia task và phân công, quản lý tiến độ đến khi release (CV, Q12).",
+      "❓ 「お客様の5名チーム」 nghĩa là gì: thành viên là nhân viên của khách? Bạn làm tại văn phòng khách? (K34 trong file 08)",
+      "❓ Cần xác nhận: điều khó khăn cụ thể, kết quả. Hoặc chọn câu chuyện khác (sự cố production, dự án AWS).",
+      "Một người Việt làm tech lead hướng dẫn nhân viên mới người Nhật là câu chuyện rất có giá trị cho vị trí BrSE.",
+      "Câu hỏi \"thất bại\": chọn thất bại nhỏ, có bài học rõ, và đã cải thiện."
+    ],
+    "vocab": [
+      ["新卒", "しんそつ", "Sinh viên mới tốt nghiệp"],
+      ["任せる", "まかせる", "Giao phó"],
+      ["学ぶ", "まなぶ", "Học được"],
+      ["予定どおり", "よていどおり", "Đúng kế hoạch"]
+    ],
+    "follow": [
+      [
+        "メンバーのレベルが違うとき、どう割り当てますか。",
+        "経験が少ないメンバーには、小さくて、はっきりしたタスクを任せます。難しいタスクは、経験のあるメンバーに任せて、レビューで一緒に確認します。"
+      ],
+      ["もう一度やるなら、何を変えますか。", "〔要確認〕"]
+    ]
+  },
+  {
+    "id": "BM09",
+    "set": "behavior",
+    "priority": "High",
+    "label": "日本語の勉強と、日本での経験",
+    "q": "「日本語は、どのように勉強しましたか。」 / 「日本では何年働いていますか。」",
+    "vn": "Bạn học tiếng Nhật thế nào? Đã làm việc ở Nhật bao nhiêu năm?",
+    "eval": [
+      "Tiếng Nhật có đủ cho họp và đàm phán không.",
+      "Có tiếp tục học không."
+    ],
+    "points": [
+      "N2 đỗ năm 2021",
+      "Làm việc ở Nhật từ 2019年12月",
+      "Thường trú tại khách → họp và trao đổi bằng tiếng Nhật hằng ngày",
+      "Shadowing tiếng Nhật 20 phút mỗi ngày",
+      "Không phải người bản xứ → luôn xác nhận khi không hiểu"
+    ],
+    "short": "日本語能力試験のN2は、2021年に合格しました。2019年12月から日本で働いていて、今はお客様先に常駐して、毎日日本語で打ち合わせをしています。今も毎日20分、日本語のシャドーイングを続けています。",
+    "model": "2019年12月から日本で働いています〔「もうすぐ7年」と言うか：要確認〕。日本語能力試験のN2は、2021年に合格しました。\n今はお客様先に常駐しているので、毎日日本語で打ち合わせや相談をしています。\n勉強は今も続けていて、毎日20分、日本語のシャドーイングをしています。\nネイティブではないので、わからない言葉があるときは、そのままにしないで、必ず確認するようにしています。",
+    "notes": [
+      "✅ Có trong hồ sơ: N2 năm 2021/07. Làm việc ở Nhật từ 2019/12. Thường trú tại khách. Shadowing mỗi ngày 20 phút (Q15).",
+      "❓ Cần xác nhận: số năm ở Nhật. Bạn nói khoảng 6 năm, nhưng 2019/12 đến 2026/11 là khoảng 7 năm. Hãy chọn cách nói thống nhất (nên nói mốc 「2019年12月から」 là an toàn nhất).",
+      "Câu 「わからないときは必ず確認する」 rất quan trọng. JD yêu cầu năng lực giao tiếp, nên việc cho thấy cách khắc phục điểm yếu (không phải người bản xứ) là điểm cộng.",
+      "N1: chưa có trong hồ sơ. Nếu bị hỏi 「N1は受けますか」, hãy trả lời theo dự định thật [要確認]."
+    ],
+    "vocab": [
+      [
+        "日本語能力試験",
+        "にほんごのうりょくしけん",
+        "Kỳ thi năng lực tiếng Nhật (JLPT)"
+      ],
+      ["合格", "ごうかく", "Đỗ"],
+      ["打ち合わせ", "うちあわせ", "Họp, trao đổi"],
+      ["続ける", "つづける", "Tiếp tục"]
+    ],
+    "follow": [
+      [
+        "敬語は大丈夫ですか。",
+        "ビジネスで使う基本的な敬語は使えます。お客様へのメールも、毎日書いています〔要確認〕。"
+      ],
+      [
+        "北海道でも働いていましたか。",
+        "〔要確認：CV gốc có ghi 北海道や東京で生活・就業〕"
+      ],
+      [
+        "英語はできますか。",
+        "毎日、英語のシャドーイングとTOEICの勉強を続けています〔レベル：要確認〕。"
+      ]
+    ]
+  },
+  {
+    "id": "BM10",
+    "set": "behavior",
+    "priority": "High",
+    "label": "希望条件（年収・入社時期・働き方）",
+    "q": "「希望年収はどのくらいですか。」 / 「いつから入社できますか。」 / 「お客様先に常駐する働き方は大丈夫ですか。」",
+    "vn": "Mức lương mong muốn? Khi nào có thể vào làm? Có chấp nhận làm việc tại văn phòng khách hàng không?",
+    "eval": [
+      "Điều kiện có khớp với công ty không. Chỉ có 1 buổi phỏng vấn nên điều kiện cũng được xác nhận trong buổi đó."
+    ],
+    "points": [
+      "Nêu lương hiện tại và mong muốn + 「御社の規定に従います」 〔要確認〕",
+      "入社可能時期 tính cả thời gian bàn giao 〔要確認〕",
+      "客先常駐: đã thường trú 5 ngày/tuần → không vấn đề",
+      "Dùng 御社 khi nói (CV ghi 貴社 là dạng viết)"
+    ],
+    "short": "",
+    "model": "年収： 現在の年収は〔○○〕万円です。〔○○〕万円くらいを希望しますが、御社の規定に従います。\n入社時期： 今の仕事の引き継ぎがあるので、内定をいただいてから〔○か月〕後、〔○月〕から入社できます。\n働き方： 今もお客様先に週5日常駐しているので、お客様先での勤務も問題ありません。",
+    "notes": [
+      "Tất cả thông tin ở đây chưa có trong hồ sơ [要確認] (Q17 chưa trả lời).",
+      "JD: lương tối đa 800万円 (theo phân tích JD). Hãy chuẩn bị con số cụ thể và lý do.",
+      "CV ghi 「貴社の規定に従います」 ✅ (dạng viết). Khi nói trong phỏng vấn thì đổi thành 「御社の規定に従います」.",
+      "Bạn đã có kinh nghiệm thường trú tại khách ✅ (F3), nên điểm SES là điểm mạnh.",
+      "Thời gian nghỉ việc: thông thường ở Nhật là 1–2 tháng. Kiểm tra hợp đồng của Rikkei."
+    ],
+    "vocab": [
+      ["年収", "ねんしゅう", "Thu nhập năm"],
+      ["規定に従う", "きていにしたがう", "Theo quy định"],
+      ["引き継ぎ", "ひきつぎ", "Bàn giao công việc"],
+      ["入社可能時期", "にゅうしゃかのうじき", "Thời gian có thể vào làm"]
+    ],
+    "follow": [
+      ["正社員以外の雇用形態でも大丈夫ですか。", "〔要確認〕"],
+      ["リモートワークの希望はありますか。", "御社の規定に従います。"],
+      ["他社の選考状況はどうですか。", "〔要確認〕"]
+    ]
+  }
+]
