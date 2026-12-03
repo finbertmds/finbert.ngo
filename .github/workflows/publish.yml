@@ -1,0 +1,66 @@
+name: Publish website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Finish an active upload before starting the next deployment.
+concurrency:
+  group: publish-finbert-ngo
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      AWS_PROFILE: finbert-ngo-deploy
+      AWS_REGION: ap-southeast-2
+      AWS_PAGER: ''
+      BUCKET_NAME: finbert.ngo
+      BUCKET_REGION: ap-southeast-2
+      WEBSITE_PREFIX: website
+      CLOUDFRONT_DISTRIBUTION_ID: E3BGRFTF218EZG
+      WEBSITE_URL: https://finbert.ngo/
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Configure AWS profile
+        env:
+          DEPLOY_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          DEPLOY_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          DEPLOY_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
+        shell: bash
+        run: |
+          : "${DEPLOY_ACCESS_KEY_ID:?Set the AWS_ACCESS_KEY_ID repository secret}"
+          : "${DEPLOY_SECRET_ACCESS_KEY:?Set the AWS_SECRET_ACCESS_KEY repository secret}"
+          aws configure set aws_access_key_id "$DEPLOY_ACCESS_KEY_ID" --profile "$AWS_PROFILE"
+          aws configure set aws_secret_access_key "$DEPLOY_SECRET_ACCESS_KEY" --profile "$AWS_PROFILE"
+          aws configure set region "$AWS_REGION" --profile "$AWS_PROFILE"
+          if [[ -n "$DEPLOY_SESSION_TOKEN" ]]; then
+            aws configure set aws_session_token "$DEPLOY_SESSION_TOKEN" --profile "$AWS_PROFILE"
+          fi
+          aws sts get-caller-identity
+
+      - name: Build and publish to S3
+        run: bash infra/finbert-ngo/publish.sh

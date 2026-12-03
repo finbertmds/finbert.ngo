@@ -10,10 +10,13 @@ repo_dir="$(cd -- "${infra_dir}/../.." && pwd)"
 dist_dir="${repo_dir}/dist"
 
 cd "$infra_dir"
-bucket_name="$(terraform output -raw bucket_name)"
-bucket_region="$(terraform output -raw bucket_region)"
-website_prefix="$(terraform output -raw website_prefix)"
-distribution_id="$(terraform output -raw cloudfront_distribution_id)"
+# CI provides these values without needing local Terraform state.
+# Local runs continue to read any values not provided from Terraform outputs.
+bucket_name="${BUCKET_NAME:-$(terraform output -raw bucket_name)}"
+bucket_region="${BUCKET_REGION:-$(terraform output -raw bucket_region)}"
+website_prefix="${WEBSITE_PREFIX:-$(terraform output -raw website_prefix)}"
+distribution_id="${CLOUDFRONT_DISTRIBUTION_ID:-$(terraform output -raw cloudfront_distribution_id)}"
+website_url="${WEBSITE_URL:-$(terraform output -raw website_url)}"
 
 (cd "$repo_dir" && npm run build)
 test -s "${dist_dir}/index.html"
@@ -37,5 +40,4 @@ invalidation_id="$(aws cloudfront create-invalidation \
 aws cloudfront wait invalidation-completed \
   --distribution-id "$distribution_id" --id "$invalidation_id"
 
-terraform output -raw website_url
-printf '\n'
+printf '%s\n' "$website_url"

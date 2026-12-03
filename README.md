@@ -191,8 +191,10 @@ Terraform publish trang này lên S3 từ `dist/404.html` (xem phần triển kh
 
 ## Triển khai lên finbert.ngo
 
+Push vào `main` sẽ chạy [GitHub Actions](.github/workflows/publish.yml), build và publish qua AWS profile `finbert-ngo-deploy`. Cần thêm GitHub Secrets cho credentials theo [hướng dẫn thiết lập](infra/finbert-ngo/README.md#github-actions-tự-publish-khi-push-vào-main).
+
 `dist/` gồm `index.html`, `404.html`, thư mục `assets/` (CSS, font, mascot), `interview/ntq/` và `favicon.png`, `apple-touch-icon.png`, `og.jpg`. Hạ tầng nằm trong [`infra/finbert-ngo`](infra/finbert-ngo/README.md):
 
 - `404.html` do Terraform publish (`aws_s3_object.error_page` đọc `dist/404.html`), nên chạy `npm run build` trước `terraform plan/apply`.
 - Phần còn lại do `infra/finbert-ngo/publish.sh` publish: script tự build, `aws s3 sync` `dist/` lên bucket (trừ `404.html`, không xóa gì), rồi invalidation CloudFront.
-- CloudFront chỉ được đọc các key trong `public_object_patterns`; mặc định gồm `index.html`, `assets/*`, các icon, `og.jpg` và `interview/ntq/*`. Mỗi trang/app mới trong project thêm đúng một prefix. Nếu đã có `terraform.tfvars` từ trước, cập nhật biến này trong file đó rồi apply.
+- CloudFront đọc nội dung trong prefix `website/*` của bucket; app mới trong `public/` được build và upload bằng cùng workflow, không cần thêm pattern hay chạy Terraform apply.

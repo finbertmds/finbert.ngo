@@ -21,6 +21,56 @@ Hành vi sau triển khai:
 
 Đây là website công khai. OAC bảo vệ origin S3, không xác thực người xem. Mọi file build trong `dist/` đều là nội dung công khai sau publish; không đặt tài liệu riêng tư vào `public/` hoặc prefix website trên S3. Policy này chỉ cấp CloudFront quyền đọc prefix website, không cấp quyền đọc các key khác trong bucket.
 
+## GitHub Actions: tự publish khi push vào `main`
+
+Workflow [`.github/workflows/publish.yml`](../../.github/workflows/publish.yml) chạy `npm ci`, tạo AWS profile `finbert-ngo-deploy`, rồi gọi `bash infra/finbert-ngo/publish.sh` để build, upload S3 và chờ invalidation CloudFront hoàn tất. Có thể chạy thủ công qua **Actions → Publish website → Run workflow** trên nhánh `main`. Các lần deploy chạy tuần tự.
+
+### Thiết lập credentials một lần
+
+Trong repo GitHub **Settings → Secrets and variables → Actions → New repository secret**, thêm:
+
+| Secret | Giá trị |
+| --- | --- |
+| `AWS_ACCESS_KEY_ID` | Access key của credentials dùng deploy |
+| `AWS_SECRET_ACCESS_KEY` | Secret key tương ứng |
+| `AWS_SESSION_TOKEN` | Chỉ thêm nếu dùng credentials tạm thời; phải cập nhật cả ba secret khi hết hạn |
+
+Runner tạo profile mới từ các secret trên; không sử dụng được profile/SSO session lưu trên máy cá nhân. Không cần OIDC hay Terraform state trên runner. Cách xác thực bằng profile và biến `AWS_PROFILE` được mô tả trong [AWS CLI documentation](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-profiles.html).
+
+Credentials cần quyền liệt kê/upload trong `s3://finbert.ngo/website/` và tạo/đọc invalidation của distribution `E3BGRFTF218EZG`. Policy cho danh tính deploy:
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::finbert.ngo",
+      "Condition": {
+        "StringLike": { "s3:prefix": ["website/", "website/*"] }
+      }
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:AbortMultipartUpload"],
+      "Resource": "arn:aws:s3:::finbert.ngo/website/*"
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["cloudfront:CreateInvalidation", "cloudfront:GetInvalidation"],
+      "Resource": "arn:aws:cloudfront::450114866570:distribution/E3BGRFTF218EZG"
+    }
+  ]
+}
+```
+
+Tham chiếu quyền: [S3 API permissions](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-with-s3-policy-actions.html), [CloudFront actions](https://docs.aws.amazon.com/service-authorization/latest/reference/list_cloudfront.html).
+
+Workflow dùng output đã triển khai: bucket `finbert.ngo`, region `ap-southeast-2`, prefix `website`, distribution `E3BGRFTF218EZG`, URL `https://finbert.ngo/`. Nếu đổi hạ tầng, cập nhật các biến `env` trong workflow tương ứng.
+
+`publish.sh` nhận `BUCKET_NAME`, `BUCKET_REGION`, `WEBSITE_PREFIX`, `CLOUDFRONT_DISTRIBUTION_ID`, `WEBSITE_URL` từ môi trường; biến nào chưa đặt sẽ đọc output Terraform local. Chạy local vẫn dùng `AWS_PROFILE=YOUR_PROFILE bash publish.sh`. Trang `404.html` vẫn do Terraform quản lý và không được upload bởi workflow này.
+
 ## 1. Điều kiện và kiểm tra hiện trạng
 
 Cần Terraform >= 1.5, AWS CLI v2, AWS credentials của account sở hữu bucket và quyền quản lý S3 bucket configuration/policy, upload object, CloudFront và ACM. Cần quyền sửa DNS của zone `finbert.ngo` trên Cloudflare. Dùng AWS profile/SSO hiện có; không đặt access key vào Terraform. Không cấp thêm IAM role cho CloudFront: OAC dùng service principal trong bucket policy.
