@@ -206,6 +206,19 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 .sum-list .s { font-family: var(--font-mono); color: var(--muted); font-size: .8rem; }
 .foot { font-size: .8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .loading { color: var(--muted); }
+.study-toolbar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+.study-toolbar .btn { min-height: 44px; }
+.study-toolbar p { margin: 0; color: var(--muted); font-size: .85rem; }
+.quick-review, .quick-list { display: grid; gap: 16px; }
+.quick-review h2 { font-size: 1.15rem; }
+.quick-card { overflow-wrap: anywhere; }
+.quick-card .question { font-size: 1.15rem; }
+.quick-card .hint { margin-bottom: 16px; }
+.quick-card h4 { margin: 16px 0 0; font-size: .85rem; color: var(--muted); }
+.quick-card ul { margin: 8px 0 0; padding-left: 1.2em; }
+.quick-check { margin-top: 18px; min-height: 44px; }
+.quick-check[aria-pressed="true"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.quick-card.is-checked { border-color: var(--ok); }
 
 /* phones: full-width controls, stacked actions, tighter card */
 @media (max-width: 600px) {
@@ -260,7 +273,12 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     <div class="tally" id="tally" aria-label="Tiến độ toàn bộ thẻ"></div>
   </header>
 
-  <section class="deckbar" aria-label="Chọn bộ thẻ">
+  <div class="study-toolbar">
+    <button type="button" class="btn" id="btnQuickReview" aria-expanded="false" aria-controls="quickReview" disabled>Xem tất cả câu hỏi & đáp án</button>
+    <p>Ôn nhanh toàn bộ câu hỏi trong một lượt cuộn.</p>
+  </div>
+
+  <section class="deckbar" id="deckBar" aria-label="Chọn bộ thẻ">
     <div class="seg" id="deckSeg">
       <button type="button" data-deck="high" aria-pressed="true">Ưu tiên cao</button>
       <button type="button" data-deck="review" aria-pressed="false">Cần ôn lại</button>
@@ -278,9 +296,18 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     </div>
   </section>
 
-  <div class="progress" aria-live="polite"><div class="bar"><span id="progFill"></span></div><span id="progText">—</span></div>
+  <div class="progress" id="studyProgress" aria-live="polite"><div class="bar"><span id="progFill"></span></div><span id="progText">—</span></div>
 
   <main id="stage">
+    <section class="quick-review" id="quickReview" aria-labelledby="quickTitle" hidden>
+      <h2 id="quickTitle" tabindex="-1">Tất cả câu hỏi & đáp án</h2>
+      <p class="notice" id="quickCount" aria-live="polite"></p>
+      <div><button type="button" class="btn" id="btnContinueQuick">Đến câu chưa check đầu tiên</button></div>
+      <p class="notice" id="quickSaveNote">Trạng thái đã check được lưu trên trình duyệt này.</p>
+      <div class="quick-list" id="quickList"></div>
+      <button type="button" class="btn" id="btnExitQuickReview">Quay lại luyện từng câu</button>
+    </section>
+    <div id="practiceView">
     <p class="loading" id="loading">Đang tải thẻ…</p>
 
     <div id="cardView" hidden>
@@ -367,6 +394,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
         <button type="button" class="btn" id="btnRestart">Làm lại bộ này</button>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="foot">
@@ -382,6 +410,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
   const SET_LABEL = { top20: "Top 20", tech: "Kỹ thuật", scenario: "Tình huống", behavior: "Hành vi" };
   const V_SYM = { correct: "○", partial: "△", incorrect: "✕" };
   const LS_REC = "ntq-fc-records-v1", LS_UI = "ntq-fc-ui-v1";
+  const LS_QUICK_CHECKS = "ntq-fc-quick-checks-v1";
   const ICON = {
     speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
     stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
@@ -409,6 +438,8 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
   let prefs = { deck: "high", sets: ["top20", "tech", "scenario", "behavior"], shuffle: true, listen: false };
   let caps = { sample: null, db: null, tts: null, dict: null };
   let storeMode = "local";
+  let quickReview = false, resumeTimer = false;
+  let quickChecks = {};
   const writes = {};
 
   const use = (name) => (window.claude && typeof window.claude.use === "function")
@@ -445,6 +476,76 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
   const speakable = (t) => String(t).replace(/〔[^〕]*〕/g, "").replace(/【[^】]*】/g, "").replace(/^\d+\.\s*/gm, "").slice(0, 1900);
   const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
   function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+  function renderQuickProgress() {
+    const checked = CARDS.filter((c) => quickChecks[c.id] === true).length;
+    const next = CARDS.find((c) => quickChecks[c.id] !== true);
+    $("quickCount").textContent = `Đã check ${checked}/${CARDS.length} câu · ${next ? `Câu chưa check đầu tiên: ${next.id}.` : "Bạn đã check tất cả các câu."} Tất cả nhóm và mức ưu tiên, theo thứ tự gốc.`;
+    $("btnContinueQuick").hidden = !next;
+  }
+
+  function renderQuickCheck(button, article, id) {
+    const checked = quickChecks[id] === true;
+    button.setAttribute("aria-pressed", String(checked));
+    button.textContent = checked ? "Đã check · Bỏ đánh dấu" : "Đánh dấu đã check";
+    button.setAttribute("aria-label", `${checked ? "Đã check, bỏ đánh dấu" : "Đánh dấu đã check"} câu ${id}`);
+    article.classList.toggle("is-checked", checked);
+  }
+
+  function toggleQuickReview() {
+    quickReview = !quickReview;
+    if (quickReview) {
+      resumeTimer = !!timerId;
+      stopTimer(); stopSpeech(); stopDictation();
+      if (!$("quickList").childElementCount) {
+        $("quickList").replaceChildren(...CARDS.map((c, i) => {
+          const model = h("div", { class: "ans", lang: "ja" });
+          richText(model, c.model);
+          const article = h("article", { class: "panel quick-card", "aria-labelledby": `quick-q-${c.id}` },
+            h("h3", null, h("span", { text: `${i + 1}. ${c.id} · ${SET_LABEL[c.set] || c.set}` }), h("span", { class: "pri", text: c.priority })),
+            h("h4", { class: "question", id: `quick-q-${c.id}`, lang: "ja", text: qText(c.q) }),
+            h("p", { class: "hint", text: c.vn }),
+            h("h4", { text: "Câu trả lời mẫu" }), model);
+          if (c.short) {
+            const short = h("div", { class: "ans", lang: "ja" });
+            richText(short, c.short);
+            article.append(h("h4", { text: "Bản ngắn (~30 giây)" }), short);
+          }
+          if (c.points?.length) article.append(h("h4", { text: "Ý chính cần có" }), h("ul", null, c.points.map((p) => h("li", { text: p }))));
+          if (c.follow?.length) article.append(h("div", { class: "follow" }, h("h4", { text: "Câu hỏi tiếp theo có thể gặp" }),
+            h("dl", null, c.follow.map(([q, a]) => [h("dt", { lang: "ja", text: q }), h("dd", { lang: "ja", text: a })]).flat())));
+          const checkButton = h("button", { type: "button", class: "btn quick-check", "data-card-id": c.id,
+            onclick: () => {
+              if (quickChecks[c.id] === true) delete quickChecks[c.id];
+              else quickChecks[c.id] = true;
+              try {
+                localStorage.setItem(LS_QUICK_CHECKS, JSON.stringify(quickChecks));
+                $("quickSaveNote").textContent = "Đã lưu trạng thái check trên trình duyệt này.";
+              } catch {
+                $("quickSaveNote").textContent = "Không lưu được trạng thái trên trình duyệt. Dấu check chỉ được giữ trong lần mở trang này.";
+              }
+              renderQuickCheck(checkButton, article, c.id);
+              renderQuickProgress();
+            }
+          });
+          renderQuickCheck(checkButton, article, c.id);
+          article.append(checkButton);
+          return article;
+        }));
+      }
+      renderQuickProgress();
+    } else if (resumeTimer) {
+      startTimer(seconds);
+    }
+    $("quickReview").hidden = !quickReview;
+    $("practiceView").hidden = quickReview;
+    $("deckBar").hidden = quickReview;
+    $("studyProgress").hidden = quickReview;
+    $("btnQuickReview").setAttribute("aria-expanded", String(quickReview));
+    $("btnQuickReview").textContent = quickReview ? "Quay lại luyện từng câu" : "Xem tất cả câu hỏi & đáp án";
+    (quickReview ? $("quickTitle") : $("btnQuickReview")).focus({ preventScroll: true });
+    $("btnQuickReview").scrollIntoView({ block: "start" });
+  }
 
   // ---------- deck ----------
   const isHigh = (c) => c.priority === "Very High" || c.priority === "High";
@@ -533,8 +634,8 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     $("cQ").setAttribute("aria-hidden", on ? "true" : "false");
     $("btnShowQ").hidden = !on;
   }
-  function startTimer() {
-    startedAt = Date.now(); seconds = 0; $("timer").textContent = "0:00"; $("timer").classList.remove("long");
+  function startTimer(elapsed = 0) {
+    startedAt = Date.now() - elapsed * 1000; seconds = elapsed; $("timer").textContent = fmt(seconds); $("timer").classList.toggle("long", seconds > 90);
     timerId = setInterval(() => {
       seconds = Math.round((Date.now() - startedAt) / 1000);
       $("timer").textContent = fmt(seconds);
@@ -801,6 +902,16 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
   }
 
   // ---------- wiring ----------
+  $("btnQuickReview").addEventListener("click", toggleQuickReview);
+  $("btnExitQuickReview").addEventListener("click", toggleQuickReview);
+  $("btnContinueQuick").addEventListener("click", () => {
+    const next = CARDS.find((c) => quickChecks[c.id] !== true);
+    if (!next) return;
+    const heading = $(`quick-q-${next.id}`);
+    heading.setAttribute("tabindex", "-1");
+    heading.focus({ preventScroll: true });
+    heading.closest("article").scrollIntoView({ block: "start" });
+  });
   $("answer").addEventListener("input", updateCount);
   $("btnSubmit").addEventListener("click", () => submit(false));
   $("btnSkip").addEventListener("click", () => submit(true));
@@ -837,6 +948,7 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
   $("btnReviewNow").addEventListener("click", () => { prefs.deck = "review"; lsSet(LS_UI, prefs); buildDeck(); renderDeckBar(); showCard(); });
   $("btnRestart").addEventListener("click", () => { buildDeck(); showCard(); });
   document.addEventListener("keydown", (e) => {
+    if (quickReview) return;
     if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
       e.preventDefault();
       if (phase === "answer") submit(false); else if (phase === "review") saveAndNext();
@@ -905,12 +1017,15 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     return res.json();
   }
   async function start(hot) {
+    const savedQuickChecks = lsGet(LS_QUICK_CHECKS);
+    if (savedQuickChecks && typeof savedQuickChecks === "object" && !Array.isArray(savedQuickChecks)) quickChecks = savedQuickChecks;
     const savedUi = lsGet(LS_UI); if (savedUi && typeof savedUi === "object") prefs = Object.assign(prefs, savedUi);
     if (!Array.isArray(prefs.sets) || !prefs.sets.length) prefs.sets = ["top20", "tech", "scenario", "behavior"];
     const savedRec = lsGet(LS_REC); if (savedRec && typeof savedRec === "object") records = savedRec;
     try { CARDS = await loadCards(); }
     catch { $("loading").textContent = "Không tải được dữ liệu thẻ (cards.json). Hãy tải lại trang."; return; }
     byId = Object.fromEntries(CARDS.map((c) => [c.id, c]));
+    $("btnQuickReview").disabled = false;
     $("loading").hidden = true;
     buildDeck();
     if (hot && Array.isArray(hot.deckIds)) {
