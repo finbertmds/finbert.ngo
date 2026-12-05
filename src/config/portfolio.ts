@@ -58,6 +58,13 @@ export const links = {
     description: 'Source code for my apps, docs and experiments.',
     icon: 'github',
   },
+  examtopics: {
+    label: 'ExamTopics Practice',
+    shortLabel: 'ExamTopics',
+    href: 'https://examtopics.onrender.com/',
+    description:
+      'Practice IT certification exams with answer review, bookmarked questions and progress tracking. Available in English, Vietnamese and Japanese.',
+  },
   ivenglish: {
     label: 'English Irregular Verbs',
     shortLabel: 'Irregular Verbs',
@@ -117,7 +124,7 @@ export const cards: CardConfig<LinkId>[] = [
     enabled: true,
     size: 'full',
     title: 'More',
-    links: ['ivenglish', 'ntq'],
+    links: ['examtopics', 'ivenglish', 'ntq'],
   },
   {
     type: 'link',
