@@ -1,0 +1,16 @@
+domain_name   = "__DOMAIN__"
+include_www   = __INCLUDE_WWW__ # true only for an apex domain such as example.com
+bucket_region = "__REGION__"
+# bucket_name = "__DOMAIN__" # Defaults to domain_name; must not exist yet.
+
+# Zone ID of the Cloudflare zone containing the domain (Overview page), or set TF_VAR_cloudflare_zone_id.
+# cloudflare_zone_id = "YOUR_32_CHARACTER_ZONE_ID"
+# Supply the API token only via CLOUDFLARE_API_TOKEN.
+
+website_prefix = "website"
+
+# IAM user whose access keys are stored in GitHub secrets; leave empty to attach the policy yourself.
+deploy_iam_user = ""
+
+# Set true once CloudFront and published content pass verification.
+manage_website_dns = false

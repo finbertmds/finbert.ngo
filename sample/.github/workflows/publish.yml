@@ -1,0 +1,82 @@
+name: Publish website
+
+on:
+  push:
+    branches: [__BRANCH__]
+    paths:
+      - 'src/**'
+      - 'public/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Finish an active upload before starting the next deployment.
+concurrency:
+  group: publish-__SLUG__
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/__BRANCH__'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: production
+      url: https://__DOMAIN__/
+    env:
+      AWS_REGION: __REGION__
+      AWS_PAGER: ''
+      # Values come from `terraform output` in infra/__DOMAIN__.
+      BUCKET_NAME: ${{ vars.BUCKET_NAME || '__DOMAIN__' }}
+      BUCKET_REGION: ${{ vars.BUCKET_REGION || '__REGION__' }}
+      WEBSITE_PREFIX: website
+      CLOUDFRONT_DISTRIBUTION_ID: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
+      WEBSITE_URL: https://__DOMAIN__/
+      DIST_DIR: __DIST_DIR__
+    steps:
+      - name: Check configuration
+        run: |
+          : "${CLOUDFRONT_DISTRIBUTION_ID:?Set the CLOUDFRONT_DISTRIBUTION_ID repository variable (terraform output cloudfront_distribution_id)}"
+
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '__NODE_VERSION__'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: __TEST_COMMAND__
+
+      - name: Build
+        run: __BUILD_COMMAND__
+
+      - name: Configure AWS credentials
+        env:
+          DEPLOY_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          DEPLOY_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          DEPLOY_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
+        shell: bash
+        run: |
+          : "${DEPLOY_ACCESS_KEY_ID:?Set the AWS_ACCESS_KEY_ID repository secret}"
+          : "${DEPLOY_SECRET_ACCESS_KEY:?Set the AWS_SECRET_ACCESS_KEY repository secret}"
+          {
+            echo "AWS_ACCESS_KEY_ID=${DEPLOY_ACCESS_KEY_ID}"
+            echo "AWS_SECRET_ACCESS_KEY=${DEPLOY_SECRET_ACCESS_KEY}"
+            if [[ -n "$DEPLOY_SESSION_TOKEN" ]]; then
+              echo "AWS_SESSION_TOKEN=${DEPLOY_SESSION_TOKEN}"
+            fi
+          } >> "$GITHUB_ENV"
+
+      - name: Publish to S3 and invalidate CloudFront
+        env:
+          SKIP_BUILD: '1'
+        run: bash infra/__DOMAIN__/publish.sh

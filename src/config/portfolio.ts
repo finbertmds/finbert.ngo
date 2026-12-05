@@ -58,6 +58,13 @@ export const links = {
     description: 'Source code for my apps, docs and experiments.',
     icon: 'github',
   },
+  ivenglish: {
+    label: 'English Irregular Verbs',
+    shortLabel: 'Irregular Verbs',
+    href: 'https://ivenglish.finbert.ngo/',
+    description:
+      'Practice English irregular verbs with flashcards, fill-in-the-blank and typing exercises, spaced repetition and Vietnamese explanations.',
+  },
   // A page inside this project: the files live in public/interview/ntq/.
   ntq: {
     label: 'NTQ面接フラッシュカード',
@@ -110,7 +117,7 @@ export const cards: CardConfig<LinkId>[] = [
     enabled: true,
     size: 'full',
     title: 'More',
-    links: ['ntq'],
+    links: ['ivenglish', 'ntq'],
   },
   {
     type: 'link',
