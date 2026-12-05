@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>NTQ面接フラッシュカード</title>
+<meta name="private-links-lang" content="vi">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1037,8 +1038,14 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     if (hot && typeof hot.draft === "string" && phase === "answer") { $("answer").value = hot.draft; updateCount(); }
     lightUp();
   }
-  window.claude?.hot?.snapshot?.(() => ({ deckIds: deck.map((c) => c.id), idx, session, draft: phase === "answer" ? $("answer").value : "" }));
-  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+  function boot() {
+    window.claude?.hot?.snapshot?.(() => ({ deckIds: deck.map((c) => c.id), idx, session, draft: phase === "answer" ? $("answer").value : "" }));
+    window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+  }
+  // Private page (the build adds data-private-page): start the flashcards and load cards.json
+  // only after the access code unlocks this tab. If the gate did not start, stay locked.
+  if (!document.documentElement.hasAttribute("data-private-page")) boot();
+  else if (window.PrivateLinks?.pageReady) window.PrivateLinks.pageReady.then(boot);
 })();
 </script>
 

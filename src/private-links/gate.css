@@ -1,0 +1,202 @@
+/* Private links: code prompt and the locked state of private pages.
+   Colours follow the host page: portfolio tokens first, NTQ tokens second, then
+   neutral fallbacks, so the dialog matches both themes in light and dark. */
+.pl-dialog,
+.pl-locked {
+  --pl-bg: var(--color-surface, var(--sheet, #ffffff));
+  --pl-page: var(--color-sea, var(--paper, #f2f3f7));
+  --pl-ink: var(--color-ink, var(--ink, #1a2030));
+  --pl-muted: var(--color-ink-muted, var(--muted, #586176));
+  --pl-line: var(--color-line-strong, var(--line, #d9dde6));
+  --pl-accent: var(--color-ink, var(--ai, #2b4a8b));
+  --pl-on-accent: var(--color-on-ink, var(--on-ai, #ffffff));
+  --pl-error: var(--bad, #b3261e);
+  --pl-focus: var(--color-focus, var(--ai, #2b4a8b));
+  --pl-radius: var(--radius-card, 14px);
+  --pl-control: var(--radius-control, 10px);
+  font-family: var(--font-body, var(--font-ui, system-ui, -apple-system, 'Segoe UI', sans-serif));
+  color: var(--pl-ink);
+  line-height: 1.5;
+}
+
+.pl-dialog {
+  width: min(26rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 1px solid var(--pl-line);
+  border-radius: var(--pl-radius);
+  background: var(--pl-bg);
+  box-shadow: 0 24px 60px -20px rgb(0 0 0 / 0.45);
+  overflow: auto;
+}
+
+.pl-dialog::backdrop {
+  background: rgb(10 16 32 / 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.pl-form {
+  display: grid;
+  gap: 0.875rem;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+.pl-title {
+  margin: 0;
+  font-family: var(--font-display, inherit);
+  font-variation-settings: var(--display-axes, normal);
+  font-size: 1.3rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.pl-desc,
+.pl-hint {
+  margin: 0;
+  color: var(--pl-muted);
+  font-size: 0.95rem;
+}
+
+.pl-hint {
+  font-size: 0.85rem;
+}
+
+.pl-label {
+  display: grid;
+  gap: 0.375rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.pl-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 2.875rem;
+  padding: 0.5rem 0.875rem;
+  border: 1.5px solid var(--pl-line);
+  border-radius: var(--pl-control);
+  background: var(--pl-page);
+  color: var(--pl-ink);
+  /* 16px+ keeps iOS from zooming into the field. */
+  font: 600 1.25rem/1.2 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.3em;
+}
+
+.pl-input:focus-visible,
+.pl-btn:focus-visible {
+  outline: 3px solid var(--pl-focus);
+  outline-offset: 2px;
+}
+
+.pl-input[aria-invalid='true'] {
+  border-color: var(--pl-error);
+}
+
+.pl-error {
+  margin: 0;
+  min-height: 1.25em;
+  color: var(--pl-error);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pl-error:empty {
+  min-height: 0;
+}
+
+.pl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.625rem;
+  margin-top: 0.25rem;
+}
+
+.pl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border: 1.5px solid var(--pl-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pl-ink);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pl-btn--primary {
+  border-color: var(--pl-accent);
+  background: var(--pl-accent);
+  color: var(--pl-on-accent);
+}
+
+.pl-btn[disabled] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.pl-btn[hidden] {
+  display: none;
+}
+
+@media (max-width: 30rem) {
+  .pl-actions .pl-btn {
+    flex: 1 1 auto;
+  }
+}
+
+/* Private /public pages: everything but the lock screen stays hidden until the
+   code is accepted. Works without JavaScript too: the page then stays locked. */
+html[data-private-page]:not([data-private-unlocked]) body > :not(.pl-locked):not(.pl-dialog):not(script):not(style) {
+  display: none !important;
+}
+
+html[data-private-unlocked] .pl-locked {
+  display: none !important;
+}
+
+.pl-locked {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  background: var(--pl-page);
+}
+
+.pl-locked__card {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 26rem;
+  padding: 1.75rem;
+  border: 1px solid var(--pl-line);
+  border-radius: var(--pl-radius);
+  background: var(--pl-bg);
+  text-align: center;
+}
+
+.pl-locked__card h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.pl-locked__card p {
+  margin: 0;
+  color: var(--pl-muted);
+}
+
+.pl-locked__icon {
+  justify-self: center;
+  color: var(--pl-muted);
+}
+
+.pl-locked .pl-actions {
+  justify-content: center;
+}

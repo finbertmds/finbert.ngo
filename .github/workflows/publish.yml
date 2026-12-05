@@ -63,4 +63,9 @@ jobs:
           aws sts get-caller-identity
 
       - name: Build and publish to S3
-        run: bash infra/finbert-ngo/publish.sh
+        env:
+          # Access code for private links (README, "Link private"). Build-time only, never PUBLIC_.
+          PRIVATE_LINK_CODE: ${{ secrets.PRIVATE_LINK_CODE }}
+        run: |
+          : "${PRIVATE_LINK_CODE:?Set the PRIVATE_LINK_CODE repository secret}"
+          bash infra/finbert-ngo/publish.sh

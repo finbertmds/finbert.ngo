@@ -1,0 +1,87 @@
+---
+import Icon from '../Icon.astro';
+import type { ResolvedPrivateCard } from '../../lib/portfolio';
+
+interface Props {
+  card: ResolvedPrivateCard;
+}
+
+/*
+ * Holds the private links without naming them: only a button. After the access
+ * code, src/private-links/runtime.js decrypts the links (label, description,
+ * URL) and fills the list with the same buttons as ListCard. A tab that already
+ * unlocked them sees the list straight away.
+ */
+const { card } = Astro.props;
+const headingId = `${card.key}-title`;
+---
+
+<section
+  class:list={['card', 'list-card', 'private-card', `size-${card.size}`]}
+  aria-labelledby={headingId}
+  data-private-card
+>
+  <h2 id={headingId} class="list-card__title">{card.title}</h2>
+  {card.description && <p class="list-card__description">{card.description}</p>}
+
+  <div class="private-card__actions">
+    <button type="button" class="private-card__button" data-private-reveal>
+      <Icon name="lock" size={18} />
+      <span>Show private links</span>
+    </button>
+    <button type="button" class="private-card__button private-card__button--quiet" data-private-hide hidden>
+      <Icon name="lock" size={18} />
+      <span>Hide private links</span>
+    </button>
+  </div>
+  <noscript><p class="list-card__description">Turn on JavaScript to enter the access code.</p></noscript>
+
+  <ul class="list-card__items" data-private-list aria-live="polite" hidden></ul>
+</section>
+
+<style>
+  .private-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .private-card__button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 2.75rem;
+    padding: var(--space-2) var(--space-5);
+    border: 1.5px solid var(--color-ink);
+    border-radius: var(--radius-pill);
+    background: var(--color-ink);
+    color: var(--color-on-ink);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      transform var(--duration) var(--ease-out),
+      background-color var(--duration) var(--ease-out);
+  }
+
+  .private-card__button--quiet {
+    border-color: var(--color-line-strong);
+    background: none;
+    color: var(--color-ink-muted);
+  }
+
+  .private-card__button[hidden] {
+    display: none;
+  }
+
+  @media (hover: hover) {
+    .private-card__button:hover {
+      transform: translateY(var(--hover-lift));
+    }
+
+    .private-card__button--quiet:hover {
+      background: var(--color-surface-tint);
+      color: var(--color-ink);
+    }
+  }
+</style>

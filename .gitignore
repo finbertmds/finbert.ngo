@@ -4,3 +4,9 @@
 node_modules/
 dist/
 .astro/
+
+# Build secrets: access code and private link URLs (see README, "Link private")
+.env
+.env.*
+!.env.example
+private-links.local.json

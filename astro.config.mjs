@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
+import privateLinks from './src/private-links/integration.mjs';
 
 const publicDir = fileURLToPath(new URL('./public/', import.meta.url));
 
@@ -33,6 +34,8 @@ export default defineConfig({
     // site is index.html + assets/* + a few root icons.
     assets: 'assets',
   },
+  // Encrypts private links and gates private pages in /public (see README, "Link private").
+  integrations: [privateLinks()],
   vite: {
     plugins: [publicFolderIndex],
   },

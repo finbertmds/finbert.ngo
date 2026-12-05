@@ -41,7 +41,9 @@ src/
   styles/theme.css       ← design tokens (màu, chữ, khoảng cách, bo góc, chuyển động)
   styles/base.css        ← reset, lưới bento, bề mặt card
   components/            ← SiteHeader, ThemeSwitch, BentoGrid, Icon
-  components/cards/      ← HeroCard, LinkCard
+  components/cards/      ← HeroCard, LinkCard, ListCard, PrivateCard
+  lib/private-links.ts   ← (chỉ chạy lúc build) mã hóa link private
+  private-links/         ← lõi mã hóa, runtime trình duyệt, popup, integration Astro
   layouts/BaseLayout.astro
   pages/index.astro
   pages/404.astro        ← trang lỗi 404, build thành một file dist/404.html
@@ -158,7 +160,8 @@ export const links = {
 } satisfies Record<string, LinkDef>;
 
 // trong cards:
-{ type: 'list', enabled: true, size: 'full', title: 'More', links: ['ntq', 'resume'] },
+{ type: 'list', enabled: true, size: 'full', title: 'More', links: ['examtopics', 'resume'] },
+// (NTQ là link private nên nằm trong ô Private, không đặt vào `links` của ô list; xem "Link private".)
 ```
 
 Link ngoài có icon ↗, link trong site có icon →. Muốn link cũng xuất hiện trên menu thì thêm ID vào `menu`.
@@ -170,6 +173,65 @@ Link ngoài có icon ↗, link trong site có icon →. Muốn link cũng xuất
 3. Thêm `"<đường-dẫn>/*"` vào `public_object_patterns` của Terraform (xem phần triển khai), apply, rồi publish.
 
 Trên production, `/interview/ntq` (thiếu `/`) được CloudFront tự chuyển sang `/interview/ntq/`.
+
+### Link private (cần mã truy cập)
+
+Link có `private: true` không hiện trong menu hay các ô khác mà gom vào ô **Private** (`type: 'private'` trong `cards`). Ô này chỉ có nút “Show private links”; bấm nút → popup nhập mã → mã đúng thì danh sách link private (nhãn, mô tả, URL) mới hiện ra. Nhập đúng một lần là đủ cho cả tab: tải lại trang hay mở trang private khác cùng tab không hỏi lại; tab mới phải nhập lại. Nút “Hide private links” quên phiên của tab.
+
+```ts
+ntq: {
+  label: 'NTQ面接フラッシュカード',
+  href: '/interview/ntq/',
+  private: true, // chỉ hiện trong ô Private, sau khi nhập mã
+},
+```
+
+Trang private nằm trong `public/` (như `/interview/ntq/`) cũng tự hiện popup khi mở trực tiếp; nội dung bị ẩn và app chưa chạy cho tới khi nhập đúng mã. App như vậy phải chờ `window.PrivateLinks.pageReady` trước khi khởi động (xem cuối `public/interview/ntq/index.html`). Có thể thêm `<meta name="private-links-lang" content="vi">` để popup dùng tiếng Việt.
+
+Build báo lỗi nếu link private được dùng trong `menu`, ô `hero`/`link`/`list`, nếu không có ô `private`, hoặc nếu thiếu mã.
+
+#### Cấu hình mã khi build
+
+Mã **không** nằm trong source. Build đọc biến môi trường `PRIVATE_LINK_CODE` (không có tiền tố `PUBLIC_`, nên không bao giờ được nhúng vào JavaScript phía trình duyệt):
+
+- **Máy local**: copy `.env.example` thành `.env.local` (đã nằm trong `.gitignore`) rồi điền `PRIVATE_LINK_CODE=…`. `npm run dev` và `npm run build` tự đọc file này. Hoặc truyền trực tiếp: `PRIVATE_LINK_CODE=… npm run build`.
+- **GitHub Actions**: thêm repository secret `PRIVATE_LINK_CODE` (Settings → Secrets and variables → Actions). Workflow `publish.yml` dừng ngay nếu thiếu secret này.
+
+Log build chỉ in số link đã mã hóa, không in mã, khóa hay URL.
+
+Tùy chọn:
+
+- `PRIVATE_LINK_ITERATIONS`: số vòng PBKDF2 (mặc định 600000, cho phép 100000–5000000).
+- `PRIVATE_LINKS_FILE`: file JSON chứa URL private **không commit** (mặc định `private-links.local.json` ở gốc project, đã ignore). Dùng khi repo công khai mà URL cần giấu: để `href: ''` trong config và đặt URL thật trong file này; hoặc khai báo hẳn link mới:
+
+  ```json
+  {
+    "hrefs": { "someLink": "https://secret.example.com/" },
+    "links": { "extra": { "label": "Extra", "href": "https://other.example.com/", "private": true, "newTab": true } }
+  }
+  ```
+
+  Trên CI có thể tạo file này từ một secret trước bước build.
+
+#### Đổi mã
+
+1. Đặt giá trị mới cho `PRIVATE_LINK_CODE` (`.env.local` và/hoặc GitHub secret).
+2. Build và publish lại. Mỗi lần build tạo salt/IV mới nên mọi phiên đã mở khóa trước đó tự hết hiệu lực; mã cũ không mở được bản mới.
+3. `publish.sh` không xóa object cũ trên S3 và CloudFront có cache ngắn, nên bản build cũ (dữ liệu mã hóa bằng mã cũ) có thể còn truy cập được một thời gian qua cache/URL cũ.
+
+#### Cách hoạt động và giới hạn
+
+- Lúc build: `PBKDF2-SHA256(mã, salt ngẫu nhiên, 600000 vòng)` → HKDF tách thành hai giá trị với mục đích riêng: *giá trị kiểm tra* (được publish để báo sai mã) và *khóa AES-256-GCM* (không bao giờ publish). Bảng link private được mã hóa AES-GCM với IV ngẫu nhiên. Trang chỉ chứa ciphertext và tham số công khai; nút chỉ mang ID link.
+- Trình duyệt dẫn xuất lại khóa từ mã người dùng nhập; chỉ khi giải mã thành công mới hiện/mở link. Dữ liệu bị sửa → báo lỗi, giữ trạng thái khóa. Sau khi mở khóa, bảng link đã giải mã được lưu trong `sessionStorage` của tab (không lưu mã).
+- **Đây không phải bảo mật tuyệt đối.** Mã 4 chữ số có thể bị dò offline từ dữ liệu công khai trong trang (PBKDF2 chỉ làm chậm). Người đã có mã có thể xem và chia sẻ URL. Nội dung trang private trong `public/` (ví dụ `/interview/ntq/` và `cards.json`) vẫn là file công khai: ai biết hoặc đoán được đường dẫn đều tải trực tiếp được. Cơ chế này chỉ ẩn link khỏi giao diện, không thay thế xác thực phía máy chủ.
+
+#### Kiểm tra
+
+```bash
+npm run test:private-links
+```
+
+Test nhỏ cho mã hóa: đúng/sai/rỗng mã, dữ liệu bị sửa, salt/IV mới mỗi lần build, giá trị kiểm tra không phải khóa.
 
 ### Menu và nút Hero
 

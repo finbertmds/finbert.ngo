@@ -18,7 +18,8 @@ const headingId = `${card.key}-title`;
     {
       card.links.map((link) => (
         <li>
-          <a class="list-card__link" href={link.href}>
+          {/* A button carrying only the link ID; src/private-links/runtime.js opens it. */}
+          <button type="button" class="list-card__link" data-link-id={link.id}>
             <span class="list-card__text">
               <span class="list-card__label">{link.label}</span>
               {link.description && <span class="list-card__note">{link.description}</span>}
@@ -27,14 +28,16 @@ const headingId = `${card.key}-title`;
             <span class="list-card__arrow" aria-hidden="true">
               <Icon name={link.icon ?? (link.internal ? 'arrow-right' : 'arrow-up-right')} size={18} />
             </span>
-          </a>
+          </button>
         </li>
       ))
     }
   </ul>
 </section>
 
-<style>
+<!-- Global (class names are card-specific): PrivateCard reuses these styles for
+     the private links that the browser adds after the access code. -->
+<style is:global>
   .list-card {
     display: flex;
     flex-direction: column;
@@ -71,6 +74,14 @@ const headingId = `${card.key}-title`;
 
   .list-card__link {
     display: flex;
+    width: 100%;
+    margin: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
     align-items: center;
     justify-content: space-between;
     gap: var(--space-4);

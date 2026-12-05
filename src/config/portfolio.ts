@@ -6,6 +6,7 @@
  * - Reorder cards: move entries in `cards`; the array order is the display order.
  * - Resize a card: change `size` (see CardSize in ./types.ts).
  * - Add a link to the "More" card: declare it in `links`, then add its ID to that card's `links`.
+ * - Private link: add `private: true` to it; it moves to the "Private" card (see README).
  *
  * `npm run build` type-checks this file and stops with a readable message if
  * an ID, URL or size is wrong.
@@ -78,6 +79,8 @@ export const links = {
     shortLabel: 'NTQ',
     href: '/interview/ntq/',
     description: 'Interview flashcards in Japanese, with Vietnamese notes.',
+    // Shown only in the private card, after the access code (PRIVATE_LINK_CODE at build time).
+    private: true,
   },
 } satisfies Record<string, LinkDef>;
 
@@ -124,7 +127,15 @@ export const cards: CardConfig<LinkId>[] = [
     enabled: true,
     size: 'full',
     title: 'More',
-    links: ['examtopics', 'ivenglish', 'ntq'],
+    links: ['examtopics', 'ivenglish'],
+  },
+  {
+    // Every link with `private: true`, shown after the access code.
+    type: 'private',
+    enabled: true,
+    size: 'full',
+    title: 'Private',
+    description: 'Links for people who have the access code.',
   },
   {
     type: 'link',

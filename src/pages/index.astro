@@ -4,6 +4,7 @@ import BentoGrid from '../components/BentoGrid.astro';
 import HeroCard from '../components/cards/HeroCard.astro';
 import LinkCard from '../components/cards/LinkCard.astro';
 import ListCard from '../components/cards/ListCard.astro';
+import PrivateCard from '../components/cards/PrivateCard.astro';
 import { site } from '../lib/portfolio';
 
 // Card order and visibility come from `cards` in src/config/portfolio.ts.
@@ -22,6 +23,8 @@ const hasHero = site.cards.some((card) => card.type === 'hero');
             return <LinkCard card={card} />;
           case 'list':
             return <ListCard card={card} />;
+          case 'private':
+            return <PrivateCard card={card} />;
         }
       })
     }

@@ -8,8 +8,12 @@ import '../styles/base.css';
 import displayFont from '@fontsource-variable/fraunces/files/fraunces-latin-soft-normal.woff2?url';
 import SiteHeader from '../components/SiteHeader.astro';
 import { site } from '../lib/portfolio';
+import { getPrivateLinksBuild } from '../lib/private-links';
+import { gateHead } from '../private-links/html.mjs';
 
 const { profile, menu } = site;
+// Encrypted private links + click handling for link buttons (no plain private URL).
+const privateLinks = await getPrivateLinksBuild();
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = profile.ogImage ? new URL(profile.ogImage, Astro.site) : undefined;
 const year = new Date().getFullYear();
@@ -39,6 +43,8 @@ const year = new Date().getFullYear();
         } catch (e) {}
       })();
     </script>
+
+    <Fragment set:html={gateHead(privateLinks.data)} />
 
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

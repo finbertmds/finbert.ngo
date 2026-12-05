@@ -4,7 +4,7 @@
  */
 
 /** Icons available in src/components/Icon.astro. */
-export type IconName = 'github' | 'arrow-up-right' | 'arrow-right' | 'sun' | 'moon' | 'monitor';
+export type IconName = 'github' | 'arrow-up-right' | 'arrow-right' | 'sun' | 'moon' | 'monitor' | 'lock';
 
 /**
  * Card sizes on the bento grid (desktop columns × rows / tablet columns).
@@ -59,6 +59,17 @@ export interface LinkDef {
   description?: string;
   /** Optional icon shown next to the link in buttons. */
   icon?: IconName;
+  /**
+   * Hidden until the access code is entered: listed only in the `private` card,
+   * with label, description and URL encrypted at build time (PRIVATE_LINK_CODE).
+   * An internal page in /public also asks for the code when opened directly.
+   * Not allowed in the menu, hero, link or list cards. A URL that must stay out
+   * of git goes in the private links file (`hrefs`), with `href: ''` here.
+   * See README, "Link private".
+   */
+  private?: boolean;
+  /** Open in a new tab. Default: same tab. */
+  newTab?: boolean;
 }
 
 /** A button that points at a link by ID. */
@@ -106,7 +117,18 @@ export interface ListCardConfig<Id extends string> extends CardBase {
   links: Id[];
 }
 
+/**
+ * Card for every link marked `private: true`. Shows only a button; the links
+ * appear after the access code. Not rendered when there are no private links.
+ */
+export interface PrivateCardConfig extends CardBase {
+  type: 'private';
+  title: string;
+  description?: string;
+}
+
 export type CardConfig<Id extends string> =
   | HeroCardConfig<Id>
   | LinkCardConfig<Id>
-  | ListCardConfig<Id>;
+  | ListCardConfig<Id>
+  | PrivateCardConfig;
