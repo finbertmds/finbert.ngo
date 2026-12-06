@@ -217,6 +217,10 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 .quick-card .hint { margin-bottom: 16px; }
 .quick-card h4 { margin: 16px 0 0; font-size: .85rem; color: var(--muted); }
 .quick-card ul { margin: 8px 0 0; padding-left: 1.2em; }
+.quick-card h4.with-btn { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 8px; }
+.quick-card .speak-row { margin: 8px 0 0; }
+.quick-card .follow dt, .quick-card .follow dd { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.quick-card .follow .btn { flex: none; font-family: inherit; font-weight: 500; }
 .quick-check { margin-top: 18px; min-height: 44px; }
 .quick-check[aria-pressed="true"] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
 .quick-card.is-checked { border-color: var(--ok); }
@@ -499,14 +503,22 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
       resumeTimer = !!timerId;
       stopTimer(); stopSpeech(); stopDictation();
       if (!$("quickList").childElementCount) {
+        const speakBtn = (label, text) => {
+          if (!caps.tts) return null;
+          const b = h("button", { type: "button", class: "btn small", onclick: (e) => speak(text, e.currentTarget) });
+          setSpeakLabel(b, label);
+          return b;
+        };
         $("quickList").replaceChildren(...CARDS.map((c, i) => {
           const model = h("div", { class: "ans", lang: "ja" });
           richText(model, c.model);
+          const qBtn = speakBtn("Nghe câu hỏi", qText(c.q));
           const article = h("article", { class: "panel quick-card", "aria-labelledby": `quick-q-${c.id}` },
             h("h3", null, h("span", { text: `${i + 1}. ${c.id} · ${SET_LABEL[c.set] || c.set}` }), h("span", { class: "pri", text: c.priority })),
             h("h4", { class: "question", id: `quick-q-${c.id}`, lang: "ja", text: qText(c.q) }),
+            qBtn && h("div", { class: "speak-row" }, qBtn),
             h("p", { class: "hint", text: c.vn }),
-            h("h4", { text: "Câu trả lời mẫu" }), model);
+            h("h4", { class: "with-btn" }, h("span", { text: "Câu trả lời mẫu" }), speakBtn("Nghe câu trả lời", c.model)), model);
           if (c.short) {
             const short = h("div", { class: "ans", lang: "ja" });
             richText(short, c.short);
@@ -514,7 +526,10 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
           }
           if (c.points?.length) article.append(h("h4", { text: "Ý chính cần có" }), h("ul", null, c.points.map((p) => h("li", { text: p }))));
           if (c.follow?.length) article.append(h("div", { class: "follow" }, h("h4", { text: "Câu hỏi tiếp theo có thể gặp" }),
-            h("dl", null, c.follow.map(([q, a]) => [h("dt", { lang: "ja", text: q }), h("dd", { lang: "ja", text: a })]).flat())));
+            h("dl", null, c.follow.map(([q, a]) => [
+              h("dt", { lang: "ja" }, h("span", { text: q }), speakBtn("Nghe", q)),
+              h("dd", { lang: "ja" }, h("span", { text: a }), speakBtn("Nghe", a)),
+            ]).flat())));
           const checkButton = h("button", { type: "button", class: "btn quick-check", "data-card-id": c.id,
             onclick: () => {
               if (quickChecks[c.id] === true) delete quickChecks[c.id];
@@ -535,8 +550,9 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
         }));
       }
       renderQuickProgress();
-    } else if (resumeTimer) {
-      startTimer(seconds);
+    } else {
+      stopSpeech();
+      if (resumeTimer) startTimer(seconds);
     }
     $("quickReview").hidden = !quickReview;
     $("practiceView").hidden = quickReview;
@@ -867,10 +883,30 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 
   // ---------- speech (tts) ----------
   function setSpeakLabel(btn, label) { btn.innerHTML = ICON.speaker; btn.append(" " + label); btn.dataset.label = label; }
+  // Browser's built-in speech (Web Speech API), used when Claude's tts is not available.
+  function webSpeechTTS() {
+    const ss = window.speechSynthesis;
+    if (!ss || typeof window.SpeechSynthesisUtterance !== "function") return null;
+    // No explicit voice: a listed voice may not be downloaded (e.g. Kyoko on macOS) and then ends
+    // silently. With only lang set, the system's default Japanese voice is used.
+    return {
+      active: () => ss.speaking || ss.pending,
+      stop: () => { ss.cancel(); return Promise.resolve(); },
+      speak: (text, opts = {}) => new Promise((resolve) => {
+        ss.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "ja-JP";
+        u.rate = opts.rate || 1;
+        u.onend = u.onerror = () => resolve();
+        ss.speak(u);
+      }),
+    };
+  }
   let speakingBtn = null;
   function speak(text, btn) {
     if (!caps.tts) return;
     if (caps.tts.active() && speakingBtn === btn) { stopSpeech(); return; }
+    if (speakingBtn && speakingBtn !== btn) setSpeakLabel(speakingBtn, speakingBtn.dataset.label || "Nghe");
     speakingBtn = btn || null;
     if (btn) { btn.innerHTML = ICON.stop; btn.append(" Dừng"); }
     caps.tts.speak(speakable(text), { language: "ja", rate: 0.95 }).catch((e) => {
@@ -987,8 +1023,8 @@ summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
     });
     use("sample").then((s) => { caps.sample = s; });
     use("tts").then((t) => {
-      caps.tts = t;
-      if (!t) return;
+      caps.tts = t || webSpeechTTS();
+      if (!caps.tts) return;
       setSpeakLabel($("btnSpeakQ"), "Nghe câu hỏi"); $("btnSpeakQ").hidden = false;
       setSpeakLabel($("btnSpeakModel"), "Nghe để shadowing");
       $("btnSpeakModel").hidden = phase !== "review";
